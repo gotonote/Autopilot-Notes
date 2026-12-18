@@ -1,0 +1,139 @@
+<script setup lang="ts">
+import { withBase } from 'vitepress'
+
+const chapters = [
+  {
+    href: '/ch01/',
+    no: '01',
+    title: '基础',
+    desc: '坐标系、相机模型、卡尔曼滤波、图像变换、数据集与 AI 基础',
+    accent: '#38bdf8',
+    demos: ['坐标系变换', '相机投影', '卡尔曼滤波', '数据集对比']
+  },
+  {
+    href: '/ch02/',
+    no: '02',
+    title: '硬件',
+    desc: '摄像头、激光雷达、毫米波雷达、超声波雷达与计算/辅助单元',
+    accent: '#34d399',
+    demos: ['传感器覆盖范围', '环境适应性对比']
+  },
+  {
+    href: '/ch03/',
+    no: '03',
+    title: '定位',
+    desc: 'SLAM、高精地图、多传感器融合定位与 GNSS-INS 组合导航',
+    accent: '#a78bfa',
+    demos: ['多传感器融合仿真']
+  }
+]
+</script>
+
+<template>
+  <section class="cs">
+    <div class="cs-title">
+      <h2>🎛️ 章节入口</h2>
+      <p>点击进入章节，每个章节都内置了可拖动的交互演示</p>
+    </div>
+    <div class="cs-grid">
+      <a v-for="c in chapters" :key="c.no" class="cs-card" :href="withBase(c.href)" :style="{ '--c': c.accent }">
+        <div class="cs-no">{{ c.no }}</div>
+        <h3>{{ c.title }}</h3>
+        <p>{{ c.desc }}</p>
+        <div class="cs-demos">
+          <span v-for="d in c.demos" :key="d">{{ d }}</span>
+        </div>
+        <div class="cs-link">进入章节 →</div>
+      </a>
+    </div>
+  </section>
+</template>
+
+<style scoped>
+.cs {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+.cs-title h2 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.cs-title p {
+  color: var(--vp-c-text-2);
+  margin-bottom: 24px;
+}
+
+.cs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.cs-card {
+  display: block;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 16px;
+  padding: 20px;
+  background: var(--vp-c-bg-soft);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+.cs-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--c);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+.cs-no {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--c);
+}
+
+.cs-card h3 {
+  font-size: 22px;
+  margin: 4px 0 8px;
+  border-top: none !important;
+  padding-top: 0 !important;
+}
+
+.cs-card p {
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+  line-height: 1.6;
+  min-height: 44px;
+}
+
+.cs-demos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 14px 0;
+}
+
+.cs-demos span {
+  font-size: 11px;
+  border: 1px solid var(--c);
+  color: var(--c);
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+
+.cs-link {
+  font-size: 13px;
+  color: var(--c);
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .cs {
+    padding: 16px 16px 40px;
+  }
+}
+</style>

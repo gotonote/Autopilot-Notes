@@ -10,3 +10,51 @@
   --vp-c-brand-2: #0ea5e9;
   --vp-c-brand-3: #0284c7;
 }
+
+/* 章节内的卡片网格 */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.card-grid a.card {
+  display: block;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  padding: 14px 16px;
+  background: var(--vp-c-bg-soft);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-grid a.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--vp-c-brand-1);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+}
+
+.card-grid .card h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: var(--vp-c-brand-1);
+  border-top: none;
+  padding-top: 0;
+}
+
+.card-grid .card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+}
+
+/* 交互动效 */
+@media (prefers-reduced-motion: reduce) {
+  .card-grid a.card,
+  .cs-card {
+    transition: none;
+  }
+}
