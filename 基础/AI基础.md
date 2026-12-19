@@ -14,17 +14,17 @@ Transformer是在论文《 Attention is All You Need》中提出的。TensorFlow
 
 首先将模型视为单个黑盒。如下图1所示，在机器翻译应用程序中，输入一种语言的句子，然后输出另一种语言的翻译。
 
-<p align="center"><img src="./imgs/1.1.4.1.jpg" width="700" height="200"></p>
+<p align="center"><img src="./imgs/1.1.4.1.webp" width="700" height="200"></p>
 <p align="center">图1. 翻译视作盲盒</p>
 
 一个典型的Transformer模型如下图2所示，作为seq2seq模型，它也分为编码和译码两个阶段，两个阶段都由一系列Transformer模块堆叠而成，注意这些模块是不共享权重的，以原论文为例则分别为编码和译码各堆叠了6个Transformer模块。
 
-<p align="center"><img src="./imgs/1.1.4.2.jpg" width="500" height="300"></p>
+<p align="center"><img src="./imgs/1.1.4.2.webp" width="500" height="300"></p>
 <p align="center">图2. 典型的Transformer模型</p>
 
 Transformer的编码器和解码器结构如下图3所示，编码器由自注意模块（Self-Attention）和前馈网络（Feed Forward Neural Network, FFNN）组成；解码器则与编码器类似，但在自注意模块和前馈网络中间由插入了一层编解码器注意力模块（也叫Cross-Attention，该模块与前述RNN中的上下文注意力类似）。
 
-<p align="center"><img src="./imgs/1.1.4.3.jpg" width="500" height="200"></p>
+<p align="center"><img src="./imgs/1.1.4.3.webp" width="500" height="200"></p>
 <p align="center">图3. Transformer的编码器和解码器结构</p>
 
 具体执行过程：
@@ -50,7 +50,7 @@ Value_ = Dict[Query]  # 用Query去匹配Key以查询Value，
 # 但在自注意模块中，是用Query去模糊匹配Key并提取出模糊的Value_
 ```
 
-<p align="center"><img src="./imgs/1.1.4.4.jpg" width="600" height="300"></p>
+<p align="center"><img src="./imgs/1.1.4.4.webp" width="600" height="300"></p>
 <p align="center">图4. QKV计算过程</p>
 
 当每个词向量（或特征向量）都有了对应的查询向量、键向量和值向量之后，就可以进行如下的自注意力机
@@ -62,12 +62,12 @@ Value_ = Dict[Query]  # 用Query去匹配Key以查询Value，
 
 对应示例如下图5所示：
 
-<p align="center"><img src="./imgs/1.1.4.5.jpg" width="600" height="500"></p>
+<p align="center"><img src="./imgs/1.1.4.5.webp" width="600" height="500"></p>
 <p align="center">图5. 自注意力机制过程</p>
 
 将所有输入的词向量堆叠成矩阵，则可以简写成如下的矩阵形式：
 
-<p align="center"><img src="./imgs/1.1.4.6.jpg" width="600" height="250"></p>
+<p align="center"><img src="./imgs/1.1.4.6.webp" width="600" height="250"></p>
 <p align="center">图6. 自注意力机制矩阵表示</p>
 
 ### 三、 多头设计（Multi-heads）
@@ -78,24 +78,24 @@ Value_ = Dict[Query]  # 用Query去匹配Key以查询Value，
 
 (2) 使注意力模块能拥有更复杂的表示子空间（representation subspaces）;
 
-<p align="center"><img src="./imgs/1.1.4.7.jpg" width="600" height="250"></p>
+<p align="center"><img src="./imgs/1.1.4.7.webp" width="600" height="250"></p>
 <p align="center">图7. 多头注意力</p>
 
 为了融合多头提取的特征向量，FFNN也要做出相应的调整，将这些特征向量进行拼接，同时扩大$W^O$权重矩阵的规模。
 
-<p align="center"><img src="./imgs/1.1.4.8.jpg" width="600" height="300"></p>
+<p align="center"><img src="./imgs/1.1.4.8.webp" width="600" height="300"></p>
 <p align="center">图8. 特征拼接</p>
 
 完整的多头设计的Transformer编码器如下图9所示，
 
-<p align="center"><img src="./imgs/1.1.4.9.jpg" width="600" height="300"></p>
+<p align="center"><img src="./imgs/1.1.4.9.webp" width="600" height="300"></p>
 <p align="center">图9. Transformer编码器</p>
 
 ### 四、 位置编码
 
 Transformer抛弃了天然具有位置信息的RNN，便丢失了序列本身的位置信息（比如一个单词在句子中的位置），因此需要借助其他手段来加强输入的数据，以引入位置信息。这里Transformer采用的是一种位置编码（Positional Encoding）的技术。用一个与词向量长度相等的向量表示其所在的位置（或次序），并与词向量逐元素相加，从而将位置信息编码到词向量。
 
-<p align="center"><img src="./imgs/1.1.4.10.jpg" width="600" height="200"></p>
+<p align="center"><img src="./imgs/1.1.4.10.webp" width="600" height="200"></p>
 <p align="center">图10. 位置编码</p>
 
 论文采用如下的位置编码方案：
@@ -133,7 +133,7 @@ $$
 
 与ResNet类似，Transformer也为编码器和解码器引入了残差结构。
 
-<p align="center"><img src="./imgs/1.1.4.11.jpg" width="600" height="300"></p>
+<p align="center"><img src="./imgs/1.1.4.11.webp" width="600" height="300"></p>
 <p align="center">图11. 残差设计</p>
 
 无论是自注意模块，还是前馈神经网络、编解码注意力模块，均加入了短连接设计和Normalize，但注意在序列任务中通常是不使用BN的，像论文中就使用了LN来进行规范化。
@@ -154,7 +154,7 @@ seq2seq(Sequence to Sequence)是一种输入不定长序列，产生不定长序
 
 
 
-![](./imgs/1.3.1.gif)
+![](./imgs/1.3.1.webp)
 
 
 
@@ -162,17 +162,17 @@ seq2seq模型通常会选用编码器解码器（Encoder-Decoder）架构，编�
 
 
 
-![](./imgs/1.3.2.gif)
+![](./imgs/1.3.2.webp)
 
 
 
 在机器翻译的情况下，上下文是一个向量（通常是一个数字数组）。编码器和解码器往往都是递归神经网络RNN。如下图，上下文是浮点数的向量，将具有较高值的单元格分配更亮的颜色来可视化颜色的矢量。可以在设置模型时设置上下文向量的大小。通常为编码器RNN中隐藏单元的数量，此处可视化显示大小为 4 的向量，但在实际应用中，上下文向量的大小可能为 256、512 或 1024。
 
-<p align="center"><img src="./imgs/1.3.3.jpg" width="500" height="150"></p>
+<p align="center"><img src="./imgs/1.3.3.webp" width="500" height="150"></p>
 
 根据设计，RNN 在每个时间步长接受两个输入：一个输入（在编码器的情况下，输入句子中的一个单词）和一个隐藏状态。词向量通常是在一个大型语料库上学习得到的，这样的技术称为词嵌入（Word Embedding）。这些将单词转换为向量空间，以捕获单词的许多含义/语义信息（例如 国王 - 男人 + 女人 = 女王）。
 
-<p align="center"><img src="./imgs/1.3.4.jpg" width="500" height="150"></p>
+<p align="center"><img src="./imgs/1.3.4.webp" width="500" height="150"></p>
 
 我们需要在处理输入词之前将其转换为向量。该转换是使用词嵌入算法完成的。我们可以使用预先训练的嵌入，也可以在数据集上训练我们自己的嵌入。嵌入大小为 200 或 300 的向量是典型的，为了简单起见，我们展示了大小为 4 的向量。
 
@@ -184,7 +184,7 @@ BERT是Bidirectional Encoder Representations from Transformers的简称，该模
 
 BERT采用WordPiece[1]的表示形式
 
-<p align="center"><img src="./imgs/1.3.5.jpg" width="600" height="200"></p>
+<p align="center"><img src="./imgs/1.3.5.webp" width="600" height="200"></p>
 <p align="center">图5. WordPiece</p>
 
 WP = TE + SE + PE
@@ -209,7 +209,7 @@ Masked Language Model(LML)，训练模型token-level的能力，使其能够关�
 - 以10%的概率用词表中的随机单词替换这些单词
 - 以10%的概率保持不变
 
-<p align="center"><img src="./imgs/1.3.6.jpg" width="600" height="400"></p>
+<p align="center"><img src="./imgs/1.3.6.webp" width="600" height="400"></p>
 <p align="center">图6. 词预测MLM</p>
 
 #### （四）连续语句判断NSP
@@ -217,7 +217,7 @@ Masked Language Model(LML)，训练模型token-level的能力，使其能够关�
 Next Sentence Prediction(NSP)，训练模型sentence-level的能力，使其能够关注两个语句之间的联系。随机在语料中抽选连续的两个语句，并以50%的概率用随机语句来替代第二个语句，让模型学习判断两个语句是不是
 连续的（通常在该任务中能达到97%-98%的准确率）。
 
-<p align="center"><img src="./imgs/1.3.7.jpg" width="600" height="400"></p>
+<p align="center"><img src="./imgs/1.3.7.webp" width="600" height="400"></p>
 <p align="center">图7. 连续语句判断NSP</p>
 
 #### （五）迁移学习
@@ -225,7 +225,7 @@ Next Sentence Prediction(NSP)，训练模型sentence-level的能力，使其能�
 BERT复用预训练模型权重之后，在目标数据集和任务上对所有权重进行微调。常见NLP任务的输入输出形式如
 下图所示：
 
-<p align="center"><img src="./imgs/1.3.8.jpg" width="500" height="400"></p>
+<p align="center"><img src="./imgs/1.3.8.webp" width="500" height="400"></p>
 <p align="center">图8. 迁移学习</p>
 
 
@@ -235,7 +235,7 @@ BERT复用预训练模型权重之后，在目标数据集和任务上对所有�
 
 ## 1.9 神经网络结构搜索（NAS）
 
-<p align="center"><img src="./imgs/1.9.1.jpg" width="700" height="300"></p>
+<p align="center"><img src="./imgs/1.9.1.webp" width="700" height="300"></p>
 <p align="center">图1. 翻译视作盲盒</p>
 
 ### 一、引言
@@ -284,14 +284,14 @@ BERT复用预训练模型权重之后，在目标数据集和任务上对所有�
 
 给定 $K$ 个赌博机，拉动每个赌博机的拉杆，赌博机会按照一个事先设定的概率掉出一块钱或不掉钱。每个赌博机掉钱的概率不一样。多臂赌博机问题是指给定有限的机会次数 $T$ ，如何玩这些赌博机才能使得期望累积收益最大化。多臂赌博机问题在广告推荐、投资组合领域有着重要应用。
 
-<p align="center"><img src="./imgs/1.4.0.jpg" width="400" height="230"></p>
+<p align="center"><img src="./imgs/1.4.0.webp" width="400" height="230"></p>
 <p align="center">图1. 多臂老虎机</p>
 
 #### （二） 悬崖行走问题
 
 在一个网格世界中，每个格子表示一个状态。如下图所示的一个网格世界，每个状态为(i,j)，$1<=i<=7$,$1<=j<=3$，其中格子(2,1)到(6,1)是悬崖。有一个醉汉，从左下角的开始位置 $S$ ，走到右下角的目标位置 $E$ 。如果走到悬崖，醉汉会跌落悬崖并死去。醉汉可以选择行走的路线，即在每个状态时，选择行走的方向：上下左右。但每走一步，都有一定概率滑落到周围其他格子。醉汉的目标是如何安全地到达目标位置。
 
-<p align="center"><img src="./imgs/1.4.1.jpg" width="500" height="150"></p>
+<p align="center"><img src="./imgs/1.4.1.webp" width="500" height="150"></p>
 <p align="center">图2. 悬崖行走问题</p>
 
 ### 三、强化学习定义
@@ -318,14 +318,14 @@ BERT复用预训练模型权重之后，在目标数据集和任务上对所有�
 
 强化学习算法可以从多个不同的角度进行分类，例如基于模型和无模型的学习方法，基于价值和基于策略的学习方法（或两者相结合的演员-评论员算法），在线策略和离线策略学习方法。下图展示了更详细的分类，方框加粗字体代表不同分类，未加粗字体代表具体算法：
 
-<p align="center"><img src="./imgs/1.4.2.jpg" width="800" height="400"></p>
+<p align="center"><img src="./imgs/1.4.2.webp" width="800" height="400"></p>
 <p align="center">图3. 强化学习算法分类图</p>
 
 #### （一）基于模型的方法和无模型的方法
 
 这里首先讨论基于模型的方法和无模型的方法。在深度学习中，模型是指具有初始参数（预训练模型）或已习得参数（训练完毕的模型）的特定函数，例如全连接网络、卷积网络等。而在强化学习算法中，“模型”特指环境，即环境的动力学模型。在强化学习的五个基本要素中，加上奖励的折扣因子 $λ$ （用来给不同时刻的奖励赋予权重），即构成了强化学习的环境。如果所有这些环境相关的元素都是已知的，那么模型就是已知的。此时可以在环境模型上进行计算，而不用再与真实环境进行交互，例如值迭代和策略迭代等规划方法。通常，智能体并不知道环境的即时奖励函数 $r$ 和状态转移概率 $p$ ，所以需要通过和环境交互，不断试错，观察环境相关信息并利用反馈的奖励信号不断学习。这个不断学习的过程既对基于模型的方法适用，也对无模型的方法适用。下图对现在流行的基于模型和无模型的方法作了分类：
 
-<p align="center"><img src="./imgs/1.4.3.jpg" width="600" height="350"></p>
+<p align="center"><img src="./imgs/1.4.3.webp" width="600" height="350"></p>
 <p align="center">图4. 基于模型的方法和无模型的方法分类图</p>
 
 在这个不断试错和学习的过程中，可能有某些环境元素是未知的，如奖励函数 $r$ 和状态转移函数 $p$ 。此时，如果智能体尝试通过在环境中不断执行动作获取样本 $(s,a,s',r)$ 来构建对 $r$ 和 $p$ 的估计，则 $p(s'|s,a)$ 和 $r$ 的值可以通过监督学习进行拟合。习得奖励函数 $r$ 和状态转移函数 $p$ 之后，所有的环境元素都已知，则之前所述的规划方法可以直接用来求解该问题。这种方式即称为基于模型的方法。无模型的方法则不尝试对环境建模，而是寻找最优策略。例如，Q-learning算法对状态-动作对 $(s,a)$ 的Q值进行估计，通常选择最大Q值对应的动作执行，并利用环境反馈更新Q值函数，随着Q值收敛，策略随之逐渐收敛达到最优；策略梯度算法不对值函数进行估计，而是将策略参数化，直接在策略空间中搜索最优策略，最大化累积奖励。这种不需要对环境建模的方法称为无模型的方法。可见基于模型和无模型的区别在于，智能体是否利用环境模型，例如状态转移概率和奖励函数。
@@ -335,14 +335,14 @@ BERT复用预训练模型权重之后，在目标数据集和任务上对所有�
 
 强化学习与深度学习相结合即产生了深度强化学习，用强化学习定义问题和优化目标，用深度学习解决策略和值函数(对策略 $Π$ 的评估)的建模问题并通过反向传播来优化目标函数。深度强化学习中的策略优化主要有两类：基于价值的方法和基于策略的方法。两者结合产生了演员-评论员类算法等其他算法，它们利用价值函数的估计来帮助更新策略。基于价值的方法即对价值函数的优化，优点在于采样效率相对较高，值函数估计方差小，不易陷入局部最优；缺点是通常不能处理连续动作空间问题，且最终的策略通常为确定性策略而不是概率分布的形式。基于策略的方法直接对策略进行优化，通过对策略迭代更新，实现累积奖励最大化。与基于价值的方法具有策略参数化简单、收敛速度快的优点，适用于连续高维的动作空间。演员-评论员算法则是结合了二者优点，利用基于价值的方法学习值函数V来提高采样效率，并利用基于策略的方法学习策略函数，可以看作是基于价值的方法在连续动作空间中的扩展。下图对常见的基于价值和基于策略的方法进行了分类。
 
-<p align="center"><img src="./imgs/1.4.4.jpg" width="400" height="300"></p>
+<p align="center"><img src="./imgs/1.4.4.webp" width="400" height="300"></p>
 <p align="center">图5. 基于价值的方法和基于策略的方法分类图</p>
 
 #### （三）在线策略方法和离线策略方法
 
 在线策略方法和离线策略方法依据策略学习的方式对强化学习算法进行划分。在线策略方法评估并提升和环境交互生成数据的策略，要求智能体和环境交互的策略和要提升的策略相同，而离线策略方法可以利用其他智能体与环境交互的数据来提升自己的策略。例如常见的在线策略方法是Sarsa，它根据当前策略选择一个动作并执行，然后使用环境反馈的数据更新当前策略。Q-learning则是一种典型的离线策略方法。下图对常见的在线策略和离线策略的方法进行了分类。
 
-<p align="center"><img src="./imgs/1.4.5.jpg" width="700" height="350"></p>
+<p align="center"><img src="./imgs/1.4.5.webp" width="700" height="350"></p>
 <p align="center">图6. 在线策略方法和离线策略方法分类图</p>
 
 ### 五、强化学习算法的一般过程
@@ -419,5 +419,5 @@ class Solver:
 
 原文通过弥合训练和推理之间的差距来解决这个问题，以充分利用cnn的表达能力。主干是一个网络，它以图像作为输入，输出是关键点“热图”和密集的描述符。从热图中采样离散的关键点，并且在这些位置上的描述符用于构建跨图像的特征匹配的分布。然后使用图像真实的几何特征为每个匹配分配正或负奖励，并执行梯度下降来最大化期望奖励 $E[Σ_{(i,j)∈M_{A↔B}}r(i↔j)]$ ，其中 $M_{A↔B}$ 是匹配的集合，$r$ 是每个匹配的奖励。实际上，这就是一种策略梯度法。下图展示了该算法和传统的特征匹配算法SIFT的效果对比，显然策略梯度的结果更胜一筹。
 
-<p align="center"><img src="./imgs/1.4.6.jpg" width="800" height="160"></p>
+<p align="center"><img src="./imgs/1.4.6.webp" width="800" height="160"></p>
 <p align="center">图7. SIFT算法与DISK算法特征匹配效果对比</p>
