@@ -1,17 +1,17 @@
-# ch02 硬件
+# 硬件
 
 自动驾驶硬件大致由车辆与线控系统、传感器、计算单元和辅助单元组成。传感器的性能边界直接决定了系统能看到什么。
 
 <div class="card-grid">
-  <a class="card" href="./sensors">
+  <a class="card" href="./传感器">
     <h3>2.1 传感器</h3>
     <p>切换天气与场景，观察各类传感器覆盖范围与性能变化</p>
   </a>
-  <a class="card" href="./compute">
+  <a class="card" href="./计算与辅助单元">
     <h3>2.2-2.3 计算与辅助单元</h3>
     <p>域控制器、车载计算平台、V2X 与黑匣子</p>
   </a>
-  <a class="card" href="./calibration">
+  <a class="card" href="./传感器标定">
     <h3>2.4 传感器标定</h3>
     <p>相机内参、外参标定与在线标定方法</p>
   </a>

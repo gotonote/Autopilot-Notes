@@ -3,9 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vitepress dev docs",
-    "build": "vitepress build docs",
-    "preview": "vitepress preview docs"
+    "dev": "node scripts/sync-legacy-images.mjs && vitepress dev docs",
+    "build": "node scripts/sync-legacy-images.mjs && vitepress build docs",
+    "preview": "vitepress preview docs",
+    "sync:images": "node scripts/sync-legacy-images.mjs"
   },
   "devDependencies": {
     "markdown-it-mathjax3": "^4.3.2",

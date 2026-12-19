@@ -3,7 +3,7 @@ import { withBase } from 'vitepress'
 
 const chapters = [
   {
-    href: '/ch01/',
+    href: '/基础/',
     no: '01',
     title: '基础',
     desc: '坐标系、相机模型、卡尔曼滤波、图像变换、数据集与 AI 基础',
@@ -11,7 +11,7 @@ const chapters = [
     demos: ['坐标系变换', '相机投影', '卡尔曼滤波', '数据集对比']
   },
   {
-    href: '/ch02/',
+    href: '/硬件/',
     no: '02',
     title: '硬件',
     desc: '摄像头、激光雷达、毫米波雷达、超声波雷达与计算/辅助单元',
@@ -19,7 +19,7 @@ const chapters = [
     demos: ['传感器覆盖范围', '环境适应性对比']
   },
   {
-    href: '/ch03/',
+    href: '/定位/',
     no: '03',
     title: '定位',
     desc: 'SLAM、高精地图、多传感器融合定位与 GNSS-INS 组合导航',

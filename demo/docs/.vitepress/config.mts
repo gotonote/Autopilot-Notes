@@ -12,45 +12,45 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
-      { text: '基础', link: '/ch01/' },
-      { text: '硬件', link: '/ch02/' },
-      { text: '定位', link: '/ch03/' }
+      { text: '基础', link: '/基础/' },
+      { text: '硬件', link: '/硬件/' },
+      { text: '定位', link: '/定位/' }
     ],
     sidebar: {
-      '/ch01/': [
+      '/基础/': [
         {
-          text: 'ch01 基础',
+          text: '基础',
           items: [
-            { text: '章节总览', link: '/ch01/' },
-            { text: '1.1 坐标系', link: '/ch01/coordinates' },
-            { text: '1.2 相机模型与投影', link: '/ch01/camera' },
-            { text: '1.3 卡尔曼滤波', link: '/ch01/kalman' },
-            { text: '1.4 图像变换与三维重建', link: '/ch01/transform' },
-            { text: '1.6 数据集', link: '/ch01/datasets' },
-            { text: '1.7-1.10 AI 基础', link: '/ch01/ai' }
+            { text: '章节总览', link: '/基础/' },
+            { text: '1.1 坐标系', link: '/基础/坐标系' },
+            { text: '1.2 相机模型与投影', link: '/基础/相机模型' },
+            { text: '1.3 卡尔曼滤波', link: '/基础/卡尔曼滤波' },
+            { text: '1.4 图像变换与三维重建', link: '/基础/图像变换与三维重建' },
+            { text: '1.6 数据集', link: '/基础/数据集' },
+            { text: '1.7-1.10 AI 基础', link: '/基础/AI基础' }
           ]
         }
       ],
-      '/ch02/': [
+      '/硬件/': [
         {
-          text: 'ch02 硬件',
+          text: '硬件',
           items: [
-            { text: '章节总览', link: '/ch02/' },
-            { text: '2.1 传感器', link: '/ch02/sensors' },
-            { text: '2.2-2.3 计算与辅助单元', link: '/ch02/compute' },
-            { text: '2.4 传感器标定', link: '/ch02/calibration' }
+            { text: '章节总览', link: '/硬件/' },
+            { text: '2.1 传感器', link: '/硬件/传感器' },
+            { text: '2.2-2.3 计算与辅助单元', link: '/硬件/计算与辅助单元' },
+            { text: '2.4 传感器标定', link: '/硬件/传感器标定' }
           ]
         }
       ],
-      '/ch03/': [
+      '/定位/': [
         {
-          text: 'ch03 定位',
+          text: '定位',
           items: [
-            { text: '章节总览', link: '/ch03/' },
-            { text: '3.1 SLAM 基础', link: '/ch03/slam' },
-            { text: '3.2 高精地图', link: '/ch03/hdmap' },
-            { text: '3.3 多传感器融合定位', link: '/ch03/fusion' },
-            { text: '3.4 GNSS-INS 组合导航', link: '/ch03/gnss-ins' }
+            { text: '章节总览', link: '/定位/' },
+            { text: '3.1 SLAM 基础', link: '/定位/SLAM基础' },
+            { text: '3.2 高精地图', link: '/定位/高精地图' },
+            { text: '3.3 多传感器融合定位', link: '/定位/多传感器融合定位' },
+            { text: '3.4 GNSS-INS 组合导航', link: '/定位/GNSS-INS组合导航' }
           ]
         }
       ]

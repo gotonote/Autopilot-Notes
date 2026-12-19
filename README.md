@@ -14,7 +14,7 @@
 
 </p>
 
-**[🌐 在线阅读](https://gotonote.github.io/Autopilot-Notes/)** · **[📖 基础](#-ch01-基础)** · **[📡 硬件](#-ch02-硬件)** · **[🛰️ 定位](#-ch03-定位)** · **[🛠️ 本地运行](#-本地运行交互站点)**
+**[🌐 在线阅读](https://gotonote.github.io/Autopilot-Notes/)** · **[📖 基础](#-基础)** · **[📡 硬件](#-硬件)** · **[🛰️ 定位](#-定位)** · **[🛠️ 本地运行](#-本地运行交互站点)**
 
 </div>
 
@@ -30,7 +30,7 @@
 
 ## 🧭 章节导航
 
-### ch01 基础
+### 基础
 
 | 小节 | 内容 |
 |---|---|
@@ -45,7 +45,7 @@
 | [1.9 NAS](./ch01_基础/1.9%20神经网络结构搜索(NAS)/) | 神经网络结构搜索 |
 | [1.10 强化学习](./ch01_基础/1.10%20强化学习/) | 强化学习基础 |
 
-### ch02 硬件
+### 硬件
 
 | 小节 | 内容 |
 |---|---|
@@ -54,7 +54,7 @@
 | [2.3 辅助单元](./ch02_硬件/2.3%20辅助单元/) | V2X、黑匣子 |
 | [2.4 传感器标定](./ch02_硬件/2.4%20传感器标定/) | 内参标定、外参标定、在线标定 |
 
-### ch03 定位
+### 定位
 
 | 小节 | 内容 |
 |---|---|
@@ -69,12 +69,12 @@
 
 | 演示 | 所属章节 | 可以体验什么 |
 |---|---|---|
-| [坐标系变换](https://gotonote.github.io/Autopilot-Notes/ch01/coordinates) | ch01 1.1 | 拖动车辆位置与航向，观察载体坐标点到世界坐标的变换 |
-| [相机投影](https://gotonote.github.io/Autopilot-Notes/ch01/camera) | ch01 1.2 | 调节焦距、相机高度、目标位置，实时看包围盒投影变化 |
-| [卡尔曼滤波](https://gotonote.github.io/Autopilot-Notes/ch01/kalman) | ch01 1.3 | 调节过程噪声 Q 与观测噪声 R，观察估计曲线与 RMSE |
-| [数据集对比](https://gotonote.github.io/Autopilot-Notes/ch01/datasets) | ch01 1.6 | 按任务筛选并对比 Argoverse / nuScenes 传感器配置 |
-| [传感器探索](https://gotonote.github.io/Autopilot-Notes/ch02/sensors) | ch02 2.1 | 切换晴天/雨雾/夜间/隧道，查看各传感器有效范围与表现 |
-| [融合定位仿真](https://gotonote.github.io/Autopilot-Notes/ch03/fusion) | ch03 3.3 | 在 GNSS 遮挡区观察 IMU 漂移与融合定位的误差对比 |
+| [坐标系变换](https://gotonote.github.io/Autopilot-Notes/基础/坐标系) | 基础 1.1 | 拖动车辆位置与航向，观察载体坐标点到世界坐标的变换 |
+| [相机投影](https://gotonote.github.io/Autopilot-Notes/基础/相机模型) | 基础 1.2 | 调节焦距、相机高度、目标位置，实时看包围盒投影变化 |
+| [卡尔曼滤波](https://gotonote.github.io/Autopilot-Notes/基础/卡尔曼滤波) | 基础 1.3 | 调节过程噪声 Q 与观测噪声 R，观察估计曲线与 RMSE |
+| [数据集对比](https://gotonote.github.io/Autopilot-Notes/基础/数据集) | 基础 1.6 | 按任务筛选并对比 Argoverse / nuScenes 传感器配置 |
+| [传感器探索](https://gotonote.github.io/Autopilot-Notes/硬件/传感器) | 硬件 2.1 | 切换晴天/雨雾/夜间/隧道，查看各传感器有效范围与表现 |
+| [融合定位仿真](https://gotonote.github.io/Autopilot-Notes/定位/多传感器融合定位) | 定位 3.3 | 在 GNSS 遮挡区观察 IMU 漂移与融合定位的误差对比 |
 
 ---
 

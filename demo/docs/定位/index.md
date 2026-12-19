@@ -1,21 +1,21 @@
-# ch03 定位
+# 定位
 
 定位回答的是「我在哪里」——需要连续、可靠、高精度的车辆位姿。任何单一传感器都无法在所有场景下满足要求，因此实际系统依赖多种定位手段的融合。
 
 <div class="card-grid">
-  <a class="card" href="./slam">
+  <a class="card" href="./SLAM基础">
     <h3>3.1 SLAM 基础</h3>
     <p>视觉 SLAM、激光 SLAM 与经典算法原理概览</p>
   </a>
-  <a class="card" href="./hdmap">
+  <a class="card" href="./高精地图">
     <h3>3.2 高精地图</h3>
     <p>道路层、车道层、定位特征层及其制作流程</p>
   </a>
-  <a class="card" href="./fusion">
+  <a class="card" href="./多传感器融合定位">
     <h3>3.3 多传感器融合定位</h3>
     <p>仿真 GNSS 遮挡下 IMU 推算与融合定位的误差对比</p>
   </a>
-  <a class="card" href="./gnss-ins">
+  <a class="card" href="./GNSS-INS组合导航">
     <h3>3.4 GNSS-INS 组合导航</h3>
     <p>GNSS 误差源、RTK/PPP 与松/紧耦合组合导航</p>
   </a>
