@@ -1,50 +1,16 @@
 # 3.4 GNSS-INS 组合导航
 
-## GNSS 基本原理与误差源
+GNSS 提供无漂移的绝对位置，INS 提供高频自主运动信息，两者互补形成 GNSS-INS 组合导航系统。
 
-GNSS 通过同时观测多颗卫星的伪距/载波相位进行定位：
-
-$$
-\rho_i = \|p_s - p\| + c\,dt + I_i + T_i + \varepsilon_i
-$$
-
-主要误差源包括：
-
-- **与卫星相关**：钟差、轨道误差
-- **与信号传播相关**：电离层延迟、对流层延迟、多路径效应
-- **与接收机相关**：接收机钟差、噪声
-
-拖动仰角截止角、打开城市峡谷遮挡，观察可见卫星数量与 HDOP 如何影响定位误差：
+## 🎛️ 交互演示
 
 <GnssSkyDemo />
 
-### RTK 与 PPP
-
-| 技术 | 原理 | 精度 | 特点 |
-|---|---|---|---|
-| RTK | 使用基准站差分改正 | 厘米级 | 需要基站/网络链路，作用距离有限 |
-| PPP | 使用精密星历与钟差产品 | 分米级（收敛后厘米级） | 无需基站，但需要收敛时间 |
-
-## INS 与组合导航
-
-惯性导航系统通过陀螺和加速度计积分得到速度、位置和姿态，高频且自主，但误差随时间累积。GNSS-INS 组合的核心思想是**互补**：
-
-- GNSS 提供长期绝对位置/速度约束，修正 INS 漂移
-- INS 提供高频位姿预测，在 GNSS 遮挡时维持定位，并辅助模糊度固定与信号跟踪
-
-### 耦合方式
-
-- **松耦合**：GNSS 输出位置/速度结果，与 INS 结果在滤波器中组合
-- **紧耦合**：直接使用伪距/载波相位等原始观测，抗差能力更强
-- **深耦合**：INS 信息辅助接收机跟踪环路，改善弱信号与动态场景表现
-
-> 在 [3.3 多传感器融合定位](/定位/多传感器融合定位) 的交互仿真中，可以直观看到 GNSS 观测修正 IMU 漂移、以及遮挡区依赖惯性推算的过程。
-
-<!-- DETAIL_CONTENT_START -->
+> 💡 拖动仰角截止角、勾选城市峡谷遮挡，观察可见卫星数量、HDOP 与定位误差的变化。
 
 ---
 
-## 📖 详细笔记
+## 📖 详细内容
 
 ### 一、GNSS原理与误差分析
 
@@ -60,10 +26,8 @@ $$
 | **Galileo** | 欧盟 | 24+ | MEO |
 
 <!-- 插入一行空格 -->
-
-<img src="/legacy/imgs/gnss_constellation.svg" width="500" height="350">
-
-<p class="img-caption">图1. GNSS卫星星座示意图</p>
+<p align="center"><img src="/legacy/imgs/gnss_constellation.svg" width="500" height="350"></p>
+<p align="center">图1. GNSS卫星星座示意图</p>
 <!-- 插入一行空格 -->
 
 ##### 1.1 定位原理
@@ -153,10 +117,8 @@ $$T = T_d + T_w = \frac{10^{-6} k_1 R_d P}{g_m} \cdot M_d + \frac{10^{-6} k_2 R_
 - 典型值：$1-5m$，极端情况可达$10m+$
 
 <!-- 插入一行空格 -->
-
-<img src="/legacy/imgs/multipath.svg" width="450" height="280">
-
-<p class="img-caption">图2. 多路径效应示意图</p>
+<p align="center"><img src="/legacy/imgs/multipath.svg" width="450" height="280"></p>
+<p align="center">图2. 多路径效应示意图</p>
 <!-- 插入一行空格 -->
 
 ##### 2.3 与接收机有关的误差
@@ -296,10 +258,8 @@ $$\delta p(t) = \delta p_0 + \delta v_0 \cdot t + \frac{1}{2}(b_a + g \cdot \del
 - 陀螺仪零偏导致位置误差按$t^3$增长
 
 <!-- 插入一行空格 -->
-
-<img src="/legacy/imgs/ins_drift.svg" width="550" height="300">
-
-<p class="img-caption">图3. INS误差随时间累积示意图</p>
+<p align="center"><img src="/legacy/imgs/ins_drift.svg" width="550" height="300"></p>
+<p align="center">图3. INS误差随时间累积示意图</p>
 <!-- 插入一行空格 -->
 
 ##### 2.3 不同等级IMU性能

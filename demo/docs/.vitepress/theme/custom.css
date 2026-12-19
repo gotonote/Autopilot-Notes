@@ -58,3 +58,25 @@
     transition: none;
   }
 }
+
+/* 正文配图与图注 */
+.vp-doc p[align='center'] {
+  text-align: center;
+}
+
+.vp-doc p[align='center'] img,
+.vp-doc img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.vp-doc p[align='center'] {
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+}
+
+.vp-doc table {
+  display: block;
+  overflow-x: auto;
+}
