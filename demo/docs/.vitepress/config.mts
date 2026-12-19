@@ -6,6 +6,9 @@ export default defineConfig({
   description: '自动驾驶笔记 · 交互式知识库',
   base: '/Autopilot-Notes/',
   cleanUrls: true,
+  markdown: {
+    math: true
+  },
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
