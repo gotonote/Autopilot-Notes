@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#34d399"/>
+  </marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/>
+  </marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/>
+  </marker>
+</defs>
+<rect width="900" height="430" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="36" y="46" font-size="22" font-weight="700" fill="#e2e8f0">传统导航地图 vs 高精地图</text>
+<rect x="30" y="72" width="410" height="318" rx="14" fill="#111c33" stroke="#94a3b8" stroke-opacity="0.55"/>
+<rect x="30" y="72" width="410" height="52" rx="14" fill="#94a3b8" fill-opacity="0.14"/>
+<text x="50" y="105" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="17" font-weight="700" fill="#94a3b8">传统导航地图</text>
+<text x="52" y="150" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">目标用户</text>
+<text x="170" y="150" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">人类驾驶员</text>
+<line x1="50" y1="162" x2="420" y2="162" stroke="#1e293b"/>
+<text x="52" y="193" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">精度</text>
+<text x="170" y="193" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">5~10 m</text>
+<line x1="50" y1="205" x2="420" y2="205" stroke="#1e293b"/>
+<text x="52" y="236" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">数据维度</text>
+<text x="170" y="236" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">2D 道路网络</text>
+<line x1="50" y1="248" x2="420" y2="248" stroke="#1e293b"/>
+<text x="52" y="279" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">更新频率</text>
+<text x="170" y="279" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">季度 / 年度</text>
+<line x1="50" y1="291" x2="420" y2="291" stroke="#1e293b"/>
+<text x="52" y="322" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">数据格式</text>
+<text x="170" y="322" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">NDS 等专有格式</text>
+<line x1="50" y1="334" x2="420" y2="334" stroke="#1e293b"/>
+<text x="52" y="365" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">存储大小</text>
+<text x="170" y="365" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">KB / MB 级</text>
+<line x1="50" y1="377" x2="420" y2="377" stroke="#1e293b"/>
+<rect x="460" y="72" width="410" height="318" rx="14" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.55"/>
+<rect x="460" y="72" width="410" height="52" rx="14" fill="#38bdf8" fill-opacity="0.14"/>
+<text x="480" y="105" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="17" font-weight="700" fill="#38bdf8">高精地图 HD Map</text>
+<text x="482" y="150" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">目标用户</text>
+<text x="600" y="150" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">自动驾驶系统</text>
+<line x1="480" y1="162" x2="850" y2="162" stroke="#1e293b"/>
+<text x="482" y="193" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">精度</text>
+<text x="600" y="193" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">10 cm 级</text>
+<line x1="480" y1="205" x2="850" y2="205" stroke="#1e293b"/>
+<text x="482" y="236" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">数据维度</text>
+<text x="600" y="236" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">3D 车道级信息</text>
+<line x1="480" y1="248" x2="850" y2="248" stroke="#1e293b"/>
+<text x="482" y="279" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">更新频率</text>
+<text x="600" y="279" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">日级 / 小时级</text>
+<line x1="480" y1="291" x2="850" y2="291" stroke="#1e293b"/>
+<text x="482" y="322" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">数据格式</text>
+<text x="600" y="322" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">OpenDRIVE / Lanelet2</text>
+<line x1="480" y1="334" x2="850" y2="334" stroke="#1e293b"/>
+<text x="482" y="365" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">存储大小</text>
+<text x="600" y="365" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0">GB 级（城市级）</text>
+<line x1="480" y1="377" x2="850" y2="377" stroke="#1e293b"/>
+<text x="450" y="408" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">面向人类导航 vs 面向机器理解的差异</text>
+</svg>

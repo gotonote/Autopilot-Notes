@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#34d399"/>
+  </marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/>
+  </marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/>
+  </marker>
+</defs>
+<rect width="900" height="600" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="36" y="46" font-size="22" font-weight="700" fill="#e2e8f0">高精地图分层架构</text>
+<rect x="40" y="76" width="820" height="76" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.55"/>
+<rect x="40" y="76" width="8" height="76" rx="4" fill="#38bdf8"/>
+<text x="66" y="107" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#38bdf8">第 5 层</text>
+<text x="66" y="130" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">定位特征层 Localization</text>
+<rect x="300" y="95" width="126" height="38" rx="9" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="363" y="119" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">路标特征</text>
+<rect x="440" y="95" width="126" height="38" rx="9" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="503" y="119" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">建筑轮廓</text>
+<rect x="580" y="95" width="126" height="38" rx="9" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="643" y="119" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">纹理特征</text>
+<rect x="720" y="95" width="126" height="38" rx="9" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="783" y="119" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">反射率地图</text>
+<rect x="40" y="172" width="820" height="76" rx="12" fill="#111c33" stroke="#fb923c" stroke-opacity="0.55"/>
+<rect x="40" y="172" width="8" height="76" rx="4" fill="#fb923c"/>
+<text x="66" y="203" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#fb923c">第 4 层</text>
+<text x="66" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">障碍物层 Obstacle</text>
+<rect x="300" y="191" width="126" height="38" rx="9" fill="#fb923c" fill-opacity="0.12" stroke="#fb923c" stroke-opacity="0.5"/>
+<text x="363" y="215" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">护栏</text>
+<rect x="440" y="191" width="126" height="38" rx="9" fill="#fb923c" fill-opacity="0.12" stroke="#fb923c" stroke-opacity="0.5"/>
+<text x="503" y="215" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">路灯</text>
+<rect x="580" y="191" width="126" height="38" rx="9" fill="#fb923c" fill-opacity="0.12" stroke="#fb923c" stroke-opacity="0.5"/>
+<text x="643" y="215" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">树木</text>
+<rect x="720" y="191" width="126" height="38" rx="9" fill="#fb923c" fill-opacity="0.12" stroke="#fb923c" stroke-opacity="0.5"/>
+<text x="783" y="215" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">建筑物</text>
+<rect x="40" y="268" width="820" height="76" rx="12" fill="#111c33" stroke="#f87171" stroke-opacity="0.55"/>
+<rect x="40" y="268" width="8" height="76" rx="4" fill="#f87171"/>
+<text x="66" y="299" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#f87171">第 3 层</text>
+<text x="66" y="322" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">交通标志层 Traffic Sign</text>
+<rect x="300" y="287" width="126" height="38" rx="9" fill="#f87171" fill-opacity="0.12" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="363" y="311" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">限速牌</text>
+<rect x="440" y="287" width="126" height="38" rx="9" fill="#f87171" fill-opacity="0.12" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="503" y="311" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">红绿灯</text>
+<rect x="580" y="287" width="126" height="38" rx="9" fill="#f87171" fill-opacity="0.12" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="643" y="311" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">停止线</text>
+<rect x="720" y="287" width="126" height="38" rx="9" fill="#f87171" fill-opacity="0.12" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="783" y="311" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">斑马线</text>
+<rect x="40" y="364" width="820" height="76" rx="12" fill="#111c33" stroke="#facc15" stroke-opacity="0.55"/>
+<rect x="40" y="364" width="8" height="76" rx="4" fill="#facc15"/>
+<text x="66" y="395" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#facc15">第 2 层</text>
+<text x="66" y="418" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">车道层 Lane Model · 核心层</text>
+<rect x="300" y="383" width="126" height="38" rx="9" fill="#facc15" fill-opacity="0.12" stroke="#facc15" stroke-opacity="0.5"/>
+<text x="363" y="407" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">车道中心线</text>
+<rect x="440" y="383" width="126" height="38" rx="9" fill="#facc15" fill-opacity="0.12" stroke="#facc15" stroke-opacity="0.5"/>
+<text x="503" y="407" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">车道边界线</text>
+<rect x="580" y="383" width="126" height="38" rx="9" fill="#facc15" fill-opacity="0.12" stroke="#facc15" stroke-opacity="0.5"/>
+<text x="643" y="407" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">车道属性</text>
+<rect x="720" y="383" width="126" height="38" rx="9" fill="#facc15" fill-opacity="0.12" stroke="#facc15" stroke-opacity="0.5"/>
+<text x="783" y="407" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">拓扑连接</text>
+<rect x="40" y="460" width="820" height="76" rx="12" fill="#111c33" stroke="#34d399" stroke-opacity="0.55"/>
+<rect x="40" y="460" width="8" height="76" rx="4" fill="#34d399"/>
+<text x="66" y="491" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#34d399">第 1 层</text>
+<text x="66" y="514" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">道路层 Road Model · 基础层</text>
+<rect x="300" y="479" width="126" height="38" rx="9" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="363" y="503" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">道路边界</text>
+<rect x="440" y="479" width="126" height="38" rx="9" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="503" y="503" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">道路表面</text>
+<rect x="580" y="479" width="126" height="38" rx="9" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="643" y="503" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">交叉口</text>
+<rect x="720" y="479" width="126" height="38" rx="9" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="783" y="503" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" text-anchor="middle" fill="#e2e8f0">路网拓扑</text>
+<line x1="450" y1="576" x2="450" y2="576" stroke="none"/>
+<text x="40" y="556" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">数据规模：道路层 (GB) &lt; 车道层 (10 GB) &lt; 交通标志层 (100 GB) &lt; 全量数据 (TB 级)</text>
+<text x="40" y="582" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">精度要求：道路层（米级） → 车道层（厘米级） → 定位特征层（厘米级+）</text>
+</svg>

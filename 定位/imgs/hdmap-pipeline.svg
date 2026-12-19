@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#34d399"/>
+  </marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/>
+  </marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/>
+  </marker>
+</defs>
+<rect width="960" height="360" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="36" y="46" font-size="22" font-weight="700" fill="#e2e8f0">高精地图制作流程</text>
+<rect x="28" y="78" width="208" height="250" rx="14" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.5"/>
+<rect x="28" y="78" width="208" height="54" rx="14" fill="#38bdf8" fill-opacity="0.15"/>
+<text x="44" y="101" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#38bdf8">阶段 1</text>
+<text x="44" y="122" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="17" font-weight="700" fill="#e2e8f0">数据采集</text>
+<text x="46" y="160" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 采集车 / 外业</text>
+<text x="46" y="187" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• LiDAR</text>
+<text x="46" y="214" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 摄像头</text>
+<text x="46" y="241" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• GNSS / IMU</text>
+<line x1="44" y1="262" x2="220" y2="262" stroke="#1e293b"/>
+<text x="46" y="285" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#38bdf8">输出：原始数据</text>
+<text x="46" y="306" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">周期：1~2 周</text>
+<line x1="244" y1="200" x2="272" y2="200" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow-cyan)"/>
+<rect x="264" y="78" width="208" height="250" rx="14" fill="#111c33" stroke="#a78bfa" stroke-opacity="0.5"/>
+<rect x="264" y="78" width="208" height="54" rx="14" fill="#a78bfa" fill-opacity="0.15"/>
+<text x="280" y="101" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#a78bfa">阶段 2</text>
+<text x="280" y="122" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="17" font-weight="700" fill="#e2e8f0">数据处理</text>
+<text x="282" y="160" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 点云拼接</text>
+<text x="282" y="187" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 要素提取</text>
+<text x="282" y="214" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• SLAM / 矢量化</text>
+<text x="282" y="241" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 人工标注</text>
+<line x1="280" y1="262" x2="456" y2="262" stroke="#1e293b"/>
+<text x="282" y="285" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#a78bfa">输出：矢量地图</text>
+<text x="282" y="306" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">周期：2~4 周</text>
+<line x1="480" y1="200" x2="508" y2="200" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow-cyan)"/>
+<rect x="500" y="78" width="208" height="250" rx="14" fill="#111c33" stroke="#f59e0b" stroke-opacity="0.5"/>
+<rect x="500" y="78" width="208" height="54" rx="14" fill="#f59e0b" fill-opacity="0.15"/>
+<text x="516" y="101" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#f59e0b">阶段 3</text>
+<text x="516" y="122" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="17" font-weight="700" fill="#e2e8f0">质量验证</text>
+<text x="518" y="160" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 精度验证</text>
+<text x="518" y="187" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 逻辑验证</text>
+<text x="518" y="214" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 道路实测</text>
+<text x="518" y="241" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 边缘场景覆盖</text>
+<line x1="516" y1="262" x2="692" y2="262" stroke="#1e293b"/>
+<text x="518" y="285" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#f59e0b">输出：验证报告</text>
+<text x="518" y="306" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">周期：1~2 周</text>
+<line x1="716" y1="200" x2="744" y2="200" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow-cyan)"/>
+<rect x="736" y="78" width="208" height="250" rx="14" fill="#111c33" stroke="#34d399" stroke-opacity="0.5"/>
+<rect x="736" y="78" width="208" height="54" rx="14" fill="#34d399" fill-opacity="0.15"/>
+<text x="752" y="101" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#34d399">阶段 4</text>
+<text x="752" y="122" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="17" font-weight="700" fill="#e2e8f0">编译发布</text>
+<text x="754" y="160" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 数据编译</text>
+<text x="754" y="187" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 版本管理</text>
+<text x="754" y="214" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• OTA 更新</text>
+<text x="754" y="241" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 灰度发布</text>
+<line x1="752" y1="262" x2="928" y2="262" stroke="#1e293b"/>
+<text x="754" y="285" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#34d399">输出：车载数据</text>
+<text x="754" y="306" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">周期：持续更新</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#34d399"/>
+  </marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/>
+  </marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/>
+  </marker>
+</defs>
+<rect width="900" height="360" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="36" y="46" font-size="22" font-weight="700" fill="#e2e8f0">LIO-SAM 因子图结构</text>
+<circle cx="120" cy="120" r="30" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-width="2"/>
+<text x="120" y="126" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0" text-anchor="middle">x₁</text>
+<line x1="152" y1="120" x2="228" y2="120" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="260" cy="120" r="30" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-width="2"/>
+<text x="260" y="126" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0" text-anchor="middle">x₂</text>
+<line x1="292" y1="120" x2="368" y2="120" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="400" cy="120" r="30" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-width="2"/>
+<text x="400" y="126" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0" text-anchor="middle">x₃</text>
+<line x1="432" y1="120" x2="508" y2="120" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="540" cy="120" r="30" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-width="2"/>
+<text x="540" y="126" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0" text-anchor="middle">x₄</text>
+<line x1="572" y1="120" x2="648" y2="120" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="680" cy="120" r="30" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-width="2"/>
+<text x="680" y="126" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0" text-anchor="middle">x₅</text>
+<text x="410" y="104" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">位姿节点</text>
+<line x1="120" y1="152" x2="120" y2="206" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="86" y="208" width="68" height="36" rx="8" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="120" y="231" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">GPS</text>
+<line x1="260" y1="152" x2="260" y2="206" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="226" y="208" width="68" height="36" rx="8" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="260" y="231" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">IMU</text>
+<line x1="400" y1="152" x2="400" y2="206" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="366" y="208" width="68" height="36" rx="8" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="400" y="231" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">IMU</text>
+<line x1="540" y1="152" x2="540" y2="206" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="506" y="208" width="68" height="36" rx="8" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="540" y="231" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">IMU</text>
+<line x1="680" y1="152" x2="680" y2="206" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="646" y="208" width="68" height="36" rx="8" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="680" y="231" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">IMU</text>
+<text x="830" y="230" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">里程计/传感器因子</text>
+<path d="M680,240 C660,330 170,330 120,248" fill="none" stroke="#f87171" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="400" y="322" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#f87171" text-anchor="middle">回环检测因子（回环边）</text>
+<text x="830" y="126" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">激光雷达扫描</text>
+<text x="830" y="146" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">→ 帧间配准</text>
+</svg>

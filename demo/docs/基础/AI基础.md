@@ -65,7 +65,7 @@ Transformer的编码器和解码器结构如下图3所示，编码器由自注�
 
 不妨用Python的“字典（Dict）”来类比这三个向量的作用（一种模糊映射关系）
 
-```
+```text
 Dict[Key] = Value     # Key-Value是实际映射关系中的键值对,
 Value_ = Dict[Query]  # 用Query去匹配Key以查询Value，
 # 在Python的Dict中Query和Key是精确配对的；

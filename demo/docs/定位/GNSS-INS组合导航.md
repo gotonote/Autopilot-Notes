@@ -31,11 +31,8 @@ GNSS 提供无漂移的绝对位置，INS 提供高频自主运动信息，两�
 | **GLONASS** | 俄罗斯 | 24+ | MEO |
 | **Galileo** | 欧盟 | 24+ | MEO |
 
-<!-- 插入一行空格 -->
 <p align="center"><img src="/legacy/imgs/gnss_constellation.svg" width="500" height="350"></p>
 <p align="center">图1. GNSS卫星星座示意图</p>
-<!-- 插入一行空格 -->
-
 ##### 1.1 定位原理
 
 GNSS定位基于**三边测量（Trilateration）**原理：
@@ -122,11 +119,8 @@ $$T = T_d + T_w = \frac{10^{-6} k_1 R_d P}{g_m} \cdot M_d + \frac{10^{-6} k_2 R_
 - 与接收机周围环境相关
 - 典型值：$1-5m$，极端情况可达$10m+$
 
-<!-- 插入一行空格 -->
 <p align="center"><img src="/legacy/imgs/multipath.svg" width="450" height="280"></p>
 <p align="center">图2. 多路径效应示意图</p>
-<!-- 插入一行空格 -->
-
 ##### 2.3 与接收机有关的误差
 
 **（1）接收机钟差**
@@ -263,11 +257,8 @@ $$\delta p(t) = \delta p_0 + \delta v_0 \cdot t + \frac{1}{2}(b_a + g \cdot \del
 - 加速度计零偏导致位置误差按$t^2$增长
 - 陀螺仪零偏导致位置误差按$t^3$增长
 
-<!-- 插入一行空格 -->
 <p align="center"><img src="/legacy/imgs/ins_drift.svg" width="550" height="300"></p>
 <p align="center">图3. INS误差随时间累积示意图</p>
-<!-- 插入一行空格 -->
-
 ##### 2.3 不同等级IMU性能
 
 | IMU等级 | 陀螺零偏 | 加速度计零偏 | 1小时位置误差 |

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#34d399"/>
+  </marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/>
+  </marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/>
+  </marker>
+</defs>
+<rect width="900" height="520" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="36" y="46" font-size="22" font-weight="700" fill="#e2e8f0">OpenDRIVE 参考线坐标系</text>
+<line x1="60" y1="300" x2="430" y2="300" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="210" y1="390" x2="210" y2="100" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="438" y="305" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">X（北）</text>
+<text x="196" y="90" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">Y（东）</text>
+<path d="M90,360 C220,330 330,280 410,150" fill="none" stroke="#38bdf8" stroke-width="3"/>
+<circle cx="210" cy="322" r="6" fill="#38bdf8"/>
+<text x="104" y="380" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#38bdf8">参考线 Reference Line</text>
+<line x1="210" y1="322" x2="300" y2="297" stroke="#34d399" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+<text x="295" y="318" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#34d399">s：沿参考线弧长</text>
+<line x1="210" y1="322" x2="242" y2="382" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow-amber)"/>
+<text x="252" y="380" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#f59e0b">t：横向偏移</text>
+<text x="330" y="130" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#a78bfa">h：高度（垂直纸面）</text>
+<rect x="480" y="76" width="390" height="210" rx="14" fill="#111c33" stroke="#1e293b"/>
+<text x="502" y="106" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">参考线参数化表示</text>
+<text x="502" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#e2e8f0">P(s,t,h) = P_ref(s) + R(θ(s)) · [t, h]ᵀ</text>
+<text x="502" y="184" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• P_ref(s)：参考线上 s 处坐标（样条 / 螺旋线 / 圆弧）</text>
+<text x="502" y="212" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• θ(s)：s 处参考线切线角度</text>
+<text x="502" y="240" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• R(θ)：二维旋转矩阵</text>
+<rect x="28" y="398" width="844" height="96" rx="14" fill="#111c33" stroke="#1e293b"/>
+<text x="46" y="424" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#a78bfa">几何元素类型</text>
+<rect x="46" y="442" width="156" height="34" rx="8" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
+<text x="124.0" y="464" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" text-anchor="middle" fill="#e2e8f0">Line：y = a·x + b</text>
+<rect x="212" y="442" width="172" height="34" rx="8" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
+<text x="298.0" y="464" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" text-anchor="middle" fill="#e2e8f0">Spiral：κ(s) = κ₀ + c·s</text>
+<rect x="394" y="442" width="156" height="34" rx="8" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
+<text x="472.0" y="464" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" text-anchor="middle" fill="#e2e8f0">Arc：κ = 1/R</text>
+<rect x="560" y="442" width="156" height="34" rx="8" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
+<text x="638.0" y="464" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" text-anchor="middle" fill="#e2e8f0">Poly3：三次多项式</text>
+<rect x="726" y="442" width="156" height="34" rx="8" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
+<text x="804.0" y="464" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" text-anchor="middle" fill="#e2e8f0">ParamPoly3：参数化三次曲线</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+  </marker>
+  <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/>
+  </marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#34d399"/>
+  </marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/>
+  </marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/>
+  </marker>
+</defs>
+<rect width="900" height="560" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="36" y="46" font-size="22" font-weight="700" fill="#e2e8f0">Lanelet2 核心元素架构</text>
+<rect x="36" y="76" width="500" height="214" rx="14" fill="#111c33" stroke="#1e293b"/>
+<text x="56" y="104" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399">Lanelet · 车道单元</text>
+<path d="M100,135 L430,120" stroke="#38bdf8" stroke-width="3" fill="none"/>
+<path d="M100,245 L430,230" stroke="#38bdf8" stroke-width="3" fill="none"/>
+<line x1="150" y1="188" x2="360" y2="178" stroke="#facc15" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="196" y="176" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#facc15">行驶方向</text>
+<circle cx="100" cy="135" r="6" fill="#34d399"/>
+<text x="108" y="127" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1">n1</text>
+<circle cx="100" cy="245" r="6" fill="#34d399"/>
+<text x="108" y="265" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1">n3</text>
+<circle cx="430" cy="120" r="6" fill="#34d399"/>
+<text x="406" y="112" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1">n2</text>
+<circle cx="430" cy="230" r="6" fill="#34d399"/>
+<text x="406" y="250" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1">n4</text>
+<text x="300" y="215" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0">Lanelet ID: 123</text>
+<text x="300" y="238" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">左边界 / 右边界 LineString</text>
+<rect x="556" y="76" width="308" height="214" rx="14" fill="#111c33" stroke="#1e293b"/>
+<text x="576" y="104" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">属性</text>
+<text x="580" y="136" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• type = lanelet</text>
+<text x="580" y="168" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• speed_limit = 50 km/h</text>
+<text x="580" y="200" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• location = urban</text>
+<text x="580" y="232" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">• 左/右边界：LineString</text>
+<rect x="36" y="310" width="404" height="96" rx="14" fill="#111c33" stroke="#a78bfa" stroke-opacity="0.5"/>
+<text x="54" y="338" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#a78bfa">Area · 区域</text>
+<text x="56" y="362" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">多边形区域：交叉口 / 停车场</text>
+<text x="56" y="386" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">Area ID: 456</text>
+<rect x="460" y="310" width="404" height="96" rx="14" fill="#111c33" stroke="#f59e0b" stroke-opacity="0.5"/>
+<text x="478" y="338" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#f59e0b">RegulatoryElement · 交通规则元素</text>
+<text x="480" y="362" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">type = speed_limit</text>
+<text x="480" y="386" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">value = 30   refs: [123]</text>
+<rect x="36" y="428" width="828" height="112" rx="14" fill="#111c33" stroke="#1e293b"/>
+<text x="56" y="454" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">拓扑关系</text>
+<rect x="70" y="472" width="150" height="44" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="145" y="499" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" text-anchor="middle" fill="#e2e8f0">Lanelet A</text>
+<line x1="222" y1="494" x2="296" y2="494" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="300" y="472" width="150" height="44" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="375" y="499" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" text-anchor="middle" fill="#e2e8f0">Lanelet B</text>
+<line x1="452" y1="494" x2="526" y2="494" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="530" y="472" width="150" height="44" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5"/>
+<text x="605" y="499" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" text-anchor="middle" fill="#e2e8f0">Lanelet C</text>
+<text x="150" y="532" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">前驱 predecessor</text>
+<text x="382" y="532" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">后继 successor</text>
+<text x="620" y="532" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#f59e0b" text-anchor="middle">相邻 neighbor（可选连接）</text>
+</svg>

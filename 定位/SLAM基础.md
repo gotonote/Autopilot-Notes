@@ -24,27 +24,8 @@ $$P(\mathbf{X}, \mathbf{M} | \mathbf{Z}, \mathbf{U})$$
 
 其中$\mathbf{Z} = \{\mathbf{z}_1, \mathbf{z}_2, ..., \mathbf{z}_n\}$为所有观测，$\mathbf{U} = \{\mathbf{u}_1, \mathbf{u}_2, ..., \mathbf{u}_n\}$为所有控制输入。
 
-<!-- 插入一行空格 -->
-> **图1. SLAM问题示意图**：机器人在未知环境中运动，同时估计自身轨迹和构建环境地图。
->
-> ```
->      时刻t1          时刻t2          时刻t3
->      ┌───┐          ┌───┐          ┌───┐
->      │ R │───────▶│ R │───────▶│ R │  (机器人轨迹)
->      └───┘          └───┘          └───┘
->        │              │              │
->        ▼              ▼              ▼
->     观测z₁         观测z₂         观测z₃
->        │              │              │
->        ▼              ▼              ▼
->     ┌─────────────────────────────────┐
->     │          构建中的地图           │
->     │   ×  ×     ×  ×     ×  ×       │
->     │     (环境路标点/landmarks)      │
->     └─────────────────────────────────┘
-> ```
-<!-- 插入一行空格 -->
-
+<p align="center"><img src="./imgs/slam-problem.svg" width="820" height="328"></p>
+<p align="center">图1. SLAM 问题示意图：机器人在未知环境中运动，同时估计自身轨迹并构建环境地图</p>
 ### 2. SLAM的核心挑战
 
 SLAM问题之所以困难，主要源于以下几个核心挑战：
@@ -105,7 +86,6 @@ $$\mathbf{z}_t = h(\mathbf{x}_t) + \mathbf{v}_t$$
 
 根据使用的主要传感器不同，SLAM可以分为**视觉SLAM**（Visual SLAM）和**激光SLAM**（LiDAR SLAM）两大类。
 
-<!-- 插入一行空格 -->
 > **图2. 视觉SLAM与激光SLAM对比**
 >
 > | 特性 | 视觉SLAM | 激光SLAM |
@@ -117,8 +97,6 @@ $$\mathbf{z}_t = h(\mathbf{x}_t) + \mathbf{v}_t$$
 > | 适用场景 | 室内/室外 | 室内/室外 |
 > | 精度 | 中等 | 高 |
 > | 代表算法 | ORB-SLAM, LSD-SLAM | LOAM, Cartographer |
-<!-- 插入一行空格 -->
-
 ### 1. 视觉SLAM
 
 #### 1.1 基本原理
@@ -233,11 +211,8 @@ ORB-SLAM是视觉SLAM领域最具影响力的开源算法之一，由Raul Mur-Ar
 
 **系统架构**：
 
-<!-- 插入一行空格 -->
 <p align="center"><img src="../imgs/orb_slam_arch.svg" width="550" height="400"></p>
 <p align="center">图3. ORB-SLAM系统架构</p>
-<!-- 插入一行空格 -->
-
 **主要流程**：
 1. **Tracking线程**：实时跟踪相机位姿，确定何时插入新关键帧
 2. **Local Mapping线程**：处理新关键帧，进行局部BA优化
@@ -307,25 +282,8 @@ LIO-SAM（Lidar Inertial Odometry via Smoothing and Mapping）融合了激光雷
 3. **GPS因子**：全局位置约束（可选）
 4. **回环因子**：检测回环后的位姿约束
 
-<!-- 插入一行空格 -->
-> **图4. LIO-SAM因子图结构**
->
-> ```
->  机器人状态 x₁ ──x₂ ──x₃ ──x₄ ──x₅ ... (位姿节点)
->       │      │     │     │     │
->       │      │     │     │     │
->      GPS    IMU   IMU   IMU   IMU   (里程计因子)
->       │      │     │     │     │
->       └──────┴─────┴─────┴─────┘
->              │
->              ▼
->         激光雷达扫描
->              │
->              ▼
->         回环检测因子 ←────── 回环边
-> ```
-<!-- 插入一行空格 -->
-
+<p align="center"><img src="./imgs/slam-factor-graph.svg" width="820" height="328"></p>
+<p align="center">图4. LIO-SAM 因子图结构</p>
 ### 3. 其他重要算法
 
 #### 3.1 VINS-Mono / VINS-Fusion
