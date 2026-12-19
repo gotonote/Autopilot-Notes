@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="520" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">ECEF 地心地固坐标系</text>
+<ellipse cx="360" cy="290" rx="180" ry="150" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-width="2"/>
+<ellipse cx="360" cy="290" rx="180" ry="42" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-dasharray="6 5"/>
+<line x1="360" y1="480" x2="360" y2="92" stroke="#f87171" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="372" y="105" font-size="15" fill="#f87171" font-family="ui-monospace, Menlo, monospace">Z（北极）</text>
+<circle cx="530" cy="330" r="6" fill="#f87171"/>
+<line x1="360" y1="290" x2="600" y2="365" stroke="#f87171" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="612" y="374" font-size="15" fill="#f87171" font-family="ui-monospace, Menlo, monospace">X（λ=0°, φ=0°）</text>
+<line x1="360" y1="290" x2="170" y2="400" stroke="#f87171" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="108" y="424" font-size="15" fill="#f87171" font-family="ui-monospace, Menlo, monospace">Y</text>
+<circle cx="360" cy="290" r="5" fill="#e2e8f0"/>
+<text x="330" y="318" font-size="15" fill="#e2e8f0" font-family="ui-monospace, Menlo, monospace">O（地心）</text>
+<line x1="180" y1="290" x2="540" y2="290" stroke="#64748b" stroke-dasharray="5 5"/>
+<text x="186" y="280" font-size="13" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">赤道</text>
+<text x="592" y="145" font-size="13" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">本初子午线</text>
+<line x1="360" y1="290" x2="485" y2="290" stroke="#facc15" stroke-width="2"/>
+<text x="420" y="312" font-size="13" fill="#facc15" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">a（长半轴）</text>
+<line x1="360" y1="290" x2="360" y2="150" stroke="#facc15" stroke-width="2"/>
+<text x="372" y="225" font-size="13" fill="#facc15" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">b（短半轴）</text>
+<text x="34" y="478" font-size="13" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">三轴在原点正交：X 指向本初子午线与赤道交点，Z 指向北极，Y 与 X、Z 构成右手系</text>
+</svg>

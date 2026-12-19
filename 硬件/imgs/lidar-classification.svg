@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="410" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">激光雷达分类</text>
+<text x="450" y="98" font-size="18" font-weight="700" fill="#e2e8f0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">激光雷达</text>
+<line x1="450" y1="110" x2="450" y2="140" stroke="#94a3b8" stroke-width="2"/>
+<line x1="160" y1="140" x2="740" y2="140" stroke="#94a3b8" stroke-width="2"/>
+<line x1="160" y1="140" x2="160" y2="168" stroke="#38bdf8" stroke-width="2"/>
+<rect x="35" y="168" width="250" height="48" rx="10" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-opacity="0.6"/>
+<text x="160" y="199" font-size="16" font-weight="700" fill="#38bdf8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">机械旋转式</text>
+<rect x="35" y="244" width="250" height="30" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="160" y="264" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">360° 旋转扫描</text>
+<rect x="35" y="282" width="250" height="30" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="160" y="302" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">内部镜片实现垂直线束</text>
+<rect x="35" y="320" width="250" height="30" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="160" y="340" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">耐用稳定，车顶布置</text>
+<line x1="450" y1="140" x2="450" y2="168" stroke="#a78bfa" stroke-width="2"/>
+<rect x="325" y="168" width="250" height="48" rx="10" fill="#a78bfa" fill-opacity="0.15" stroke="#a78bfa" stroke-opacity="0.6"/>
+<text x="450" y="199" font-size="16" font-weight="700" fill="#a78bfa" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">混合半固态</text>
+<rect x="325" y="244" width="250" height="30" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="450" y="264" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">转镜</text>
+<rect x="325" y="282" width="250" height="30" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="450" y="302" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">硅基 MEMS</text>
+<rect x="325" y="320" width="250" height="30" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="450" y="340" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">振镜 + 转镜</text>
+<rect x="325" y="358" width="250" height="30" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="450" y="378" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">旋转透射棱镜</text>
+<line x1="740" y1="140" x2="740" y2="168" stroke="#34d399" stroke-width="2"/>
+<rect x="615" y="168" width="250" height="48" rx="10" fill="#34d399" fill-opacity="0.15" stroke="#34d399" stroke-opacity="0.6"/>
+<text x="740" y="199" font-size="16" font-weight="700" fill="#34d399" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">全固态</text>
+<rect x="615" y="244" width="250" height="30" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="740" y="264" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">Flash 快闪</text>
+<rect x="615" y="282" width="250" height="30" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="740" y="302" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">OPA 相控阵</text>
+<rect x="615" y="320" width="250" height="30" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="740" y="340" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">统称非扫描式</text>
+</svg>

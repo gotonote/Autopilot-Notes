@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="480" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">东北天坐标系（ENU）</text>
+<circle cx="280" cy="280" r="150" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-width="2"/>
+<path d="M140,220 Q280,120 420,220" fill="none" stroke="#38bdf8" stroke-opacity="0.4" stroke-dasharray="5 5"/>
+<circle cx="360" cy="138" r="6" fill="#facc15"/>
+<text x="320" y="124" font-size="13" fill="#facc15" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">base 点</text>
+<path d="M240,208 L480,158 L550,238 L310,288 Z" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-width="2"/>
+<line x1="360" y1="138" x2="530" y2="158" stroke="#34d399" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="540" y="162" font-size="15" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">E（东）</text>
+<line x1="360" y1="138" x2="230" y2="200" stroke="#34d399" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="165" y="210" font-size="15" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">N（北）</text>
+<line x1="360" y1="138" x2="360" y2="43" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#aa)"/>
+<text x="370" y="54" font-size="15" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">U（天）</text>
+<circle cx="280" cy="280" r="4" fill="#e2e8f0"/>
+<text x="290" y="300" font-size="13" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">O 地心</text>
+<text x="34" y="450" font-size="13" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">ECEF 经过平移与旋转，将原点移至选中的球面 base 点，三个轴分别指向东、北、天顶</text>
+</svg>

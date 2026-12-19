@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="390" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">OpenCV 与 OpenGL/NeRF 相机坐标系差异</text>
+<rect x="50" y="80" width="360" height="230" rx="14" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.4"/>
+<text x="230" y="112" font-size="16" font-weight="700" fill="#38bdf8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">OpenCV / COLMAP 相机坐标系</text>
+<line x1="230" y1="230" x2="340" y2="230" stroke="#f87171" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="348" y="234" font-size="13" fill="#f87171" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">X 右</text>
+<line x1="230" y1="230" x2="230" y2="300" stroke="#34d399" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="212" y="316" font-size="13" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Y 下</text>
+<circle cx="230" cy="230" r="5" fill="#facc15"/>
+<text x="236" y="220" font-size="12" fill="#facc15" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Z 向前（纸外）⊙</text>
+<rect x="490" y="80" width="360" height="230" rx="14" fill="#111c33" stroke="#34d399" stroke-opacity="0.4"/>
+<text x="670" y="112" font-size="16" font-weight="700" fill="#34d399" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">OpenGL / NeRF 相机坐标系</text>
+<line x1="670" y1="230" x2="780" y2="230" stroke="#f87171" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="788" y="234" font-size="13" fill="#f87171" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">X 右</text>
+<line x1="670" y1="230" x2="670" y2="160" stroke="#34d399" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="652" y="150" font-size="13" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Y 上</text>
+<circle cx="670" cy="230" r="5" fill="#facc15"/>
+<text x="676" y="220" font-size="12" fill="#facc15" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Z 向后（纸内）⊗</text>
+<text x="450" y="342" font-size="15" font-weight="700" fill="#facc15" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">(X, Y, Z) → (X, −Y, −Z)</text>
+<text x="34" y="372" font-size="13" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">两种相机坐标系约定下，方向向量的 Y、Z 分量符号相反</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="460" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">激光雷达与 IMU 外参标定</text>
+<rect x="60" y="100" width="230" height="230" rx="14" fill="#111c33" stroke="#1e293b"/>
+<text x="80" y="130" font-size="14" font-weight="700" fill="#38bdf8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">世界坐标系 {E}</text>
+<text x="80" y="162" font-size="13" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">原点：地图 / 全局坐标</text>
+<circle cx="700" cy="130" r="8" fill="#facc15"/>
+<text x="716" y="135" font-size="14" fill="#facc15" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">Target P</text>
+<rect x="150" y="250" width="160" height="130" rx="12" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.6"/>
+<text x="230" y="288" font-size="15" font-weight="700" fill="#34d399" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">{I} IMU</text>
+<text x="230" y="314" font-size="12" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">位姿轨迹</text>
+<text x="230" y="336" font-size="12" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">T_I^E(t)</text>
+<rect x="420" y="250" width="170" height="130" rx="12" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.6"/>
+<text x="505" y="288" font-size="15" font-weight="700" fill="#a78bfa" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">{L} LiDAR</text>
+<text x="505" y="314" font-size="12" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">位姿轨迹</text>
+<text x="505" y="336" font-size="12" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">T_L^E(t)</text>
+<line x1="230" y1="250" x2="690" y2="140" stroke="#34d399" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="505" y1="250" x2="692" y2="142" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="312" y1="315" x2="418" y2="315" stroke="#f59e0b" stroke-width="2" marker-start="url(#aa)" marker-end="url(#aa)"/>
+<text x="365" y="305" font-size="13" fill="#f59e0b" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">[R, T]</text>
+<text x="365" y="370" font-size="12" fill="#94a3b8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">外参（手眼标定求解）</text>
+<text x="34" y="430" font-size="13" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">通过比较 IMU 与激光雷达各自的运动轨迹，优化二者之间的外参 [R, T]</text>
+</svg>

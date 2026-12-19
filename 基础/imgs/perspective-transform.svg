@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="460" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">透视变换</text>
+<rect x="70" y="160" width="160" height="120" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-width="2"/>
+<text x="150" y="310" font-size="13" fill="#94a3b8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">原图（矩形）</text>
+<line x1="270" y1="220" x2="360" y2="220" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<polygon points="430,140 740,190 740,280 430,300" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-width="2"/>
+<line x1="430" y1="140" x2="800" y2="200" stroke="#34d399" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+<line x1="430" y1="300" x2="800" y2="270" stroke="#34d399" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+<circle cx="800" cy="235" r="4" fill="#facc15"/>
+<text x="780" y="222" font-size="12" fill="#facc15" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">灭点</text>
+<text x="585" y="320" font-size="13" fill="#34d399" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">透视变换：平行四边形 → 任意四边形</text>
+<text x="34" y="440" font-size="13" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">透视变换不保持平行关系，需要 4 对对应点求解 3×3 单应矩阵 H（3×3）</text>
+</svg>

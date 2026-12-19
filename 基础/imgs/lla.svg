@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="500" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">经纬高坐标系（WGS-84）</text>
+<ellipse cx="360" cy="300" rx="210" ry="105" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-width="2"/>
+<ellipse cx="360" cy="300" rx="150" ry="150" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-dasharray="5 5"/>
+<line x1="360" y1="300" x2="600" y2="300" stroke="#64748b" stroke-dasharray="5 5"/>
+<text x="590" y="320" font-size="13" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">赤道面</text>
+<circle cx="465" cy="175" r="6" fill="#facc15"/>
+<text x="475" y="167" font-size="15" fill="#facc15" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">P(λ, φ, h)</text>
+<line x1="360" y1="300" x2="465" y2="175" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M 445 300 A 85 85 0 0 0 414.7 234.9" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#ag)"/>
+<text x="450" y="295" font-size="14" fill="#34d399" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">φ 纬度</text>
+<line x1="465" y1="175" x2="520" y2="130" stroke="#f59e0b" stroke-width="2" marker-end="url(#aa)"/>
+<text x="526" y="128" font-size="13" fill="#f59e0b" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">h 大地高</text>
+<rect x="650" y="90" width="215" height="135" rx="12" fill="#111c33" stroke="#1e293b"/>
+<text x="668" y="118" font-size="13" font-weight="700" fill="#38bdf8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">大地坐标</text>
+<text x="668" y="148" font-size="13" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">φ：纬度</text>
+<text x="668" y="174" font-size="13" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">λ：经度</text>
+<text x="668" y="200" font-size="13" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">h：大地高</text>
+<text x="34" y="455" font-size="13" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">WGS-84 椭球：a = 6378137.0 m，b = 6356752.3142 m，f = 1/298.257223563</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="380" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">UPA 超声波雷达（前后测距）</text>
+<rect x="400" y="190" width="70" height="120" rx="14" fill="#e2e8f0"/>
+<path d="M 335 190 A 100 100 0 0 1 535 190" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4" transform="rotate(0,435,190)"/>
+<path d="M 335 310 A 100 100 0 0 1 535 310" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4" transform="rotate(0,435,310)"/>
+<ellipse cx="435" cy="240" rx="95" ry="55" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+<ellipse cx="435" cy="300" rx="95" ry="55" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+<text x="435" y="325" font-size="13" fill="#38bdf8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">前 / 后方近距离探测（0.15~2.5 m）</text>
+<text x="435" y="350" font-size="13" fill="#94a3b8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">UPA：主要用于测量前后方障碍物</text>
+<text x="34" y="70" font-size="13" fill="#94a3b8" font-family="PingFang SC, sans-serif">俯视示意</text>
+</svg>

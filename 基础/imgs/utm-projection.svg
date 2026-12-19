@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="480" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">UTM 横轴墨卡托投影</text>
+<circle cx="360" cy="270" r="130" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-width="2"/>
+<rect x="170" y="175" width="380" height="190" rx="60" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="360" y1="270" x2="600" y2="270" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="280" y1="200" x2="280" y2="340" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="360" y="150" font-size="14" fill="#38bdf8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">地球</text>
+<text x="360" y="400" font-size="14" fill="#f59e0b" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">横轴圆柱（轴线位于赤道平面）</text>
+<rect x="590" y="130" width="280" height="180" rx="12" fill="#111c33" stroke="#1e293b"/>
+<text x="606" y="164" font-size="13" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">• 横轴墨卡托投影（Transverse Mercator）</text>
+<text x="606" y="196" font-size="13" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">• 中央经线无变形</text>
+<text x="606" y="228" font-size="13" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">• 适用于南北向延伸区域</text>
+<text x="606" y="260" font-size="13" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">• 覆盖 80°S ~ 84°N</text>
+<text x="34" y="448" font-size="13" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif">UTM 将地球按经度划分为 60 个 6° 带，每个带独立采用横轴墨卡托投影</text>
+</svg>
