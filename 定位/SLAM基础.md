@@ -1,6 +1,6 @@
 # 3.1 SLAM 基础
 
-> 🎛️ 交互式阅读：[https://gotonote.github.io/Autopilot-Notes/定位/SLAM%E5%9F%BA%E7%A1%80](https://gotonote.github.io/Autopilot-Notes/定位/SLAM%E5%9F%BA%E7%A1%80)
+> 🎛️ 交互式阅读：[在线演示](https://gotonote.github.io/Autopilot-Notes/定位/SLAM基础)
 
 SLAM 在未知环境中一边估计自身位姿、一边构建地图，核心挑战在于不确定性、数据关联与长期漂移。
 
@@ -81,7 +81,7 @@ $$\mathbf{x}_t = f(\mathbf{x}_{t-1}, \mathbf{u}_t) + \mathbf{w}_t$$
 对于简单的差分驱动机器人，运动模型可以表示为：
 
 $$
-\begin{bmatrix} x_t \\ y_t \\ \theta_t \end{bmatrix} = 
+\begin{bmatrix} x_t \\ y_t \\ \theta_t \end{bmatrix} =
 \begin{bmatrix} x_{t-1} + v \Delta t \cos(\theta_{t-1}) \\ y_{t-1} + v \Delta t \sin(\theta_{t-1}) \\ \theta_{t-1} + \omega \Delta t \end{bmatrix} + \mathbf{w}_t
 $$
 

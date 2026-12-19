@@ -1,6 +1,6 @@
 # 3.4 GNSS-INS 组合导航
 
-> 🎛️ 交互式阅读：[https://gotonote.github.io/Autopilot-Notes/定位/GNSS-INS%E7%BB%84%E5%90%88%E5%AF%BC%E8%88%AA](https://gotonote.github.io/Autopilot-Notes/定位/GNSS-INS%E7%BB%84%E5%90%88%E5%AF%BC%E8%88%AA)
+> 🎛️ 交互式阅读：[在线演示](https://gotonote.github.io/Autopilot-Notes/定位/GNSS-INS组合导航)
 
 GNSS 提供无漂移的绝对位置，INS 提供高频自主运动信息，两者互补形成 GNSS-INS 组合导航系统。
 
@@ -57,7 +57,7 @@ GNSS使用**WGS-84（World Geodetic System 1984）**坐标系：
 
 坐标转换：
 
-$$\begin{bmatrix} X \\ Y \\ Z \end{bmatrix} = 
+$$\begin{bmatrix} X \\ Y \\ Z \end{bmatrix} =
 \begin{bmatrix} (N + h) \cos\phi \cos\lambda \\ (N + h) \cos\phi \sin\lambda \\ [N(1 - e^2) + h] \sin\phi \end{bmatrix}$$
 
 其中$N = \frac{a}{\sqrt{1 - e^2 \sin^2\phi}}$为卯酉圈曲率半径，$a$为椭球长半轴，$e$为第一偏心率。

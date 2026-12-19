@@ -89,7 +89,7 @@ $$\mathbf{x}_t = f(\mathbf{x}_{t-1}, \mathbf{u}_t) + \mathbf{w}_t$$
 对于简单的差分驱动机器人，运动模型可以表示为：
 
 $$
-\begin{bmatrix} x_t \\ y_t \\ \theta_t \end{bmatrix} = 
+\begin{bmatrix} x_t \\ y_t \\ \theta_t \end{bmatrix} =
 \begin{bmatrix} x_{t-1} + v \Delta t \cos(\theta_{t-1}) \\ y_{t-1} + v \Delta t \sin(\theta_{t-1}) \\ \theta_{t-1} + \omega \Delta t \end{bmatrix} + \mathbf{w}_t
 $$
 

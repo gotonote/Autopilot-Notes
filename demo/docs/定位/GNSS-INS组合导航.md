@@ -65,7 +65,7 @@ GNSS使用**WGS-84（World Geodetic System 1984）**坐标系：
 
 坐标转换：
 
-$$\begin{bmatrix} X \\ Y \\ Z \end{bmatrix} = 
+$$\begin{bmatrix} X \\ Y \\ Z \end{bmatrix} =
 \begin{bmatrix} (N + h) \cos\phi \cos\lambda \\ (N + h) \cos\phi \sin\lambda \\ [N(1 - e^2) + h] \sin\phi \end{bmatrix}$$
 
 其中$N = \frac{a}{\sqrt{1 - e^2 \sin^2\phi}}$为卯酉圈曲率半径，$a$为椭球长半轴，$e$为第一偏心率。

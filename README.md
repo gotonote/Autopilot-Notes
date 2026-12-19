@@ -24,7 +24,9 @@
 
 随着各大科技公司积极布局，**自动驾驶**成为新的技术风口。本仓库旨在系统性总结和分享自动驾驶技术方案，帮助开发者从入门到进阶全面掌握相关知识。
 
-除了 Markdown 笔记，仓库还在 [`demo/`](./demo/) 中提供了基于 **VitePress** 的交互式文档站点，把坐标系变换、相机投影、卡尔曼滤波、传感器覆盖范围、多传感器融合定位等抽象内容做成可以直接拖动参数的交互演示。
+本仓库由 **3 个章节、13 篇笔记**组成，每篇笔记按「导读 → 交互演示 → 详细内容」组织，并配齐公式、表格与示意图。
+
+除了 Markdown 笔记，仓库还在 [`demo/`](./demo/) 中提供了基于 **VitePress** 的交互式文档站点，内置 **14 个可交互演示**：坐标系变换、相机投影、卡尔曼滤波、逆透视变换 IPM、数据集对比、自注意力、Q-learning、传感器覆盖范围、算力预算、相机畸变、SLAM 回环、高精地图图层、融合定位仿真、GNSS 卫星可见性。
 
 ---
 
@@ -77,14 +79,21 @@
 
 ## 🎛️ 交互式演示
 
-| 演示 | 所属章节 | 可以体验什么 |
-|---|---|---|
-| [坐标系变换](https://gotonote.github.io/Autopilot-Notes/基础/坐标系) | 基础 1.1 | 拖动车辆位置与航向，观察载体坐标点到世界坐标的变换 |
-| [相机投影](https://gotonote.github.io/Autopilot-Notes/基础/相机模型) | 基础 1.2 | 调节焦距、相机高度、目标位置，实时看包围盒投影变化 |
-| [卡尔曼滤波](https://gotonote.github.io/Autopilot-Notes/基础/卡尔曼滤波) | 基础 1.3 | 调节过程噪声 Q 与观测噪声 R，观察估计曲线与 RMSE |
-| [数据集对比](https://gotonote.github.io/Autopilot-Notes/基础/数据集) | 基础 1.6 | 按任务筛选并对比 Argoverse / nuScenes 传感器配置 |
-| [传感器探索](https://gotonote.github.io/Autopilot-Notes/硬件/传感器) | 硬件 2.1 | 切换晴天/雨雾/夜间/隧道，查看各传感器有效范围与表现 |
-| [融合定位仿真](https://gotonote.github.io/Autopilot-Notes/定位/多传感器融合定位) | 定位 3.3 | 在 GNSS 遮挡区观察 IMU 漂移与融合定位的误差对比 |
+| 章节 | 页面 | 交互演示 | 在线体验 |
+|---|---|---|---|
+| 基础 | 1.1 坐标系 | 载体/世界坐标系变换 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/坐标系) |
+| 基础 | 1.2 相机模型 | 针孔相机投影 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/相机模型) |
+| 基础 | 1.3 卡尔曼滤波 | 过程噪声 Q / 观测噪声 R 调参 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/卡尔曼滤波) |
+| 基础 | 1.4 图像变换与三维重建 | 逆透视变换 IPM 透视对比 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/图像变换与三维重建) |
+| 基础 | 1.6 数据集 | Argoverse / nuScenes 筛选对比 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/数据集) |
+| 基础 | 1.7-1.10 AI 基础 | 自注意力权重 + Q-learning 网格世界 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/AI基础) |
+| 硬件 | 2.1 传感器 | 晴天/雨雾/夜间/隧道覆盖范围对比 | [打开](https://gotonote.github.io/Autopilot-Notes/硬件/传感器) |
+| 硬件 | 2.2-2.3 计算与辅助单元 | 帧率与模块耗时算力预算 | [打开](https://gotonote.github.io/Autopilot-Notes/硬件/计算与辅助单元) |
+| 硬件 | 2.4 传感器标定 | 相机径向畸变（桶形/枕形） | [打开](https://gotonote.github.io/Autopilot-Notes/硬件/传感器标定) |
+| 定位 | 3.1 SLAM 基础 | 里程计漂移与回环校正 | [打开](https://gotonote.github.io/Autopilot-Notes/定位/SLAM基础) |
+| 定位 | 3.2 高精地图 | 高精地图图层开关 | [打开](https://gotonote.github.io/Autopilot-Notes/定位/高精地图) |
+| 定位 | 3.3 多传感器融合定位 | GNSS 遮挡下 GNSS/IMU/融合 RMSE 对比 | [打开](https://gotonote.github.io/Autopilot-Notes/定位/多传感器融合定位) |
+| 定位 | 3.4 GNSS-INS 组合导航 | 卫星仰角截止与 HDOP | [打开](https://gotonote.github.io/Autopilot-Notes/定位/GNSS-INS组合导航) |
 
 ---
 
