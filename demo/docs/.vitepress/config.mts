@@ -12,6 +12,7 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
+      { text: '学习路线', link: '/学习路线' },
       { text: '基础', link: '/基础/' },
       { text: '硬件', link: '/硬件/' },
       { text: '定位', link: '/定位/' }
@@ -61,8 +62,16 @@ export default defineConfig({
     socialLinks: [
       { icon: 'github', link: 'https://github.com/gotonote/Autopilot-Notes' }
     ],
+    docFooter: {
+      prev: '上一篇',
+      next: '下一篇'
+    },
+    editLink: {
+      pattern: 'https://github.com/gotonote/Autopilot-Notes/edit/main/demo/docs/:path',
+      text: '在 GitHub 编辑此页'
+    },
     footer: {
-      message: '交互式内容 Demo',
+      message: '系统性学习自动驾驶技术的开源知识库',
       copyright: 'MIT License'
     }
   }

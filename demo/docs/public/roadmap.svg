@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+</defs>
+<rect width="1000" height="460" rx="18" fill="#0b1220" stroke="#1e293b"/>
+<text x="36" y="46" font-size="22" font-weight="700" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, system-ui, sans-serif">自动驾驶笔记 · 推荐学习路线</text>
+<text x="36" y="72" font-size="13" fill="#94a3b8" font-family="PingFang SC, sans-serif">先建立空间与不确定性直觉，再理解硬件边界，最后进入多传感器融合定位</text>
+<g font-family="PingFang SC, Microsoft YaHei, system-ui, sans-serif">
+  <rect x="36" y="104" width="280" height="270" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.55"/>
+  <text x="58" y="138" font-size="13" fill="#38bdf8">阶段一</text>
+  <text x="58" y="168" font-size="20" font-weight="700" fill="#e2e8f0">基础</text>
+  <text x="58" y="204" font-size="13" fill="#cbd5e1">1.1 坐标系 → 1.2 相机模型与投影</text>
+  <text x="58" y="232" font-size="13" fill="#cbd5e1">1.3 卡尔曼滤波 → 1.4-1.5 图像变换与三维重建</text>
+  <text x="58" y="260" font-size="13" fill="#cbd5e1">1.6 数据集 → 1.7-1.10 AI 基础</text>
+  <rect x="58" y="286" width="118" height="28" rx="14" fill="#38bdf8" fill-opacity="0.14"/>
+  <text x="117" y="305" font-size="11" fill="#38bdf8" text-anchor="middle">4 个交互实验</text>
+  <text x="58" y="344" font-size="12" fill="#94a3b8">目标：理解投影、坐标与状态估计</text>
+
+  <line x1="322" y1="238" x2="354" y2="238" stroke="#64748b" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <rect x="360" y="104" width="280" height="270" rx="16" fill="#111c33" stroke="#34d399" stroke-opacity="0.55"/>
+  <text x="382" y="138" font-size="13" fill="#34d399">阶段二</text>
+  <text x="382" y="168" font-size="20" font-weight="700" fill="#e2e8f0">硬件</text>
+  <text x="382" y="204" font-size="13" fill="#cbd5e1">2.1 传感器原理、参数与边界</text>
+  <text x="382" y="232" font-size="13" fill="#cbd5e1">2.2-2.3 计算单元与辅助单元</text>
+  <text x="382" y="260" font-size="13" fill="#cbd5e1">2.4 内参/外参标定与在线标定</text>
+  <rect x="382" y="286" width="118" height="28" rx="14" fill="#34d399" fill-opacity="0.14"/>
+  <text x="441" y="305" font-size="11" fill="#34d399" text-anchor="middle">3 个交互实验</text>
+  <text x="382" y="344" font-size="12" fill="#94a3b8">目标：知道各传感器能看多远、怎么对齐</text>
+
+  <line x1="646" y1="238" x2="678" y2="238" stroke="#64748b" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <rect x="684" y="104" width="280" height="270" rx="16" fill="#111c33" stroke="#a78bfa" stroke-opacity="0.55"/>
+  <text x="706" y="138" font-size="13" fill="#a78bfa">阶段三</text>
+  <text x="706" y="168" font-size="20" font-weight="700" fill="#e2e8f0">定位</text>
+  <text x="706" y="204" font-size="13" fill="#cbd5e1">3.1 SLAM 基础 → 3.2 高精地图</text>
+  <text x="706" y="232" font-size="13" fill="#cbd5e1">3.3 多传感器融合定位</text>
+  <text x="706" y="260" font-size="13" fill="#cbd5e1">3.4 GNSS-INS 组合导航</text>
+  <rect x="706" y="286" width="118" height="28" rx="14" fill="#a78bfa" fill-opacity="0.14"/>
+  <text x="765" y="305" font-size="11" fill="#a78bfa" text-anchor="middle">3 个交互实验</text>
+  <text x="706" y="344" font-size="12" fill="#94a3b8">目标：理解「我在哪」与多源互补</text>
+</g>
+<text x="36" y="418" font-size="13" fill="#94a3b8" font-family="PingFang SC, sans-serif">每个阶段建议：先看「本节要点」建立框架 → 动手玩交互演示 → 阅读详细内容 → 用自己的话复述结论</text>
+</svg>

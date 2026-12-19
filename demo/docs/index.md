@@ -10,6 +10,9 @@ hero:
       text: 从基础开始
       link: /基础/
     - theme: alt
+      text: 查看学习路线
+      link: /学习路线
+    - theme: alt
       text: 体验融合定位
       link: /定位/多传感器融合定位
 
