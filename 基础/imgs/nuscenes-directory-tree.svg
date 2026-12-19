@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="450" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">nuScenes 数据集组成</text>
+<text x="40" y="95" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#38bdf8">nuScenes 数据集目录</text>
+<line x1="55" y1="96" x2="55" y2="152" stroke="#475569"/>
+<line x1="55" y1="152" x2="80" y2="152" stroke="#475569"/>
+<rect x="84" y="130" width="180" height="44" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="174" y="158" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">maps/</text>
+<text x="286" y="158" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">高精地图（HD Map）数据</text>
+<line x1="55" y1="96" x2="55" y2="226" stroke="#475569"/>
+<line x1="55" y1="226" x2="80" y2="226" stroke="#475569"/>
+<rect x="84" y="204" width="180" height="44" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="174" y="232" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">samples/</text>
+<text x="286" y="232" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">关键帧传感器数据（22 个关键帧/scene）</text>
+<line x1="55" y1="96" x2="55" y2="300" stroke="#475569"/>
+<line x1="55" y1="300" x2="80" y2="300" stroke="#475569"/>
+<rect x="84" y="278" width="180" height="44" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="174" y="306" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">sweeps/</text>
+<text x="286" y="306" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">非关键帧传感器数据（约 400 帧/scene）</text>
+<line x1="55" y1="96" x2="55" y2="374" stroke="#475569"/>
+<line x1="55" y1="374" x2="80" y2="374" stroke="#475569"/>
+<rect x="84" y="352" width="180" height="44" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="174" y="380" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">v1.0-mini/</text>
+<text x="286" y="380" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">数据表 json：scene / sample / sample_data / annotation 等</text>
+</svg>

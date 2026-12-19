@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="420" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">逆透视变换处理效果</text>
+<text x="210" y="92" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#38bdf8" text-anchor="middle">原图：透视相机视角</text>
+<polygon points="40,330 380,330 300,120 120,120" fill="#1e293b" stroke="#475569"/>
+<line x1="180" y1="120" x2="160" y2="330" stroke="#facc15" stroke-width="2" stroke-dasharray="10 7"/>
+<line x1="210" y1="120" x2="130" y2="330" stroke="#facc15" stroke-width="2" stroke-dasharray="10 7"/>
+<line x1="240" y1="120" x2="100" y2="330" stroke="#facc15" stroke-width="2" stroke-dasharray="10 7"/>
+<line x1="120" y1="120" x2="40" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="300" y1="120" x2="380" y2="330" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="400" y1="225" x2="490" y2="225" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="445" y="210" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">IPM</text>
+<text x="660" y="92" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#34d399" text-anchor="middle">BEV：逆透视变换后</text>
+<rect x="500" y="120" width="320" height="210" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+<line x1="560" y1="125" x2="560" y2="325" stroke="#facc15" stroke-width="2" stroke-dasharray="10 7"/>
+<line x1="660" y1="125" x2="660" y2="325" stroke="#facc15" stroke-width="2" stroke-dasharray="10 7"/>
+<line x1="760" y1="125" x2="760" y2="325" stroke="#facc15" stroke-width="2" stroke-dasharray="10 7"/>
+<text x="450" y="385" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">透视图中近大远小、车道线收敛；IPM 将地面平面拉正为俯视图后，平行车道线恢复平行</text>
+</svg>

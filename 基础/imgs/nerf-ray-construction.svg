@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="860" height="470" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">相机坐标系下的射线构造</text>
+<line x1="130" y1="260" x2="780" y2="260" stroke="#64748b" stroke-width="1.5"/>
+<text x="790" y="264" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Z</text>
+<line x1="300" y1="100" x2="300" y2="400" stroke="#38bdf8" stroke-width="4"/>
+<text x="270" y="90" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#38bdf8">图像平面</text>
+<line x1="130" y1="260" x2="130" y2="115" stroke="#e2e8f0" stroke-width="2" marker-end="url(#a)"/>
+<text x="105" y="112" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Y</text>
+<line x1="130" y1="260" x2="130" y2="410" stroke="#e2e8f0" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="130" cy="260" r="7" fill="#facc15"/>
+<text x="60" y="285" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#facc15">光心 C (0,0,0)</text>
+<circle cx="300" cy="175" r="6" fill="#f87171"/>
+<text x="310" y="165" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#f87171">像素中心 (u,v)</text>
+<line x1="300" y1="175" x2="360" y2="175" stroke="#f59e0b" stroke-dasharray="3 3" marker-end="url(#aa)"/>
+<text x="365" y="170" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#f59e0b">u - c_x</text>
+<line x1="300" y1="175" x2="300" y2="260" stroke="#f59e0b" stroke-dasharray="3 3" marker-end="url(#aa)"/>
+<text x="308" y="218" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#f59e0b">v - c_y</text>
+<line x1="130" y1="260" x2="300" y2="175" stroke="#34d399" stroke-width="2"/>
+<line x1="300" y1="175" x2="620" y2="60" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ag)"/>
+<text x="520" y="90" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#34d399">射线方向 d</text>
+<text x="34" y="445" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">像素坐标减去主点后归一化，得到相机坐标系下的射线方向；再用 c2w 变换到世界坐标系</text>
+</svg>

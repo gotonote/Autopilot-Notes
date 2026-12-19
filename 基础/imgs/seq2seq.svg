@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="960" height="420" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">Sequence-to-Sequence 模型</text>
+<rect x="40" y="120" width="210" height="90" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="145.0" y="145" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">输入序列</text>
+<text x="145.0" y="167" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">不定长源语言序列</text>
+<text x="145.0" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">例：今天天气很好</text>
+<rect x="300" y="120" width="190" height="90" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="395.0" y="145" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="middle">编码器</text>
+<text x="395.0" y="167" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Encoder</text>
+<text x="395.0" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">提取语义表示</text>
+<rect x="540" y="140" width="160" height="50" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="620.0" y="165" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">上下文 Context</text>
+<rect x="750" y="120" width="170" height="90" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="835.0" y="145" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">解码器</text>
+<text x="835.0" y="167" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Decoder</text>
+<text x="835.0" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">生成目标序列</text>
+<line x1="254" y1="165" x2="294" y2="165" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="494" y1="165" x2="534" y2="165" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="704" y1="165" x2="744" y2="165" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="835" y1="214" x2="835" y2="264" stroke="#34d399" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="740" y="270" width="190" height="64" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="835.0" y="295" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">输出序列</text>
+<text x="835.0" y="317" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">例：The weather is nice</text>
+<text x="450" y="390" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">seq2seq：输入不定长序列，输出不定长序列；典型任务为机器翻译</text>
+</svg>

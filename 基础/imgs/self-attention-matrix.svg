@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 440" width="950" height="440">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="950" height="440" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">自注意力矩阵运算</text>
+<text x="70" y="120" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#38bdf8">Q = X · W_Q</text>
+<text x="70" y="160" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#34d399">K = X · W_K</text>
+<text x="70" y="200" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#f59e0b">V = X · W_V</text>
+<rect x="360" y="96" width="180" height="60" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="450.0" y="121" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">Q · Kᵀ</text>
+<rect x="360" y="186" width="180" height="60" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="450.0" y="211" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">/ √d_k</text>
+<rect x="560" y="140" width="190" height="70" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="655.0" y="165" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">softmax</text>
+<rect x="770" y="140" width="140" height="70" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="840.0" y="165" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">· V → Z</text>
+<line x1="544" y1="126" x2="555" y2="166" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="544" y1="216" x2="555" y2="186" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="754" y1="175" x2="764" y2="175" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="260" y="285" width="530" height="70" rx="12" fill="#111c33" stroke="#1e293b"/>
+<text x="525" y="326" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#e2e8f0" text-anchor="middle">Attention(Q,K,V) = softmax(QKᵀ / √d_k) V</text>
+<text x="34" y="410" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">把所有输入词向量堆叠为矩阵 X，则自注意力可以简写成矩阵运算；除以 √d_k 防止点积过大导致 softmax 梯度消失</text>
+</svg>

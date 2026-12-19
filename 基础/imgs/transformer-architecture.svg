@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 550" width="950" height="550">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="950" height="550" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">典型 Transformer 编码器-解码器结构</text>
+<rect x="60" y="90" width="330" height="400" rx="14" fill="#38bdf8" fill-opacity="0.06" stroke="#38bdf8" stroke-opacity="0.4"/>
+<text x="225" y="116" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">编码器 × N</text>
+<rect x="95" y="132" width="260" height="54" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="225.0" y="157" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">Multi-Head Self-Attention</text>
+<rect x="95" y="200" width="260" height="44" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="225.0" y="225" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">Add & Norm</text>
+<rect x="95" y="258" width="260" height="54" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="225.0" y="283" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">Feed Forward</text>
+<rect x="95" y="326" width="260" height="44" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="225.0" y="351" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">Add & Norm</text>
+<line x1="225" y1="186" x2="225" y2="200" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="225" y1="244" x2="225" y2="258" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="225" y1="312" x2="225" y2="326" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="225" y1="390" x2="225" y2="404" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="95" y="408" width="260" height="50" rx="10" fill="#94a3b8" fill-opacity="0.12" stroke="#94a3b8" stroke-opacity="0.55"/>
+<text x="225.0" y="433" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#94a3b8" text-anchor="middle">输入嵌入 + 位置编码</text>
+<rect x="560" y="90" width="330" height="400" rx="14" fill="#34d399" fill-opacity="0.06" stroke="#34d399" stroke-opacity="0.4"/>
+<text x="725" y="116" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">解码器 × N</text>
+<rect x="595" y="132" width="260" height="50" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="725.0" y="157" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">Masked Multi-Head Attention</text>
+<rect x="595" y="194" width="260" height="34" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="725.0" y="219" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">Add & Norm</text>
+<rect x="595" y="240" width="260" height="50" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="725.0" y="265" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">Cross-Attention（Encoder-Decoder）</text>
+<rect x="595" y="302" width="260" height="34" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="725.0" y="327" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">Add & Norm</text>
+<rect x="595" y="348" width="260" height="50" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="725.0" y="373" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">Feed Forward</text>
+<rect x="595" y="410" width="260" height="34" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="725.0" y="435" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">Add & Norm</text>
+<line x1="725" y1="182" x2="725" y2="194" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="725" y1="228" x2="725" y2="240" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="725" y1="290" x2="725" y2="302" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="725" y1="398" x2="725" y2="410" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="392" y1="265" x2="590" y2="265" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#aa)"/>
+<text x="492" y="252" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#f59e0b" text-anchor="middle">编码器输出 K,V</text>
+<text x="225" y="520" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">编码器输入</text>
+<text x="725" y="520" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">解码器输入（已生成 token / 目标序列）</text>
+<text x="492" y="505" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">编码器-解码器各堆叠 N=6 层，权重不共享</text>
+</svg>

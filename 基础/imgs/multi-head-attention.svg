@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 440" width="950" height="440">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="950" height="440" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">多头注意力（Multi-Head Attention）</text>
+<rect x="30" y="190" width="150" height="60" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="105.0" y="215" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">Q K V 输入</text>
+<rect x="250" y="90" width="230" height="60" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="365.0" y="115" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">Head 1：缩放点积注意力</text>
+<line x1="182" y1="220" x2="244" y2="120" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="484" y1="120" x2="558" y2="220" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="250" y="185" width="230" height="60" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="365.0" y="210" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">Head 2：缩放点积注意力</text>
+<line x1="182" y1="220" x2="244" y2="215" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="484" y1="215" x2="558" y2="220" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="250" y="280" width="230" height="60" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="365.0" y="305" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">Head 3：缩放点积注意力</text>
+<line x1="182" y1="220" x2="244" y2="310" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="484" y1="310" x2="558" y2="220" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="560" y="170" width="160" height="90" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="640.0" y="195" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="middle">Concat</text>
+<text x="640.0" y="217" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">拼接各头输出</text>
+<rect x="760" y="170" width="160" height="90" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="840.0" y="195" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">线性变换 W_O</text>
+<text x="840.0" y="217" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">得到最终输出</text>
+<line x1="724" y1="215" x2="756" y2="215" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<text x="34" y="410" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">多头注意力让模型在多个表示子空间中并行关注不同位置关系，再拼接并通过线性层融合</text>
+</svg>

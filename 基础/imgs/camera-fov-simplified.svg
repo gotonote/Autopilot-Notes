@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="500" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">简化相机模型：视场角与焦距</text>
+<line x1="90" y1="250" x2="830" y2="250" stroke="#64748b" stroke-dasharray="6 5"/>
+<ellipse cx="430" cy="250" rx="26" ry="95" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="2"/>
+<line x1="430" y1="155" x2="810" y2="110" stroke="#facc15" stroke-width="1.5"/>
+<line x1="430" y1="345" x2="810" y2="390" stroke="#facc15" stroke-width="1.5"/>
+<line x1="430" y1="155" x2="90" y2="250" stroke="#facc15" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/>
+<line x1="430" y1="345" x2="90" y2="250" stroke="#facc15" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/>
+<rect x="810" y="90" width="16" height="320" rx="3" fill="#e2e8f0"/>
+<text x="818" y="80" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">图像平面</text>
+<text x="430" y="135" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#38bdf8" text-anchor="middle">镜头</text>
+<path d="M 520,200 A 110 110 0 0 1 520,300" fill="none" stroke="#facc15" stroke-width="2"/>
+<text x="560" y="255" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#facc15">视场角 FOV (α)</text>
+<line x1="430" y1="410" x2="810" y2="410" stroke="#f59e0b" stroke-width="1.5" marker-start="url(#aa)" marker-end="url(#aa)"/>
+<text x="620" y="438" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#f59e0b" text-anchor="middle">焦距 f（镜头到图像平面）</text>
+<text x="34" y="475" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">简化针孔模型：视场角由焦距与图像平面尺寸共同决定，焦距越大视场越窄</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 470" width="940" height="470">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="940" height="470" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">主流激光雷达方案对比</text>
+<text x="100" y="76" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">对比项</text>
+<rect x="170" y="84" width="180" height="46" rx="8" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/>
+<text x="260.0" y="113" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">机械旋转式</text>
+<rect x="350" y="84" width="180" height="46" rx="8" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/>
+<text x="440.0" y="113" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">转镜式</text>
+<rect x="530" y="84" width="180" height="46" rx="8" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/>
+<text x="620.0" y="113" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">MEMS / 二维振镜</text>
+<rect x="710" y="84" width="180" height="46" rx="8" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/>
+<text x="800.0" y="113" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">透射棱镜</text>
+<rect x="30" y="140" width="140" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="100.0" y="180.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#cbd5e1" text-anchor="middle">扫描方式</text>
+<rect x="170" y="140" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="260.0" y="164" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">一维转动扫描</text>
+<text x="260.0" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">只对光束做水平偏转</text>
+<rect x="350" y="140" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="440.0" y="164" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">一维转动扫描</text>
+<text x="440.0" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">只对光束做水平偏转</text>
+<rect x="530" y="140" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="620.0" y="164" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">二维振动扫描</text>
+<text x="620.0" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">水平 + 垂直两方向偏转</text>
+<rect x="710" y="140" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="800.0" y="164" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">二维转动扫描</text>
+<text x="800.0" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">水平 + 垂直两方向偏转</text>
+<rect x="30" y="216" width="140" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="100.0" y="256.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#cbd5e1" text-anchor="middle">收发系统集成度</text>
+<rect x="170" y="216" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="260.0" y="240" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">高</text>
+<rect x="350" y="216" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="440.0" y="240" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">高</text>
+<rect x="530" y="216" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="620.0" y="240" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">低</text>
+<rect x="710" y="216" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="800.0" y="240" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">低</text>
+<rect x="30" y="292" width="140" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="100.0" y="332.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#cbd5e1" text-anchor="middle">扫描系统复杂度</text>
+<rect x="170" y="292" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="260.0" y="316" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">低</text>
+<rect x="350" y="292" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="440.0" y="316" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">低</text>
+<rect x="530" y="292" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="620.0" y="316" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">高</text>
+<rect x="710" y="292" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="800.0" y="316" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">高</text>
+<rect x="30" y="368" width="140" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="100.0" y="408.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#cbd5e1" text-anchor="middle">机械可靠性</text>
+<rect x="170" y="368" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="260.0" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">低速旋转电机 (<2000 rpm)</text>
+<text x="260.0" y="416" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">可靠性较高</text>
+<rect x="350" y="368" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="440.0" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">低速旋转电机 (<2000 rpm)</text>
+<text x="440.0" y="416" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">可靠性较高</text>
+<rect x="530" y="368" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="620.0" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">MEMS 微振镜结构脆弱</text>
+<text x="620.0" y="416" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">振动频率极高，可靠性较弱</text>
+<rect x="710" y="368" width="180" height="70" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="800.0" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">电机转速较快 (>5000 rpm)</text>
+<text x="800.0" y="416" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#e2e8f0" text-anchor="middle">可靠性较弱</text>
+</svg>

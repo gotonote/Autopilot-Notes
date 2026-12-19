@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 535" width="900" height="535">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="535" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">张正友相机标定法整体流程</text>
+<rect x="240.0" y="85" width="420" height="44" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="450" y="113" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">打印一张模板并贴在一个平面上</text>
+<line x1="450" y1="129" x2="450" y2="147" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240.0" y="149" width="420" height="44" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="450" y="177" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">从不同角度拍摄若干张模板图像</text>
+<line x1="450" y1="193" x2="450" y2="211" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240.0" y="213" width="420" height="44" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="450" y="241" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">检测出图像中的特征点</text>
+<line x1="450" y1="257" x2="450" y2="275" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="150.0" y="277" width="600" height="44" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="450" y="305" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">求解理想无畸变情况下的相机内参和外参，并用极大似然估计提升精度</text>
+<line x1="450" y1="321" x2="450" y2="339" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240.0" y="341" width="420" height="44" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="450" y="369" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">应用最小二乘法求解实际的径向畸变系数</text>
+<line x1="450" y1="385" x2="450" y2="403" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240.0" y="405" width="420" height="44" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="450" y="433" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">综合内参、外参、畸变系数，使用极大似然法优化估计</text>
+<line x1="450" y1="449" x2="450" y2="467" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240.0" y="469" width="420" height="44" rx="12" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="450" y="497" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">输出：相机的内参、外参和畸变系数</text>
+</svg>

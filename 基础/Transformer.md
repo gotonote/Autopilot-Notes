@@ -18,12 +18,12 @@ Transformer是在论文《 Attention is All You Need》中提出的。TensorFlow
 
 首先将模型视为单个黑盒。如下图1所示，在机器翻译应用程序中，输入一种语言的句子，然后输出另一种语言的翻译。
 
-<p align="center"><img src="./imgs/1.1.4.1.webp" width="700" height="200"></p>
+<p align="center"><img src="./imgs/transformer-blackbox.svg" width="760" height="272"></p>
 <p align="center">图1. 翻译视作盲盒</p>
 
 一个典型的Transformer模型如下图2所示，作为seq2seq模型，它也分为编码和译码两个阶段，两个阶段都由一系列Transformer模块堆叠而成，注意这些模块是不共享权重的，以原论文为例则分别为编码和译码各堆叠了6个Transformer模块。
 
-<p align="center"><img src="./imgs/1.1.4.2.webp" width="500" height="300"></p>
+<p align="center"><img src="./imgs/transformer-architecture.svg" width="700" height="405"></p>
 <p align="center">图2. 典型的Transformer模型</p>
 
 Transformer的编码器和解码器结构如下图3所示，编码器由自注意模块（Self-Attention）和前馈网络（Feed Forward Neural Network, FFNN）组成；解码器则与编码器类似，但在自注意模块和前馈网络中间由插入了一层编解码器注意力模块（也叫Cross-Attention，该模块与前述RNN中的上下文注意力类似）。
@@ -71,7 +71,7 @@ Value_ = Dict[Query]  # 用Query去匹配Key以查询Value，
 
 将所有输入的词向量堆叠成矩阵，则可以简写成如下的矩阵形式：
 
-<p align="center"><img src="./imgs/1.1.4.6.webp" width="600" height="250"></p>
+<p align="center"><img src="./imgs/self-attention-matrix.svg" width="740" height="343"></p>
 <p align="center">图6. 自注意力机制矩阵表示</p>
 
 ## 三、 多头设计（Multi-heads）
@@ -82,7 +82,7 @@ Value_ = Dict[Query]  # 用Query去匹配Key以查询Value，
 
 (2) 使注意力模块能拥有更复杂的表示子空间（representation subspaces）;
 
-<p align="center"><img src="./imgs/1.1.4.7.webp" width="600" height="250"></p>
+<p align="center"><img src="./imgs/multi-head-attention.svg" width="740" height="343"></p>
 <p align="center">图7. 多头注意力</p>
 
 为了融合多头提取的特征向量，FFNN也要做出相应的调整，将这些特征向量进行拼接，同时扩大$W^O$权重矩阵的规模。
@@ -99,7 +99,7 @@ Value_ = Dict[Query]  # 用Query去匹配Key以查询Value，
 
 Transformer抛弃了天然具有位置信息的RNN，便丢失了序列本身的位置信息（比如一个单词在句子中的位置），因此需要借助其他手段来加强输入的数据，以引入位置信息。这里Transformer采用的是一种位置编码（Positional Encoding）的技术。用一个与词向量长度相等的向量表示其所在的位置（或次序），并与词向量逐元素相加，从而将位置信息编码到词向量。
 
-<p align="center"><img src="./imgs/1.1.4.10.webp" width="600" height="200"></p>
+<p align="center"><img src="./imgs/positional-encoding.svg" width="760" height="409"></p>
 <p align="center">图10. 位置编码</p>
 
 论文采用如下的位置编码方案：
