@@ -37,9 +37,9 @@
 | 小节 | 内容 |
 |---|---|
 | [1.1 坐标系](./基础/坐标系.md) | ECEF、WGS-84、ENU 与载体坐标系 |
-| [1.2 相机模型](./基础/相机模型.md) | 内参、外参、投影模型 |
+| [1.2 相机模型与投影](./基础/相机模型.md) | 内参、外参、投影模型 |
 | [1.3 卡尔曼滤波](./基础/卡尔曼滤波.md) | 预测与更新、Q/R 调参直觉 |
-| [1.4 图像变换与三维重建](./基础/图像变换与三维重建.md) | 透视变换、逆透视变换 IPM、NeRF |
+| [1.4-1.5 图像变换与三维重建](./基础/图像变换与三维重建.md) | 透视变换、逆透视变换 IPM、NeRF |
 | [1.6 数据集](./基础/数据集.md) | Argoverse、nuScenes |
 | [1.7-1.10 AI 基础](./基础/AI基础.md) | Transformer、NLP、NAS、强化学习 |
 
@@ -82,9 +82,9 @@
 | 章节 | 页面 | 交互演示 | 在线体验 |
 |---|---|---|---|
 | 基础 | 1.1 坐标系 | 载体/世界坐标系变换 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/坐标系) |
-| 基础 | 1.2 相机模型 | 针孔相机投影 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/相机模型) |
+| 基础 | 1.2 相机模型与投影 | 针孔相机投影 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/相机模型) |
 | 基础 | 1.3 卡尔曼滤波 | 过程噪声 Q / 观测噪声 R 调参 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/卡尔曼滤波) |
-| 基础 | 1.4 图像变换与三维重建 | 逆透视变换 IPM 透视对比 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/图像变换与三维重建) |
+| 基础 | 1.4-1.5 图像变换与三维重建 | 逆透视变换 IPM 透视对比 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/图像变换与三维重建) |
 | 基础 | 1.6 数据集 | Argoverse / nuScenes 筛选对比 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/数据集) |
 | 基础 | 1.7-1.10 AI 基础 | 自注意力权重 + Q-learning 网格世界 | [打开](https://gotonote.github.io/Autopilot-Notes/基础/AI基础) |
 | 硬件 | 2.1 传感器 | 晴天/雨雾/夜间/隧道覆盖范围对比 | [打开](https://gotonote.github.io/Autopilot-Notes/硬件/传感器) |
