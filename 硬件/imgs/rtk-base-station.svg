@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="420" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">RTK 差分定位：基准站与流动站</text>
+
+<circle cx="250" cy="95" r="16" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8"/>
+<text x="250" y="100" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">GNSS</text>
+<line x1="250" y1="112" x2="250" y2="215" stroke="#38bdf8" stroke-opacity="0.4" stroke-dasharray="4 4"/>
+<line x1="250" y1="112" x2="660" y2="245" stroke="#38bdf8" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+<circle cx="450" cy="95" r="16" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8"/>
+<text x="450" y="100" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">GNSS</text>
+<line x1="450" y1="112" x2="250" y2="215" stroke="#38bdf8" stroke-opacity="0.4" stroke-dasharray="4 4"/>
+<line x1="450" y1="112" x2="660" y2="245" stroke="#38bdf8" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+<circle cx="650" cy="95" r="16" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8"/>
+<text x="650" y="100" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#e2e8f0" text-anchor="middle">GNSS</text>
+<line x1="650" y1="112" x2="250" y2="215" stroke="#38bdf8" stroke-opacity="0.4" stroke-dasharray="4 4"/>
+<line x1="650" y1="112" x2="660" y2="245" stroke="#38bdf8" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+<rect x="180" y="210" width="140" height="90" rx="12" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.6"/>
+<text x="250" y="242" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">基准站 Base</text>
+<text x="250" y="266" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">已知精确坐标</text>
+<text x="250" y="286" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">计算差分改正数</text>
+<rect x="570" y="245" width="160" height="96" rx="12" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.6"/>
+<text x="650" y="276" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#f59e0b" text-anchor="middle">流动站 Rover</text>
+<text x="650" y="300" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">车辆 GNSS 接收机</text>
+<text x="650" y="320" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">厘米级定位</text>
+<line x1="326" y1="258" x2="564" y2="290" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#aa)"/>
+<text x="440" y="262" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#f59e0b" text-anchor="middle">差分改正数（电台 / 网络）</text>
+<text x="34" y="390" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">RTK：基准站把差分改正数发给流动站，消除卫星钟差、电离层等公共误差，基线距离通常 30~50 km</text>
+</svg>

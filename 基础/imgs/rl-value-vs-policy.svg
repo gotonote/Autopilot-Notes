@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 385" width="900" height="385">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="385" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">基于价值与基于策略的方法</text>
+
+<rect x="34" y="95" width="260" height="215" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="164.0" y="121" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">基于价值 Value-based</text>
+<text x="164.0" y="145" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">优化价值函数 Q(s,a) / V(s)</text>
+<text x="164.0" y="167" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">采样效率较高</text>
+<text x="164.0" y="189" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">值函数估计方差小</text>
+<text x="164.0" y="211" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">不可直接处理连续动作</text>
+<text x="164.0" y="233" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">输出确定性策略</text>
+<text x="164.0" y="255" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">代表：Q-learning、DQN</text>
+<rect x="320" y="95" width="260" height="215" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="450.0" y="121" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">基于策略 Policy-based</text>
+<text x="450.0" y="145" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">直接优化策略 $\pi_\theta(a|s)$</text>
+<text x="450.0" y="167" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">适用于连续/高维动作空间</text>
+<text x="450.0" y="189" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">可输出随机策略</text>
+<text x="450.0" y="211" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">收敛速度快，但方差较大</text>
+<text x="450.0" y="233" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">代表：REINFORCE、PPO</text>
+<rect x="606" y="95" width="260" height="215" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="736.0" y="121" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#a78bfa" text-anchor="middle">Actor-Critic</text>
+<text x="736.0" y="145" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">价值函数辅助评估策略</text>
+<text x="736.0" y="167" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">Critic 学习 V/Q</text>
+<text x="736.0" y="189" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">Actor 根据梯度更新策略</text>
+<text x="736.0" y="211" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">兼具两者优点</text>
+<text x="736.0" y="233" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">代表：A2C、A3C、SAC</text>
+<text x="450" y="355" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">Value-based 与 Policy-based 结合形成 Actor-Critic；深度强化学习用神经网络拟合策略与价值函数</text>
+</svg>

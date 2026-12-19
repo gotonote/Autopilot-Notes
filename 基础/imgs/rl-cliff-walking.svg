@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="390" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">悬崖行走问题（Cliff Walking）</text>
+
+<rect x="70" y="255" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="115.0" y="303.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="22" font-weight="700" fill="#38bdf8" text-anchor="middle">S</text>
+<rect x="160" y="255" width="90" height="80" fill="#f87171" fill-opacity="0.4" stroke="#334155"/>
+<text x="205.0" y="301.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="18" fill="#fecaca" text-anchor="middle">悬崖</text>
+<rect x="250" y="255" width="90" height="80" fill="#f87171" fill-opacity="0.4" stroke="#334155"/>
+<text x="295.0" y="301.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="18" fill="#fecaca" text-anchor="middle">悬崖</text>
+<rect x="340" y="255" width="90" height="80" fill="#f87171" fill-opacity="0.4" stroke="#334155"/>
+<text x="385.0" y="301.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="18" fill="#fecaca" text-anchor="middle">悬崖</text>
+<rect x="430" y="255" width="90" height="80" fill="#f87171" fill-opacity="0.4" stroke="#334155"/>
+<text x="475.0" y="301.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="18" fill="#fecaca" text-anchor="middle">悬崖</text>
+<rect x="520" y="255" width="90" height="80" fill="#f87171" fill-opacity="0.4" stroke="#334155"/>
+<text x="565.0" y="301.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="18" fill="#fecaca" text-anchor="middle">悬崖</text>
+<rect x="610" y="255" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="655.0" y="303.0" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="22" font-weight="700" fill="#34d399" text-anchor="middle">E</text>
+<rect x="70" y="175" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="115.0" y="220.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(1,2)</text>
+<rect x="160" y="175" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="205.0" y="220.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(2,2)</text>
+<rect x="250" y="175" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="295.0" y="220.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(3,2)</text>
+<rect x="340" y="175" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="385.0" y="220.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(4,2)</text>
+<rect x="430" y="175" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="475.0" y="220.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(5,2)</text>
+<rect x="520" y="175" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="565.0" y="220.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(6,2)</text>
+<rect x="610" y="175" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="655.0" y="220.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(7,2)</text>
+<rect x="70" y="95" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="115.0" y="140.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(1,3)</text>
+<rect x="160" y="95" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="205.0" y="140.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(2,3)</text>
+<rect x="250" y="95" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="295.0" y="140.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(3,3)</text>
+<rect x="340" y="95" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="385.0" y="140.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(4,3)</text>
+<rect x="430" y="95" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="475.0" y="140.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(5,3)</text>
+<rect x="520" y="95" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="565.0" y="140.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(6,3)</text>
+<rect x="610" y="95" width="90" height="80" fill="#111c33" fill-opacity="1" stroke="#334155"/>
+<text x="655.0" y="140.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b" text-anchor="middle">(7,3)</text>
+<text x="724" y="115" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">每走一步可能滑落到相邻格子</text>
+<text x="724" y="143" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">目标：从 S 安全到达 E</text>
+<text x="724" y="171" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#f87171">进入悬崖：奖励大幅惩罚</text>
+<text x="34" y="372" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#64748b">动作空间：上、下、左、右；状态空间：3 × 7 = 21 个格子</text>
+</svg>

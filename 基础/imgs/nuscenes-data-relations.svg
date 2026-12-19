@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="440" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">nuScenes 数据关系图</text>
+
+<rect x="34" y="86" width="150" height="54" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="109" y="118" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">log / scene</text>
+<line x1="188" y1="113" x2="250" y2="113" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="254" y="86" width="150" height="54" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="329.0" y="112" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">sample</text>
+<line x1="404" y1="100" x2="500" y2="88" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="500" y="64" width="170" height="52" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="585.0" y="90" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#a78bfa" text-anchor="middle">sample_data</text>
+<rect x="500" y="128" width="170" height="52" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="585.0" y="154" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#f59e0b" text-anchor="middle">sample_annotation</text>
+<rect x="720" y="180" width="150" height="52" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="795.0" y="206" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">sensor</text>
+<text x="795" y="224" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">calibrated_sensor</text>
+<rect x="720" y="252" width="150" height="52" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="795.0" y="278" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">ego_pose</text>
+<rect x="720" y="324" width="150" height="52" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="795.0" y="350" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">category</text>
+<text x="795" y="368" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">attribute</text>
+<line x1="670" y1="90" x2="716" y2="204" stroke="#64748b" stroke-dasharray="4 4"/>
+<line x1="670" y1="116" x2="716" y2="204" stroke="#64748b" stroke-dasharray="4 4"/>
+<line x1="670" y1="154" x2="716" y2="276" stroke="#64748b" stroke-dasharray="4 4"/>
+<line x1="670" y1="154" x2="716" y2="348" stroke="#64748b" stroke-dasharray="4 4"/>
+<text x="50" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">log → scene → sample（关键帧，约 0.5 s）</text>
+<text x="50" y="216" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">sample → sample_data（相机 / 激光雷达 / 雷达数据）</text>
+<text x="50" y="244" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">sample → sample_annotation（3D 标注框）→ instance / category</text>
+<text x="50" y="272" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">每条 sample_data 通过 calibrated_sensor 与 ego_pose 关联外参与位姿</text>
+<text x="50" y="300" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">map 表提供矢量地图，可通过 log 关联</text>
+</svg>

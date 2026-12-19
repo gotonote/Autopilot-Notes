@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="410" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">基于互信息的外参标定</text>
+
+<line x1="90" y1="320" x2="820" y2="320" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="90" y1="320" x2="90" y2="80" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="760" y="350" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">外参滚转角（度）</text>
+<text x="30" y="100" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">相关系数</text>
+<line x1="90" y1="320" x2="90" y2="326" stroke="#64748b"/>
+<text x="90" y="345" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">60°</text>
+<line x1="260" y1="320" x2="260" y2="326" stroke="#64748b"/>
+<text x="260" y="345" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">80°</text>
+<line x1="430" y1="320" x2="430" y2="326" stroke="#64748b"/>
+<text x="430" y="345" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">100°</text>
+<line x1="600" y1="320" x2="600" y2="326" stroke="#64748b"/>
+<text x="600" y="345" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">120°</text>
+<line x1="770" y1="320" x2="770" y2="326" stroke="#64748b"/>
+<text x="770" y="345" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">140°</text>
+<path d="M 120,300 C 200,280 260,180 336,95 C 390,150 460,240 560,270 C 660,288 760,300 810,306" fill="none" stroke="#38bdf8" stroke-width="3"/>
+<line x1="336" y1="95" x2="336" y2="320" stroke="#facc15" stroke-dasharray="5 4"/>
+<circle cx="336" cy="95" r="6" fill="#facc15"/>
+<text x="350" y="120" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#facc15">峰值对应正确外参 89°</text>
+<text x="34" y="385" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">遍历外参角度计算激光雷达强度与图像灰度的互相关系数，取最大值对应的角度作为标定结果</text>
+</svg>

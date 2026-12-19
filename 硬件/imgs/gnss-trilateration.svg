@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 425" width="900" height="425">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="425" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">GNSS 定位原理（三边测量）</text>
+
+<circle cx="220" cy="100" r="20" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8"/>
+<text x="220" y="105" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">S1</text>
+<circle cx="450" cy="80" r="20" fill="#34d399" fill-opacity="0.2" stroke="#34d399"/>
+<text x="450" y="85" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">S2</text>
+<circle cx="680" cy="110" r="20" fill="#a78bfa" fill-opacity="0.2" stroke="#a78bfa"/>
+<text x="680" y="115" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" text-anchor="middle">S3</text>
+<circle cx="450" cy="320" r="8" fill="#facc15"/>
+<text x="464" y="325" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#facc15">接收机 (x, y, z)</text>
+<circle cx="450" cy="320" r="318.27660925679095" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-dasharray="6 5"/>
+<line x1="220" y1="120" x2="450" y2="312" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="450" cy="320" r="240.0" fill="none" stroke="#34d399" stroke-opacity="0.3" stroke-dasharray="6 5"/>
+<line x1="450" y1="100" x2="450" y2="312" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="450" cy="320" r="311.4482300479487" fill="none" stroke="#a78bfa" stroke-opacity="0.3" stroke-dasharray="6 5"/>
+<line x1="680" y1="130" x2="450" y2="312" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="34" y="395" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">测量到多颗卫星的伪距，通过三边测量求交点；至少需要 4 颗卫星同时解算 x、y、z 与接收机钟差</text>
+</svg>

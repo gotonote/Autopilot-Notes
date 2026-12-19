@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 415" width="900" height="415">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="415" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">毫米波雷达分类与布置</text>
+
+<rect x="420.0" y="161.0" width="60" height="118" rx="12" fill="#e2e8f0"/>
+<rect x="428.0" y="179.0" width="44" height="26" rx="5" fill="#1e293b" opacity="0.75"/>
+<rect x="428.0" y="235.0" width="44" height="26" rx="5" fill="#1e293b" opacity="0.75"/>
+<path d="M 436 154 L 464 154 L 520 -10 L 380 -10 Z" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/>
+<rect x="434" y="152" width="32" height="14" rx="4" fill="#34d399"/>
+<text x="550" y="30" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#34d399">长距离雷达 77 GHz（前保险杠）</text>
+<circle cx="404" cy="170" r="11" fill="#f59e0b" fill-opacity="0.4" stroke="#f59e0b"/>
+<text x="382" y="174" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#f59e0b" text-anchor="end">角雷达</text>
+<circle cx="496" cy="170" r="11" fill="#f59e0b" fill-opacity="0.4" stroke="#f59e0b"/>
+<text x="518" y="174" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#f59e0b" text-anchor="start">角雷达</text>
+<circle cx="404" cy="270" r="11" fill="#f59e0b" fill-opacity="0.4" stroke="#f59e0b"/>
+<text x="382" y="274" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#f59e0b" text-anchor="end">角雷达</text>
+<circle cx="496" cy="270" r="11" fill="#f59e0b" fill-opacity="0.4" stroke="#f59e0b"/>
+<text x="518" y="274" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#f59e0b" text-anchor="start">角雷达</text>
+<path d="M 404 170 L 284 110 A 120 120 0 0 0 344 50 Z" fill="#f59e0b" fill-opacity="0.10" stroke="#f59e0b" stroke-opacity="0.35"/>
+<path d="M 496 170 L 616 110 A 120 120 0 0 0 556 50 Z" fill="#f59e0b" fill-opacity="0.10" stroke="#f59e0b" stroke-opacity="0.35"/>
+<path d="M 404 270 L 284 330 A 120 120 0 0 0 344 390 Z" fill="#f59e0b" fill-opacity="0.10" stroke="#f59e0b" stroke-opacity="0.35"/>
+<path d="M 496 270 L 616 330 A 120 120 0 0 0 556 390 Z" fill="#f59e0b" fill-opacity="0.10" stroke="#f59e0b" stroke-opacity="0.35"/>
+<text x="34" y="390" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">77 GHz 长距雷达负责前向远距离探测；24 GHz 角雷达覆盖车辆四角，用于盲点检测与变道辅助</text>
+</svg>

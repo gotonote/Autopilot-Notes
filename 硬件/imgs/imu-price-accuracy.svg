@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="450" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">IMU 的精度、价格与使用场景</text>
+
+<line x1="90" y1="340" x2="830" y2="340" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="90" y1="340" x2="90" y2="90" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="800" y="366" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">精度 / 性能</text>
+<text x="30" y="110" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">价格</text>
+<rect x="100" y="312" width="140" height="28" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="170" y="368" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">消费电子</text>
+<text x="170" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">低精度 · 低成本</text>
+<text x="170" y="412" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">手机/玩具/MEMS</text>
+<rect x="360" y="221" width="140" height="119" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="430" y="368" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">汽车电子</text>
+<text x="430" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">中等精度 · 中等成本</text>
+<text x="430" y="412" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">ADAS / 车身稳定 / 组合导航</text>
+<rect x="620" y="130" width="140" height="210" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5"/>
+<text x="690" y="368" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#a78bfa" text-anchor="middle">导航 / 军工级</text>
+<text x="690" y="392" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">高精度 · 高成本</text>
+<text x="690" y="412" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#64748b" text-anchor="middle">高精度定位 / 惯导 / 航空航天</text>
+<path d="M 120,300 C 250,280 380,220 520,150 C 620,105 720,85 810,75" fill="none" stroke="#facc15" stroke-width="2.5"/>
+</svg>

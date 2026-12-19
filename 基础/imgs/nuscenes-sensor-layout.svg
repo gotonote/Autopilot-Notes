@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 415" width="900" height="415">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="415" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">nuScenes 传感器布局（俯视）</text>
+
+<rect x="422.0" y="178.0" width="56" height="104" rx="12" fill="#e2e8f0"/>
+<rect x="430.0" y="196.0" width="40" height="26" rx="5" fill="#1e293b" opacity="0.75"/>
+<rect x="430.0" y="238.0" width="40" height="26" rx="5" fill="#1e293b" opacity="0.75"/>
+<circle cx="450" cy="184" r="16" fill="#a78bfa" fill-opacity="0.25" stroke="#a78bfa"/>
+<text x="450" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="10" fill="#a78bfa" text-anchor="middle">LiDAR</text>
+<path d="M 500 220 L 640 140 L 640 300 Z" fill="#38bdf8" fill-opacity="0.10"/>
+<rect x="589" y="212" width="32" height="16" rx="4" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8"/>
+<text x="605" y="223" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#e2e8f0" text-anchor="middle">CAM1</text>
+<path d="M 475 255 L 632 310 L 458 390 Z" fill="#38bdf8" fill-opacity="0.10"/>
+<rect x="512" y="307" width="32" height="16" rx="4" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8"/>
+<text x="528" y="318" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#e2e8f0" text-anchor="middle">CAM2</text>
+<path d="M 425 255 L 442 390 L 268 310 Z" fill="#38bdf8" fill-opacity="0.10"/>
+<rect x="356" y="307" width="32" height="16" rx="4" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8"/>
+<text x="372" y="318" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#e2e8f0" text-anchor="middle">CAM3</text>
+<path d="M 400 220 L 260 300 L 260 140 Z" fill="#38bdf8" fill-opacity="0.10"/>
+<rect x="279" y="212" width="32" height="16" rx="4" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8"/>
+<text x="295" y="223" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#e2e8f0" text-anchor="middle">CAM4</text>
+<path d="M 425 185 L 268 130 L 442 50 Z" fill="#38bdf8" fill-opacity="0.10"/>
+<rect x="356" y="117" width="32" height="16" rx="4" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8"/>
+<text x="372" y="128" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#e2e8f0" text-anchor="middle">CAM5</text>
+<path d="M 475 185 L 458 50 L 632 130 Z" fill="#38bdf8" fill-opacity="0.10"/>
+<rect x="512" y="117" width="32" height="16" rx="4" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8"/>
+<text x="528" y="128" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#e2e8f0" text-anchor="middle">CAM6</text>
+<circle cx="450" cy="165" r="9" fill="#f59e0b" fill-opacity="0.4" stroke="#f59e0b"/>
+<text x="462" y="168" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#f59e0b">R1</text>
+<circle cx="416" cy="190" r="9" fill="#f59e0b" fill-opacity="0.4" stroke="#f59e0b"/>
+<text x="402" y="193" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#f59e0b">R2</text>
+<circle cx="484" cy="190" r="9" fill="#f59e0b" fill-opacity="0.4" stroke="#f59e0b"/>
+<text x="496" y="193" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#f59e0b">R3</text>
+<circle cx="416" cy="265" r="9" fill="#f59e0b" fill-opacity="0.4" stroke="#f59e0b"/>
+<text x="402" y="268" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#f59e0b">R4</text>
+<circle cx="484" cy="265" r="9" fill="#f59e0b" fill-opacity="0.4" stroke="#f59e0b"/>
+<text x="496" y="268" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="9" fill="#f59e0b">R5</text>
+<text x="34" y="390" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">6 个周视相机（360°）+ 5 个毫米波雷达 + 1 个 32 线激光雷达 + GPS/IMU</text>
+</svg>

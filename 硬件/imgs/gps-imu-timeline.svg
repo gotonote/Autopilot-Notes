@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="380" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">GPS + IMU 信号处理时序</text>
+
+<line x1="60" y1="190" x2="840" y2="190" stroke="#64748b" stroke-width="2"/>
+<line x1="60" y1="176" x2="60" y2="204" stroke="#a78bfa" stroke-width="2"/>
+<text x="60" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">IMU 预测</text>
+<text x="60" y="166" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#a78bfa" text-anchor="middle">0 ms</text>
+<line x1="132" y1="176" x2="132" y2="204" stroke="#a78bfa" stroke-width="2"/>
+<text x="132" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">IMU 预测</text>
+<line x1="204" y1="176" x2="204" y2="204" stroke="#a78bfa" stroke-width="2"/>
+<text x="204" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">IMU 预测</text>
+<line x1="276" y1="176" x2="276" y2="204" stroke="#a78bfa" stroke-width="2"/>
+<text x="276" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">IMU 预测</text>
+<line x1="348" y1="176" x2="348" y2="204" stroke="#a78bfa" stroke-width="2"/>
+<text x="348" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">IMU 预测</text>
+<line x1="420" y1="176" x2="420" y2="204" stroke="#a78bfa" stroke-width="2"/>
+<text x="420" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">IMU 预测</text>
+<line x1="492" y1="176" x2="492" y2="204" stroke="#a78bfa" stroke-width="2"/>
+<text x="492" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">IMU 预测</text>
+<line x1="564" y1="176" x2="564" y2="204" stroke="#a78bfa" stroke-width="2"/>
+<text x="564" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">IMU 预测</text>
+<line x1="636" y1="176" x2="636" y2="204" stroke="#a78bfa" stroke-width="2"/>
+<text x="636" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">IMU 预测</text>
+<line x1="708" y1="176" x2="708" y2="204" stroke="#a78bfa" stroke-width="2"/>
+<text x="708" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">IMU 预测</text>
+<line x1="780" y1="150" x2="780" y2="230" stroke="#38bdf8" stroke-width="3"/>
+<text x="780" y="136" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#38bdf8" text-anchor="middle">GPS 100 ms</text>
+<text x="780" y="252" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#38bdf8" text-anchor="middle">位置修正</text>
+<text x="34" y="320" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">0~100 ms 周期内：IMU 进行 9 次位置预测，新的 GPS 定位到来时进行一次修正</text>
+</svg>

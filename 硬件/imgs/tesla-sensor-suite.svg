@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+  <marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+  <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="420" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">特斯拉自动驾驶传感器方案（示意）</text>
+
+<rect x="420.0" y="181.0" width="60" height="118" rx="12" fill="#e2e8f0"/>
+<rect x="428.0" y="199.0" width="44" height="26" rx="5" fill="#1e293b" opacity="0.75"/>
+<rect x="428.0" y="255.0" width="44" height="26" rx="5" fill="#1e293b" opacity="0.75"/>
+<path d="M 435 182 L 465 182 L 580 -30 L 320 -30 Z" fill="#f59e0b" fill-opacity="0.10" stroke="#f59e0b" stroke-opacity="0.35"/>
+<text x="450" y="82" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#f59e0b" text-anchor="middle">前向长距毫米波雷达</text>
+<circle cx="450" cy="175" r="10" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8"/>
+<circle cx="380" cy="215" r="10" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8"/>
+<circle cx="520" cy="215" r="10" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8"/>
+<circle cx="370" cy="275" r="10" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8"/>
+<circle cx="530" cy="275" r="10" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8"/>
+<circle cx="450" cy="305" r="10" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8"/>
+<text x="34" y="370" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">8 个摄像头（前视 3 + 前后侧/后视）+ 1 个前向毫米波雷达 + 12 个超声波雷达</text>
+<text x="34" y="396" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#64748b">视觉为主、毫米波雷达补充测距测速、超声波负责近距离泊车</text>
+</svg>
