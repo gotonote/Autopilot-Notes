@@ -26,9 +26,12 @@ export default defineConfig({
             { text: '1.1 坐标系', link: '/基础/坐标系' },
             { text: '1.2 相机模型与投影', link: '/基础/相机模型' },
             { text: '1.3 卡尔曼滤波', link: '/基础/卡尔曼滤波' },
-            { text: '1.4-1.5 图像变换与三维重建', link: '/基础/图像变换与三维重建' },
+            { text: '1.4 图像变换', link: '/基础/图像变换' },
+            { text: '1.5 三维重建', link: '/基础/三维重建' },
             { text: '1.6 数据集', link: '/基础/数据集' },
-            { text: '1.7-1.10 AI 基础', link: '/基础/AI基础' }
+            { text: '1.7 Transformer', link: '/基础/Transformer' },
+            { text: '1.8-1.9 NLP 与 NAS', link: '/基础/NLP与NAS' },
+            { text: '1.10 强化学习', link: '/基础/强化学习' }
           ]
         }
       ],
@@ -39,7 +42,9 @@ export default defineConfig({
             { text: '章节总览', link: '/硬件/' },
             { text: '2.1 传感器', link: '/硬件/传感器' },
             { text: '2.2-2.3 计算与辅助单元', link: '/硬件/计算与辅助单元' },
-            { text: '2.4 传感器标定', link: '/硬件/传感器标定' }
+            { text: '2.4 传感器标定', link: '/硬件/传感器标定' },
+            { text: '2.4.1 内参标定', link: '/硬件/内参标定' },
+            { text: '2.4.2 外参标定', link: '/硬件/外参标定' }
           ]
         }
       ],
