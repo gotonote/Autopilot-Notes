@@ -46,7 +46,7 @@
 | 图像变换 | 刚体/相似/仿射/透视变换；IPM 将透视图像拉正为 BEV |
 | 三维重建 | 多视图重建、NeRF 神经辐射场与体渲染 |
 | 数据集 | Argoverse、nuScenes 传感器配置、标注与使用 |
-| Transformer | 自注意力 $	ext{softmax}(QK^T/\sqrt{d_k})V$、多头与位置编码 |
+| Transformer | 自注意力 $\text{softmax}(QK^T/\sqrt{d_k})V$、多头与位置编码 |
 | NLP / NAS | BERT 预训练任务与网络结构自动搜索 |
 | 强化学习 | 值函数、策略梯度、Actor-Critic 与 Q-learning |
 | 视觉预训练 | ViT 骨干、CLIP/SigLIP 图文对齐、DINOv2 自监督特征 |
