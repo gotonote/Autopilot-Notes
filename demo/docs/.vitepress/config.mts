@@ -33,7 +33,8 @@ export default defineConfig({
             { text: '1.6 数据集', link: '/基础/数据集' },
             { text: '1.7 Transformer', link: '/基础/Transformer' },
             { text: '1.8-1.9 NLP 与 NAS', link: '/基础/NLP与NAS' },
-            { text: '1.10 强化学习', link: '/基础/强化学习' }
+            { text: '1.10 强化学习', link: '/基础/强化学习' },
+            { text: '1.11 视觉与多模态预训练模型', link: '/基础/视觉与多模态预训练模型' }
           ]
         }
       ],

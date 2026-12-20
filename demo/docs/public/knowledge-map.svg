@@ -1,71 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 580" width="1240" height="580">
-<rect width="1240" height="580" rx="18" fill="#0b1220" stroke="#1e293b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660">
+<rect width="1240" height="660" rx="18" fill="#0b1220" stroke="#1e293b"/>
 <text x="36" y="46" font-size="22" font-weight="700" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, system-ui, sans-serif">自动驾驶笔记 · 知识地图</text>
-<text x="36" y="72" font-size="13" fill="#94a3b8" font-family="PingFang SC, sans-serif">从空间直觉与数学工具出发，理解硬件边界与定位系统，进一步走向自监督世界模型与生成式前沿范式</text>
-<rect x="36" y="100" width="278" height="390" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="36" y="72" font-size="13" fill="#94a3b8" font-family="PingFang SC, sans-serif">从空间直觉与数学工具出发，理解硬件边界与定位系统，进一步走向自监督世界模型、生成式模型与 VLA 前沿范式</text>
+<rect x="36" y="100" width="278" height="462" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.55"/>
 <rect x="36" y="100" width="278" height="54" rx="16" fill="#38bdf8" fill-opacity="0.14"/>
 <text x="54" y="134" font-size="18" font-weight="700" fill="#38bdf8" font-family="PingFang SC, Microsoft YaHei, sans-serif">基础</text>
-<text x="54" y="182" font-size="12" fill="#94a3b8" font-family="PingFang SC, sans-serif">通用工具：空间、投影、滤波与 AI 基础</text>
+<text x="54" y="182" font-size="12" fill="#94a3b8" font-family="PingFang SC, sans-serif">通用工具：空间、投影、滤波、AI 与视觉表征基础</text>
 <rect x="52" y="192" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
 <text x="64" y="212" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.1 坐标系</text>
-<rect x="52" y="228" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="64" y="248" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.2 相机模型与投影</text>
-<rect x="52" y="264" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="64" y="284" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.3 卡尔曼滤波</text>
-<rect x="52" y="300" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="64" y="320" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.4 图像变换</text>
-<rect x="52" y="336" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="64" y="356" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.5 三维重建</text>
-<rect x="52" y="372" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="64" y="392" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.6 数据集</text>
-<rect x="52" y="408" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="64" y="428" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.7 Transformer</text>
-<rect x="52" y="444" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="64" y="464" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.8-1.9 NLP 与 NAS</text>
-<rect x="52" y="480" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="64" y="500" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.10 强化学习</text>
-<line x1="318" y1="290" x2="330" y2="290" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
-<rect x="334" y="100" width="278" height="390" rx="16" fill="#111c33" stroke="#34d399" stroke-opacity="0.55"/>
+<rect x="52" y="226" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="64" y="246" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.2 相机模型与投影</text>
+<rect x="52" y="260" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="64" y="280" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.3 卡尔曼滤波</text>
+<rect x="52" y="294" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="64" y="314" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.4 图像变换</text>
+<rect x="52" y="328" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="64" y="348" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.5 三维重建</text>
+<rect x="52" y="362" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="64" y="382" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.6 数据集</text>
+<rect x="52" y="396" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="64" y="416" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.7 Transformer</text>
+<rect x="52" y="430" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="64" y="450" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.8-1.9 NLP 与 NAS</text>
+<rect x="52" y="464" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="64" y="484" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.10 强化学习</text>
+<rect x="52" y="498" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="64" y="518" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">1.11 视觉与多模态预训练</text>
+<line x1="318" y1="300" x2="330" y2="300" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="334" y="100" width="278" height="462" rx="16" fill="#111c33" stroke="#34d399" stroke-opacity="0.55"/>
 <rect x="334" y="100" width="278" height="54" rx="16" fill="#34d399" fill-opacity="0.14"/>
 <text x="352" y="134" font-size="18" font-weight="700" fill="#34d399" font-family="PingFang SC, Microsoft YaHei, sans-serif">硬件</text>
 <text x="352" y="182" font-size="12" fill="#94a3b8" font-family="PingFang SC, sans-serif">性能边界：能看多远、算得动、如何对齐</text>
 <rect x="350" y="192" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
 <text x="362" y="212" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">2.1 传感器</text>
-<rect x="350" y="228" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="362" y="248" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">2.2-2.3 计算与辅助单元</text>
-<rect x="350" y="264" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="362" y="284" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">2.4 传感器标定</text>
-<rect x="350" y="300" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="362" y="320" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">2.4.1 内参标定</text>
-<rect x="350" y="336" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="362" y="356" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">2.4.2 外参标定</text>
-<line x1="616" y1="290" x2="628" y2="290" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
-<rect x="632" y="100" width="278" height="390" rx="16" fill="#111c33" stroke="#a78bfa" stroke-opacity="0.55"/>
+<rect x="350" y="226" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="362" y="246" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">2.2-2.3 计算与辅助单元</text>
+<rect x="350" y="260" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="362" y="280" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">2.4 传感器标定</text>
+<rect x="350" y="294" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="362" y="314" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">2.4.1 内参标定</text>
+<rect x="350" y="328" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="362" y="348" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">2.4.2 外参标定</text>
+<line x1="616" y1="300" x2="628" y2="300" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="632" y="100" width="278" height="462" rx="16" fill="#111c33" stroke="#a78bfa" stroke-opacity="0.55"/>
 <rect x="632" y="100" width="278" height="54" rx="16" fill="#a78bfa" fill-opacity="0.14"/>
 <text x="650" y="134" font-size="18" font-weight="700" fill="#a78bfa" font-family="PingFang SC, Microsoft YaHei, sans-serif">定位</text>
 <text x="650" y="182" font-size="12" fill="#94a3b8" font-family="PingFang SC, sans-serif">回答「我在哪里」：连续可靠的位姿估计</text>
 <rect x="648" y="192" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
 <text x="660" y="212" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">3.1 SLAM 基础</text>
-<rect x="648" y="228" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="660" y="248" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">3.2 高精地图</text>
-<rect x="648" y="264" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="660" y="284" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">3.3 多传感器融合定位</text>
-<rect x="648" y="300" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="660" y="320" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">3.4 GNSS-INS 组合导航</text>
-<line x1="914" y1="290" x2="926" y2="290" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
-<rect x="930" y="100" width="278" height="390" rx="16" fill="#111c33" stroke="#f472b6" stroke-opacity="0.55"/>
+<rect x="648" y="226" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="660" y="246" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">3.2 高精地图</text>
+<rect x="648" y="260" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="660" y="280" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">3.3 多传感器融合定位</text>
+<rect x="648" y="294" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="660" y="314" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">3.4 GNSS-INS 组合导航</text>
+<line x1="914" y1="300" x2="926" y2="300" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="930" y="100" width="278" height="462" rx="16" fill="#111c33" stroke="#f472b6" stroke-opacity="0.55"/>
 <rect x="930" y="100" width="278" height="54" rx="16" fill="#f472b6" fill-opacity="0.14"/>
 <text x="948" y="134" font-size="18" font-weight="700" fill="#f472b6" font-family="PingFang SC, Microsoft YaHei, sans-serif">世界模型</text>
 <text x="948" y="182" font-size="12" fill="#94a3b8" font-family="PingFang SC, sans-serif">回答「接下来会怎样、如何规划」：预测式与生成式范式</text>
 <rect x="946" y="192" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
 <text x="958" y="212" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">4.1 JEPA 与自监督世界模型</text>
-<rect x="946" y="228" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="958" y="248" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">4.2 扩散模型</text>
-<rect x="946" y="264" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="958" y="284" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">4.3 VLA 与端到端自动驾驶</text>
-<rect x="946" y="300" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
-<text x="958" y="320" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">驾驶世界模型（规划中）</text>
+<rect x="946" y="226" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="958" y="246" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">4.2 扩散模型</text>
+<rect x="946" y="260" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="958" y="280" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">4.3 VLA 与端到端自动驾驶</text>
+<rect x="946" y="294" width="246" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+<text x="958" y="314" font-size="12" fill="#cbd5e1" font-family="PingFang SC, sans-serif">驾驶世界模型（规划中）</text>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
-<rect x="36" y="510" width="1168" height="42" rx="12" fill="#111c33" stroke="#1e293b"/>
-<text x="620" y="537" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, sans-serif">数据与模型 → 传感器与标定 → 定位与地图 → 预测 / 世界模型 → 规划与控制（后续章节）</text>
+<rect x="36" y="592" width="1168" height="42" rx="12" fill="#111c33" stroke="#1e293b"/>
+<text x="620" y="619" font-size="13" fill="#cbd5e1" text-anchor="middle" font-family="PingFang SC, sans-serif">视觉预训练 → 传感器与标定 → 定位与地图 → 世界模型 / 扩散 / VLA → 规划与控制（后续章节）</text>
 </svg>

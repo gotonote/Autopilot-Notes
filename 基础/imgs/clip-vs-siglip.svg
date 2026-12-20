@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" width="1120" height="500">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="1120" height="500" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">CLIP 与 SigLIP 训练目标对比</text>
+<rect x="30" y="80" width="500" height="360" rx="14" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.4"/>
+<text x="280" y="112" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#38bdf8" text-anchor="middle">CLIP：批内 Softmax 对比学习</text>
+<rect x="55" y="134" width="170" height="60" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="140.0" y="159" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">图像编码器</text>
+<text x="140.0" y="181" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Image Encoder</text>
+<rect x="325" y="134" width="170" height="60" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="410.0" y="159" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="middle">文本编码器</text>
+<text x="410.0" y="181" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Text Encoder</text>
+<line x1="228" y1="164" x2="321" y2="164" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="160" y="222" width="37" height="37" rx="4" fill="#34d399" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="179.0" y="246.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">1</text>
+<rect x="200" y="222" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="219.0" y="246.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">2</text>
+<rect x="240" y="222" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="259.0" y="246.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">3</text>
+<rect x="280" y="222" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="299.0" y="246.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">4</text>
+<rect x="160" y="262" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="179.0" y="286.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">5</text>
+<rect x="200" y="262" width="37" height="37" rx="4" fill="#34d399" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="219.0" y="286.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">6</text>
+<rect x="240" y="262" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="259.0" y="286.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">7</text>
+<rect x="280" y="262" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="299.0" y="286.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">8</text>
+<rect x="160" y="302" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="179.0" y="326.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">9</text>
+<rect x="200" y="302" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="219.0" y="326.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">10</text>
+<rect x="240" y="302" width="37" height="37" rx="4" fill="#34d399" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="259.0" y="326.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">11</text>
+<rect x="280" y="302" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="299.0" y="326.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">12</text>
+<rect x="160" y="342" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="179.0" y="366.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">13</text>
+<rect x="200" y="342" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="219.0" y="366.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">14</text>
+<rect x="240" y="342" width="37" height="37" rx="4" fill="#475569" fill-opacity="0.25" stroke="#475569" stroke-opacity="0.5"/>
+<text x="259.0" y="366.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">15</text>
+<rect x="280" y="342" width="37" height="37" rx="4" fill="#34d399" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="299.0" y="366.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">16</text>
+<text x="400" y="270" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">相似度矩阵</text>
+<text x="400" y="294" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">对角线正样本</text>
+<text x="400" y="318" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">其余为批内负样本</text>
+<text x="55" y="402" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">损失：对称交叉熵；需要整批 softmax 归一化</text>
+<rect x="560" y="80" width="530" height="360" rx="14" fill="#111c33" stroke="#34d399" stroke-opacity="0.45"/>
+<text x="825" y="112" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#34d399" text-anchor="middle">SigLIP：成对 Sigmoid 损失</text>
+<rect x="585" y="134" width="170" height="60" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="670.0" y="159" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">图像编码器</text>
+<text x="670.0" y="181" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Image Encoder</text>
+<rect x="855" y="134" width="170" height="60" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="940.0" y="159" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="middle">文本编码器</text>
+<text x="940.0" y="181" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Text Encoder</text>
+<rect x="700" y="222" width="37" height="37" rx="4" fill="#34d399" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="719.0" y="246.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">1</text>
+<rect x="740" y="222" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="759.0" y="246.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="780" y="222" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="799.0" y="246.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="820" y="222" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="839.0" y="246.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="700" y="262" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="719.0" y="286.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="740" y="262" width="37" height="37" rx="4" fill="#34d399" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="759.0" y="286.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">1</text>
+<rect x="780" y="262" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="799.0" y="286.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="820" y="262" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="839.0" y="286.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="700" y="302" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="719.0" y="326.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="740" y="302" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="759.0" y="326.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="780" y="302" width="37" height="37" rx="4" fill="#34d399" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="799.0" y="326.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">1</text>
+<rect x="820" y="302" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="839.0" y="326.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="700" y="342" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="719.0" y="366.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="740" y="342" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="759.0" y="366.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="780" y="342" width="37" height="37" rx="4" fill="#f87171" fill-opacity="0.25" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="799.0" y="366.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">0</text>
+<rect x="820" y="342" width="37" height="37" rx="4" fill="#34d399" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="839.0" y="366.0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">1</text>
+<text x="950" y="270" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">每个图文对独立二分类</text>
+<text x="950" y="294" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">匹配：标签 1</text>
+<text x="950" y="318" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">不匹配：标签 0</text>
+<text x="585" y="402" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">损失：逐对 Sigmoid BCE；不需要全局 softmax 归一化</text>
+<text x="34" y="470" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">CLIP 依赖批内负样本与 softmax；SigLIP 将对比学习改写为独立二分类，小/中 batch 更高效、扩展性更好</text>
+</svg>
