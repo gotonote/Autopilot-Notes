@@ -15,6 +15,7 @@ import HdmapDemo from './components/HdmapDemo.vue'
 import GnssSkyDemo from './components/GnssSkyDemo.vue'
 import ComputeBudget from './components/ComputeBudget.vue'
 import DiffusionDemo from './components/DiffusionDemo.vue'
+import VlaDemo from './components/VlaDemo.vue'
 import './custom.css'
 
 export default {
@@ -36,5 +37,6 @@ export default {
     app.component('GnssSkyDemo', GnssSkyDemo)
     app.component('ComputeBudget', ComputeBudget)
     app.component('DiffusionDemo', DiffusionDemo)
+    app.component('VlaDemo', VlaDemo)
   }
 }

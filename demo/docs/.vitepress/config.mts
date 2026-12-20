@@ -68,7 +68,8 @@ export default defineConfig({
           items: [
             { text: '章节总览', link: '/世界模型/' },
             { text: '4.1 JEPA 与自监督世界模型', link: '/世界模型/JEPA与世界模型' },
-            { text: '4.2 扩散模型', link: '/世界模型/扩散模型' }
+            { text: '4.2 扩散模型', link: '/世界模型/扩散模型' },
+            { text: '4.3 VLA 与端到端自动驾驶', link: '/世界模型/VLA与端到端自动驾驶' }
           ]
         }
       ]

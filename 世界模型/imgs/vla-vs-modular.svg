@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 530" width="1020" height="530">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="1020" height="530" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">传统模块化 vs 端到端模仿学习 vs VLA</text>
+<rect x="30" y="80" width="960" height="120" rx="14" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.35"/>
+<text x="48" y="110" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">传统模块化自动驾驶</text>
+<rect x="48" y="132" width="120" height="48" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="108.0" y="157" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#64748b" text-anchor="middle">传感器</text>
+<line x1="172" y1="156" x2="198" y2="156" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="202" y="132" width="120" height="48" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="262.0" y="157" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">感知</text>
+<line x1="326" y1="156" x2="352" y2="156" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="356" y="132" width="120" height="48" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="416.0" y="157" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">预测</text>
+<line x1="480" y1="156" x2="506" y2="156" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="510" y="132" width="120" height="48" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="570.0" y="157" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">规划</text>
+<line x1="634" y1="156" x2="660" y2="156" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="664" y="132" width="120" height="48" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="724.0" y="157" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">控制</text>
+<line x1="788" y1="156" x2="814" y2="156" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="818" y="132" width="120" height="48" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="878.0" y="157" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#64748b" text-anchor="middle">车辆</text>
+<rect x="30" y="220" width="960" height="110" rx="14" fill="#111c33" stroke="#34d399" stroke-opacity="0.35"/>
+<text x="48" y="250" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399">端到端模仿学习（Vision → Action）</text>
+<rect x="190" y="272" width="190" height="48" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="285.0" y="297" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">多相机图像</text>
+<line x1="384" y1="296" x2="444" y2="296" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="272" width="190" height="48" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="545.0" y="297" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">策略网络</text>
+<line x1="644" y1="296" x2="704" y2="296" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="710" y="272" width="190" height="48" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="805.0" y="297" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">轨迹 / 控制</text>
+<rect x="30" y="350" width="960" height="130" rx="14" fill="#111c33" stroke="#f472b6" stroke-opacity="0.4"/>
+<text x="48" y="380" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#f472b6">VLA（Vision + Language → Action）</text>
+<rect x="60" y="402" width="190" height="56" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="155.0" y="427" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">多相机图像 o_t</text>
+<rect x="60" y="468" width="190" height="0" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="155.0" y="493" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="5" font-weight="700" fill="#38bdf8" text-anchor="middle"></text>
+<rect x="300" y="402" width="210" height="56" rx="10" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.55"/>
+<text x="405.0" y="427" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#f472b6" text-anchor="middle">语言指令 / 推理</text>
+<rect x="560" y="396" width="220" height="68" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="670.0" y="421" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="middle">多模态 LLM + 动作头</text>
+<text x="670.0" y="443" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">场景理解 + 动作生成</text>
+<rect x="820" y="402" width="150" height="56" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="895.0" y="427" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">轨迹 / 动作</text>
+<line x1="254" y1="430" x2="554" y2="430" stroke="#38bdf8" stroke-width="2" marker-end="url(#ac)"/>
+<line x1="514" y1="430" x2="554" y2="430" stroke="#f472b6" stroke-width="2" marker-end="url(#ap)"/>
+<line x1="784" y1="430" x2="816" y2="430" stroke="#a78bfa" stroke-width="2" marker-end="url(#ap)"/>
+<text x="34" y="510" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">模块化依赖人工定义的中间接口；端到端直接学习图像到动作映射；VLA 进一步引入自然语言指令与推理能力</text>
+</svg>

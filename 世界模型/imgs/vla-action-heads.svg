@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" width="1000" height="550">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="1000" height="550" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">VLA 常见动作头设计</text>
+<rect x="30" y="86" width="300" height="66" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="180.0" y="111" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#38bdf8" text-anchor="middle">离散动作 token</text>
+<rect x="46" y="172" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="190" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">LLM 输出动作 token 序列</text>
+<rect x="46" y="208" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">→ 动作词表解码</text>
+<rect x="46" y="244" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="262" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">→ 连续控制/轨迹</text>
+<rect x="46" y="316" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="334" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">优点：复用语言模型</text>
+<rect x="46" y="352" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="370" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">输出可解释、结构简单</text>
+<rect x="46" y="424" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="442" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">缺点：动作精度受限</text>
+<rect x="46" y="460" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="478" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">序列较长、控制频率低</text>
+<rect x="350" y="86" width="300" height="66" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="500.0" y="111" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#f59e0b" text-anchor="middle">连续回归动作头</text>
+<rect x="366" y="172" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="190" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">主干隐状态 h_t</text>
+<rect x="366" y="208" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">→ MLP 回归头</text>
+<rect x="366" y="244" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="262" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">→ 连续动作 / 轨迹点</text>
+<rect x="366" y="316" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="334" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">优点：输出连续平滑</text>
+<rect x="366" y="352" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="370" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">推理快、实现简单</text>
+<rect x="366" y="424" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="442" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">缺点：容易输出平均动作</text>
+<rect x="366" y="460" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="478" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">多模态未来表达弱</text>
+<rect x="670" y="86" width="300" height="66" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="820.0" y="111" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#34d399" text-anchor="middle">扩散 / 流匹配动作头</text>
+<rect x="686" y="172" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="190" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">隐状态 + 条件</text>
+<rect x="686" y="208" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">+ 噪声 / 时间步</text>
+<rect x="686" y="244" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="262" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">→ 迭代去噪 / 向量场积分</text>
+<rect x="686" y="280" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="298" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">→ 动作块 a_{t:t+H}</text>
+<rect x="686" y="352" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="370" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">优点：适合多模态动作分布</text>
+<rect x="686" y="388" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="406" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">支持动作分块 (action chunk)</text>
+<rect x="686" y="460" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="478" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">缺点：需要少步采样加速</text>
+<rect x="686" y="496" width="268" height="28" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="514" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">延迟与实时性需优化</text>
+<text x="34" y="530" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">自动驾驶中常见的折中：用高层 VLA 生成语义决策或候选轨迹，再结合安全控制器/优化器保证动力学与安全约束</text>
+</svg>

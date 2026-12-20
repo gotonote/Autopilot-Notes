@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 510" width="1020" height="510">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="1020" height="510" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">VLA（视觉-语言-动作模型）架构</text>
+<text x="34" y="88" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">多视角视觉观测 o_t</text>
+<rect x="34" y="100" width="76" height="56" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="72" y="133" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">CAM1</text>
+<rect x="120" y="100" width="76" height="56" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="158" y="133" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">CAM2</text>
+<rect x="206" y="100" width="76" height="56" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="244" y="133" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">CAM3</text>
+<line x1="270" y1="128" x2="310" y2="128" stroke="#38bdf8" stroke-width="2" marker-end="url(#ac)"/>
+<rect x="314" y="96" width="150" height="64" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="389.0" y="121" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">视觉编码器</text>
+<text x="389.0" y="143" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Vit / CLIP / SigLIP</text>
+<line x1="468" y1="128" x2="510" y2="128" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<text x="600" y="102" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">视觉 token</text>
+<text x="34" y="220" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">语言指令 l</text>
+<rect x="34" y="232" width="210" height="64" rx="10" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.55"/>
+<text x="139.0" y="257" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#f472b6" text-anchor="middle">"在下一个路口右转"</text>
+<line x1="248" y1="264" x2="510" y2="264" stroke="#f472b6" stroke-width="2" marker-end="url(#a)"/>
+<text x="34" y="336" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">历史状态 / 动作 h_t</text>
+<rect x="34" y="348" width="210" height="54" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="139.0" y="373" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">速度 / 航向 / 历史轨迹</text>
+<line x1="248" y1="375" x2="510" y2="330" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<rect x="514" y="112" width="270" height="190" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="649.0" y="137" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="middle">多模态 LLM / VLM 主干</text>
+<text x="649.0" y="159" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Transformer Decoder</text>
+<text x="649.0" y="180" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">融合视觉 token、语言 token</text>
+<text x="649.0" y="201" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">与历史状态 token</text>
+<text x="649.0" y="222" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">场景理解 · 任务分解 · 决策推理</text>
+<text x="649" y="332" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">共享多模态表示</text>
+<line x1="788" y1="170" x2="832" y2="140" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="836" y="96" width="140" height="70" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="906.0" y="121" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#f59e0b" text-anchor="middle">高层推理（可选）</text>
+<text x="906.0" y="143" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">场景描述 / CoT</text>
+<text x="906.0" y="164" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">驾驶决策解释</text>
+<line x1="788" y1="250" x2="832" y2="274" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="836" y="240" width="140" height="120" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="906.0" y="265" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#34d399" text-anchor="middle">动作头</text>
+<text x="906.0" y="287" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">Action Head</text>
+<text x="906.0" y="308" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">离散 token</text>
+<text x="906.0" y="329" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">连续回归</text>
+<text x="906.0" y="350" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#cbd5e1" text-anchor="middle">扩散/流匹配</text>
+<line x1="906" y1="364" x2="906" y2="392" stroke="#34d399" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="754" y="398" width="264" height="70" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="886.0" y="423" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">动作序列 a_{t:t+H}</text>
+<text x="886.0" y="445" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">未来轨迹点 / 转向 / 油门 / 刹车</text>
+<text x="34" y="455" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">VLA 统一建模：输入视觉 + 语言 + 历史，输出未来动作序列；语言可以作为指令条件，也可以生成可解释的高层推理</text>
+</svg>

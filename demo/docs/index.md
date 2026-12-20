@@ -30,7 +30,7 @@ features:
     link: /定位/
     linkText: 进入定位章节
   - title: 🧠 世界模型
-    details: JEPA 自监督世界模型、扩散模型与前瞻智能范式
+    details: JEPA 世界模型、扩散模型、VLA 与前瞻智能范式
     link: /世界模型/
     linkText: 进入世界模型章节
 ---
