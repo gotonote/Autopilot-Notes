@@ -5,6 +5,11 @@ on:
     branches: [main]
     paths:
       - 'demo/**'
+      - '基础/**'
+      - '硬件/**'
+      - '定位/**'
+      - 'imgs/**'
+      - 'README.md'
       - '.github/workflows/deploy-demo.yml'
   workflow_dispatch:
 
