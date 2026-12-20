@@ -1,4 +1,4 @@
-# 3.1 SLAM 基础
+# 4.1 SLAM 基础
 
 > 🎛️ 交互式阅读：[在线演示](https://gotonote.github.io/Autopilot-Notes/定位/SLAM基础)
 

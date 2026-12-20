@@ -1,4 +1,4 @@
-# 4.1 JEPA 与自监督世界模型
+# 5.1 JEPA 与自监督世界模型
 
 Joint Embedding Predictive Architecture（JEPA）是 Yann LeCun 提出的自监督预测式世界模型架构：它不在像素空间重建未来，而是在抽象表征空间中预测被遮挡区域或未来状态。
 

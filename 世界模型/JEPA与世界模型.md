@@ -1,4 +1,4 @@
-# 4.1 JEPA 与自监督世界模型
+# 5.1 JEPA 与自监督世界模型
 
 > 🎛️ 交互式阅读：[在线演示](https://gotonote.github.io/Autopilot-Notes/世界模型/JEPA与世界模型)
 

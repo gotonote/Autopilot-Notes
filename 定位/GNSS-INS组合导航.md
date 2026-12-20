@@ -1,4 +1,4 @@
-# 3.4 GNSS-INS 组合导航
+# 4.4 GNSS-INS 组合导航
 
 > 🎛️ 交互式阅读：[在线演示](https://gotonote.github.io/Autopilot-Notes/定位/GNSS-INS组合导航)
 

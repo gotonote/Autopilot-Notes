@@ -18,9 +18,13 @@ hero:
 
 features:
   - title: 🧭 基础
-    details: 坐标系、相机模型、卡尔曼滤波、图像变换、数据集、Transformer 与视觉预训练基础
+    details: 坐标系、相机模型与投影、卡尔曼滤波
     link: /基础/
     linkText: 进入基础章节
+  - title: 🎨 AI 与视觉基础
+    details: 图像变换、三维重建、数据集、Transformer、NLP/NAS、强化学习、视觉预训练
+    link: /AI与视觉基础/
+    linkText: 进入 AI 与视觉章节
   - title: 📡 硬件
     details: 传感器原理与性能边界、计算平台、辅助单元与传感器标定
     link: /硬件/
