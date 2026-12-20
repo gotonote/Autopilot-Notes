@@ -40,7 +40,7 @@
   
   <!-- Feature Extraction -->
   <rect x="150" y="220" width="400" height="50" fill="#FFEBEE" stroke="#E57373" rx="3"/>
-  <text x="350" y="250" font-size="12" font-weight="bold" text-anchor="middle" fill="#333">Feature Extraction & Object Detection</text>
+  <text x="350" y="250" font-size="12" font-weight="bold" text-anchor="middle" fill="#333">Feature Extraction &amp; Object Detection</text>
   
   <!-- Fusion Center -->
   <rect x="200" y="290" width="300" height="60" fill="#E8F5E9" stroke="#4CAF50" stroke-width="2" rx="5"/>

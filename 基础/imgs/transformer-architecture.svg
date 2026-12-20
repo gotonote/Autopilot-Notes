@@ -13,11 +13,11 @@
 <rect x="95" y="132" width="260" height="54" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
 <text x="225.0" y="157" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">Multi-Head Self-Attention</text>
 <rect x="95" y="200" width="260" height="44" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
-<text x="225.0" y="225" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">Add & Norm</text>
+<text x="225.0" y="225" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">Add &amp; Norm</text>
 <rect x="95" y="258" width="260" height="54" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
 <text x="225.0" y="283" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">Feed Forward</text>
 <rect x="95" y="326" width="260" height="44" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
-<text x="225.0" y="351" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">Add & Norm</text>
+<text x="225.0" y="351" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">Add &amp; Norm</text>
 <line x1="225" y1="186" x2="225" y2="200" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
 <line x1="225" y1="244" x2="225" y2="258" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
 <line x1="225" y1="312" x2="225" y2="326" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
@@ -29,15 +29,15 @@
 <rect x="595" y="132" width="260" height="50" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
 <text x="725.0" y="157" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">Masked Multi-Head Attention</text>
 <rect x="595" y="194" width="260" height="34" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
-<text x="725.0" y="219" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">Add & Norm</text>
+<text x="725.0" y="219" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">Add &amp; Norm</text>
 <rect x="595" y="240" width="260" height="50" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
 <text x="725.0" y="265" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">Cross-Attention（Encoder-Decoder）</text>
 <rect x="595" y="302" width="260" height="34" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
-<text x="725.0" y="327" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">Add & Norm</text>
+<text x="725.0" y="327" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">Add &amp; Norm</text>
 <rect x="595" y="348" width="260" height="50" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
 <text x="725.0" y="373" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">Feed Forward</text>
 <rect x="595" y="410" width="260" height="34" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
-<text x="725.0" y="435" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">Add & Norm</text>
+<text x="725.0" y="435" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">Add &amp; Norm</text>
 <line x1="725" y1="182" x2="725" y2="194" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
 <line x1="725" y1="228" x2="725" y2="240" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
 <line x1="725" y1="290" x2="725" y2="302" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>

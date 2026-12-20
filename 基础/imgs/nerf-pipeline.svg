@@ -32,7 +32,7 @@
 <rect x="620" y="90" width="300" height="280" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
 <text x="770.0" y="115" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">(c) 体渲染与优化</text>
 <text x="770" y="165" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">沿光线积分颜色与密度</text>
-<text x="770" y="190" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#34d399" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">C(r)=∫ T(t)σ(t)c(t) dt</text>
+<text x="770" y="190" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#34d399" text-anchor="middle">C(r)=∫ T(t)σ(t)c(t) dt</text>
 <line x1="770" y1="210" x2="770" y2="242" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
 <text x="770" y="265" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">合成图像 vs 真实图像</text>
 <text x="770" y="292" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">可导渲染 → 最小化误差 → 优化 MLP</text>

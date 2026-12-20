@@ -9,11 +9,11 @@
 <rect width="860" height="470" rx="16" fill="#0b1220" stroke="#1e293b"/>
 <text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">相机坐标系下的射线构造</text>
 <line x1="130" y1="260" x2="780" y2="260" stroke="#64748b" stroke-width="1.5"/>
-<text x="790" y="264" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Z</text>
+<text x="790" y="264" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">Z</text>
 <line x1="300" y1="100" x2="300" y2="400" stroke="#38bdf8" stroke-width="4"/>
 <text x="270" y="90" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#38bdf8">图像平面</text>
 <line x1="130" y1="260" x2="130" y2="115" stroke="#e2e8f0" stroke-width="2" marker-end="url(#a)"/>
-<text x="105" y="112" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Y</text>
+<text x="105" y="112" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#e2e8f0">Y</text>
 <line x1="130" y1="260" x2="130" y2="410" stroke="#e2e8f0" stroke-width="2" marker-end="url(#a)"/>
 <circle cx="130" cy="260" r="7" fill="#facc15"/>
 <text x="60" y="285" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#facc15">光心 C (0,0,0)</text>
