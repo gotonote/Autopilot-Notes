@@ -29,6 +29,10 @@ features:
     details: SLAM、高精地图、多传感器融合定位与 GNSS-INS 组合导航
     link: /定位/
     linkText: 进入定位章节
+  - title: 🧠 世界模型
+    details: JEPA 自监督世界模型、动作条件预测与前瞻智能范式
+    link: /世界模型/
+    linkText: 进入世界模型章节
 ---
 
 <ChapterShowcase />

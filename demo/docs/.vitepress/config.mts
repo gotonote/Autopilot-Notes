@@ -15,7 +15,8 @@ export default defineConfig({
       { text: '学习路线', link: '/学习路线' },
       { text: '基础', link: '/基础/' },
       { text: '硬件', link: '/硬件/' },
-      { text: '定位', link: '/定位/' }
+      { text: '定位', link: '/定位/' },
+      { text: '世界模型', link: '/世界模型/' }
     ],
     sidebar: {
       '/基础/': [
@@ -57,6 +58,15 @@ export default defineConfig({
             { text: '3.2 高精地图', link: '/定位/高精地图' },
             { text: '3.3 多传感器融合定位', link: '/定位/多传感器融合定位' },
             { text: '3.4 GNSS-INS 组合导航', link: '/定位/GNSS-INS组合导航' }
+          ]
+        }
+      ],
+      '/世界模型/': [
+        {
+          text: '世界模型',
+          items: [
+            { text: '章节总览', link: '/世界模型/' },
+            { text: '4.1 JEPA 与自监督世界模型', link: '/世界模型/JEPA与世界模型' }
           ]
         }
       ]

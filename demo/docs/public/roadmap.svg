@@ -1,44 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460">
-<defs>
-  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
-</defs>
-<rect width="1000" height="460" rx="18" fill="#0b1220" stroke="#1e293b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 520" width="1240" height="520">
+<rect width="1240" height="520" rx="18" fill="#0b1220" stroke="#1e293b"/>
 <text x="36" y="46" font-size="22" font-weight="700" fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, system-ui, sans-serif">自动驾驶笔记 · 推荐学习路线</text>
-<text x="36" y="72" font-size="13" fill="#94a3b8" font-family="PingFang SC, sans-serif">先建立空间与不确定性直觉，再理解硬件边界，最后进入多传感器融合定位</text>
-<g font-family="PingFang SC, Microsoft YaHei, system-ui, sans-serif">
-  <rect x="36" y="104" width="280" height="270" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.55"/>
-  <text x="58" y="138" font-size="13" fill="#38bdf8">阶段一</text>
-  <text x="58" y="168" font-size="20" font-weight="700" fill="#e2e8f0">基础</text>
-  <text x="58" y="204" font-size="13" fill="#cbd5e1">1.1 坐标系 → 1.2 相机模型与投影</text>
-  <text x="58" y="232" font-size="13" fill="#cbd5e1">1.3 卡尔曼滤波 → 1.4-1.5 图像变换与三维重建</text>
-  <text x="58" y="260" font-size="13" fill="#cbd5e1">1.6 数据集 → 1.7-1.10 AI 基础</text>
-  <rect x="58" y="286" width="118" height="28" rx="14" fill="#38bdf8" fill-opacity="0.14"/>
-  <text x="117" y="305" font-size="11" fill="#38bdf8" text-anchor="middle">4 个交互实验</text>
-  <text x="58" y="344" font-size="12" fill="#94a3b8">目标：理解投影、坐标与状态估计</text>
-
-  <line x1="322" y1="238" x2="354" y2="238" stroke="#64748b" stroke-width="2.5" marker-end="url(#a)"/>
-
-  <rect x="360" y="104" width="280" height="270" rx="16" fill="#111c33" stroke="#34d399" stroke-opacity="0.55"/>
-  <text x="382" y="138" font-size="13" fill="#34d399">阶段二</text>
-  <text x="382" y="168" font-size="20" font-weight="700" fill="#e2e8f0">硬件</text>
-  <text x="382" y="204" font-size="13" fill="#cbd5e1">2.1 传感器原理、参数与边界</text>
-  <text x="382" y="232" font-size="13" fill="#cbd5e1">2.2-2.3 计算单元与辅助单元</text>
-  <text x="382" y="260" font-size="13" fill="#cbd5e1">2.4 内参/外参标定与在线标定</text>
-  <rect x="382" y="286" width="118" height="28" rx="14" fill="#34d399" fill-opacity="0.14"/>
-  <text x="441" y="305" font-size="11" fill="#34d399" text-anchor="middle">3 个交互实验</text>
-  <text x="382" y="344" font-size="12" fill="#94a3b8">目标：知道各传感器能看多远、怎么对齐</text>
-
-  <line x1="646" y1="238" x2="678" y2="238" stroke="#64748b" stroke-width="2.5" marker-end="url(#a)"/>
-
-  <rect x="684" y="104" width="280" height="270" rx="16" fill="#111c33" stroke="#a78bfa" stroke-opacity="0.55"/>
-  <text x="706" y="138" font-size="13" fill="#a78bfa">阶段三</text>
-  <text x="706" y="168" font-size="20" font-weight="700" fill="#e2e8f0">定位</text>
-  <text x="706" y="204" font-size="13" fill="#cbd5e1">3.1 SLAM 基础 → 3.2 高精地图</text>
-  <text x="706" y="232" font-size="13" fill="#cbd5e1">3.3 多传感器融合定位</text>
-  <text x="706" y="260" font-size="13" fill="#cbd5e1">3.4 GNSS-INS 组合导航</text>
-  <rect x="706" y="286" width="118" height="28" rx="14" fill="#a78bfa" fill-opacity="0.14"/>
-  <text x="765" y="305" font-size="11" fill="#a78bfa" text-anchor="middle">3 个交互实验</text>
-  <text x="706" y="344" font-size="12" fill="#94a3b8">目标：理解「我在哪」与多源互补</text>
-</g>
-<text x="36" y="418" font-size="13" fill="#94a3b8" font-family="PingFang SC, sans-serif">每个阶段建议：先看「本节要点」建立框架 → 动手玩交互演示 → 阅读详细内容 → 用自己的话复述结论</text>
+<text x="36" y="72" font-size="13" fill="#94a3b8" font-family="PingFang SC, sans-serif">基础 → 硬件 → 定位 → 世界模型：从空间与不确定性直觉出发，逐步走向自监督世界模型与前沿规划范式</text>
+<rect x="40" y="100" width="270" height="340" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="60" y="132" font-size="13" fill="#38bdf8" font-family="PingFang SC, sans-serif">阶段一</text>
+<text x="60" y="162" font-size="20" font-weight="700" fill="#e2e8f0" font-family="PingFang SC, sans-serif">基础</text>
+<text x="60" y="194" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">1.1 坐标系 → 1.2 相机模型与投影</text>
+<text x="60" y="220" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">1.3 卡尔曼滤波 → 1.4 图像变换</text>
+<text x="60" y="246" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">1.5 三维重建 → 1.6 数据集</text>
+<text x="60" y="272" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">1.7 Transformer → 1.8-1.9 NLP 与 NAS</text>
+<text x="60" y="298" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">1.10 强化学习</text>
+<rect x="60" y="336" width="120" height="28" rx="14" fill="#38bdf8" fill-opacity="0.14"/>
+<text x="120" y="354" font-size="11" fill="#38bdf8" text-anchor="middle" font-family="PingFang SC, sans-serif">7 个交互实验</text>
+<text x="60" y="402" font-size="12" fill="#94a3b8" font-family="PingFang SC, sans-serif">理解坐标、投影与状态估计</text>
+<line x1="314" y1="265" x2="336" y2="265" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="340" y="100" width="270" height="340" rx="16" fill="#111c33" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="360" y="132" font-size="13" fill="#34d399" font-family="PingFang SC, sans-serif">阶段二</text>
+<text x="360" y="162" font-size="20" font-weight="700" fill="#e2e8f0" font-family="PingFang SC, sans-serif">硬件</text>
+<text x="360" y="194" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">2.1 传感器：原理与性能边界</text>
+<text x="360" y="220" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">2.2-2.3 计算与辅助单元</text>
+<text x="360" y="246" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">2.4 传感器标定</text>
+<text x="360" y="272" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">2.4.1 内参标定 → 2.4.2 外参标定</text>
+<rect x="360" y="336" width="120" height="28" rx="14" fill="#34d399" fill-opacity="0.14"/>
+<text x="420" y="354" font-size="11" fill="#34d399" text-anchor="middle" font-family="PingFang SC, sans-serif">3 个交互实验</text>
+<text x="360" y="402" font-size="12" fill="#94a3b8" font-family="PingFang SC, sans-serif">知道各传感器能看多远、如何对齐</text>
+<line x1="614" y1="265" x2="636" y2="265" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="640" y="100" width="270" height="340" rx="16" fill="#111c33" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="660" y="132" font-size="13" fill="#a78bfa" font-family="PingFang SC, sans-serif">阶段三</text>
+<text x="660" y="162" font-size="20" font-weight="700" fill="#e2e8f0" font-family="PingFang SC, sans-serif">定位</text>
+<text x="660" y="194" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">3.1 SLAM 基础 → 3.2 高精地图</text>
+<text x="660" y="220" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">3.3 多传感器融合定位</text>
+<text x="660" y="246" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">3.4 GNSS-INS 组合导航</text>
+<rect x="660" y="336" width="120" height="28" rx="14" fill="#a78bfa" fill-opacity="0.14"/>
+<text x="720" y="354" font-size="11" fill="#a78bfa" text-anchor="middle" font-family="PingFang SC, sans-serif">4 个交互实验</text>
+<text x="660" y="402" font-size="12" fill="#94a3b8" font-family="PingFang SC, sans-serif">回答「我在哪」与多源互补</text>
+<line x1="914" y1="265" x2="936" y2="265" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="940" y="100" width="270" height="340" rx="16" fill="#111c33" stroke="#f472b6" stroke-opacity="0.55"/>
+<text x="960" y="132" font-size="13" fill="#f472b6" font-family="PingFang SC, sans-serif">阶段四</text>
+<text x="960" y="162" font-size="20" font-weight="700" fill="#e2e8f0" font-family="PingFang SC, sans-serif">世界模型</text>
+<text x="960" y="194" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">4.1 JEPA 与自监督世界模型</text>
+<text x="960" y="220" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">联合嵌入预测架构</text>
+<text x="960" y="246" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">EMA 目标编码器与预测器</text>
+<text x="960" y="272" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">后续：VLA / 端到端 / 驾驶世界模型</text>
+<rect x="960" y="336" width="120" height="28" rx="14" fill="#f472b6" fill-opacity="0.14"/>
+<text x="1020" y="354" font-size="11" fill="#f472b6" text-anchor="middle" font-family="PingFang SC, sans-serif">规划中</text>
+<text x="960" y="402" font-size="12" fill="#94a3b8" font-family="PingFang SC, sans-serif">理解自监督世界模型与前沿范式</text>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<text x="36" y="480" font-size="13" fill="#94a3b8" font-family="PingFang SC, sans-serif">每个阶段建议：先看「本节要点」建立框架 → 动手玩交互演示 → 阅读详细内容 → 用自己的话复述结论</text>
 </svg>

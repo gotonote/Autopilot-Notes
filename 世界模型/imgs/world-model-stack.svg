@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 510" width="1020" height="510">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="1020" height="510" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">世界模型与自主智能系统架构</text>
+<rect x="40" y="100" width="180" height="90" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="130.0" y="125" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">感知编码器</text>
+<text x="130.0" y="147" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Perception</text>
+<text x="130.0" y="168" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">x_t → s_t</text>
+<rect x="290" y="100" width="190" height="90" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="385.0" y="125" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">短期记忆</text>
+<text x="385.0" y="147" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Short-term memory</text>
+<text x="385.0" y="168" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">保存历史状态</text>
+<rect x="540" y="100" width="210" height="100" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="645.0" y="125" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">世界模型（JEPA）</text>
+<text x="645.0" y="147" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">预测未来表征</text>
+<text x="645.0" y="168" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">s_{t+1} = P(s_t, a_t)</text>
+<rect x="810" y="100" width="160" height="90" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="890.0" y="125" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">代价模块</text>
+<text x="890.0" y="147" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Cost module</text>
+<text x="890.0" y="168" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">评估状态好坏</text>
+<rect x="540" y="290" width="210" height="90" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="645.0" y="315" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="middle">动作器 Actor</text>
+<text x="645.0" y="337" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">选择动作 a_t</text>
+<text x="645.0" y="358" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">最小化未来代价</text>
+<rect x="810" y="290" width="160" height="90" rx="10" fill="#f87171" fill-opacity="0.12" stroke="#f87171" stroke-opacity="0.55"/>
+<text x="890.0" y="315" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f87171" text-anchor="middle">动作输出</text>
+<text x="890.0" y="337" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">转向 / 加速</text>
+<text x="890.0" y="358" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">制动等控制</text>
+<line x1="224" y1="145" x2="286" y2="145" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="484" y1="145" x2="536" y2="145" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="754" y1="145" x2="806" y2="145" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="890" y1="194" x2="890" y2="286" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 4"/>
+<line x1="645" y1="200" x2="645" y2="286" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="540" y1="335" x2="360" y2="335" stroke="#a78bfa" stroke-width="2" marker-end="url(#ap)"/>
+<text x="450" y="322" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#a78bfa" text-anchor="middle">在隐空间滚动预测候补动作后果</text>
+<line x1="640" y1="290" x2="640" y2="240" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#ag)"/>
+<line x1="754" y1="335" x2="806" y2="335" stroke="#a78bfa" stroke-width="2" marker-end="url(#ap)"/>
+<text x="450" y="450" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">LeCun 在《A Path Towards Autonomous Machine Intelligence》中提出的模块分工：世界模型核心可以由 JEPA 承担</text>
+<text x="450" y="478" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">规划与代价评估都在表征空间完成，避免对每个候选动作解码高维像素或视频</text>
+</svg>

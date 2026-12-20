@@ -25,6 +25,14 @@ const chapters = [
     desc: 'SLAM、高精地图、多传感器融合定位与 GNSS-INS 组合导航',
     accent: '#a78bfa',
     demos: ['SLAM 回环', '高精地图图层', '融合定位', 'GNSS 卫星']
+  },
+  {
+    href: '/世界模型/',
+    no: '04',
+    title: '世界模型',
+    desc: 'JEPA 自监督世界模型、VLA、端到端自动驾驶与驾驶世界模型',
+    accent: '#f472b6',
+    demos: ['JEPA 架构', '世界模型', 'VLA（规划中）']
   }
 ]
 </script>

@@ -8,6 +8,7 @@ on:
       - '基础/**'
       - '硬件/**'
       - '定位/**'
+      - '世界模型/**'
       - 'imgs/**'
       - 'README.md'
       - '.github/workflows/deploy-demo.yml'

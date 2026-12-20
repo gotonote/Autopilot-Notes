@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" width="1000" height="490">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="1000" height="490" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">JEPA 与生成式重建、对比学习的区别</text>
+<rect x="30" y="88" width="300" height="80" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="180.0" y="113" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#38bdf8" text-anchor="middle">生成式重建</text>
+<rect x="50" y="190" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="211" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">掩码输入</text>
+<line x1="180" y1="222" x2="180" y2="230" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="50" y="232" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="253" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">→ Encoder</text>
+<line x1="180" y1="264" x2="180" y2="272" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="50" y="274" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="295" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">→ Decoder</text>
+<line x1="180" y1="306" x2="180" y2="314" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="50" y="316" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="337" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">重建像素/Token</text>
+<line x1="180" y1="348" x2="180" y2="356" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="50" y="358" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="379" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">损失在像素空间</text>
+<line x1="180" y1="390" x2="180" y2="398" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="50" y="400" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="180" y="421" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">容量花在不可预测细节</text>
+<rect x="350" y="88" width="300" height="80" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="500.0" y="113" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#a78bfa" text-anchor="middle">对比学习</text>
+<rect x="370" y="190" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="211" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">同一图像两种增强</text>
+<line x1="500" y1="222" x2="500" y2="230" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="370" y="232" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="253" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">→ 两个 Encoder</text>
+<line x1="500" y1="264" x2="500" y2="272" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="370" y="274" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="295" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">→ 拉近正样本/推远负样本</text>
+<line x1="500" y1="306" x2="500" y2="314" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="370" y="316" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="337" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">不需要生成像素</text>
+<line x1="500" y1="348" x2="500" y2="356" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="370" y="358" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="500" y="379" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">依赖增强与负样本</text>
+<rect x="670" y="88" width="300" height="80" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="820.0" y="113" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#34d399" text-anchor="middle">JEPA</text>
+<rect x="690" y="190" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="211" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">上下文/目标输入</text>
+<line x1="820" y1="222" x2="820" y2="230" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="690" y="232" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="253" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">→ 两个 Encoder (EMA)</text>
+<line x1="820" y1="264" x2="820" y2="272" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="690" y="274" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="295" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">→ Predictor</text>
+<line x1="820" y1="306" x2="820" y2="314" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="690" y="316" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="337" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">预测目标表征</text>
+<line x1="820" y1="348" x2="820" y2="356" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="690" y="358" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="379" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">损失在表征空间</text>
+<line x1="820" y1="390" x2="820" y2="398" stroke="#64748b" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="690" y="400" width="260" height="32" rx="8" fill="#111c33" stroke="#1e293b"/>
+<text x="820" y="421" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">不重建像素细节</text>
+<text x="34" y="462" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">JEPA 介于生成式与对比学习之间：像对比学习一样在表征空间学习，又像掩码建模一样通过预测被遮挡/未来部分来学习</text>
+</svg>

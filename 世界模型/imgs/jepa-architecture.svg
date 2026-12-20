@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" width="1000" height="490">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="1000" height="490" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">JEPA：联合嵌入预测架构</text>
+<text x="40" y="96" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#38bdf8">上下文输入 x_context</text>
+<rect x="40" y="108" width="26" height="22" rx="4" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="72" y="108" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="104" y="108" width="26" height="22" rx="4" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="136" y="108" width="26" height="22" rx="4" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="40" y="136" width="26" height="22" rx="4" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="72" y="136" width="26" height="22" rx="4" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="104" y="136" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="136" y="136" width="26" height="22" rx="4" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="40" y="164" width="26" height="22" rx="4" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="72" y="164" width="26" height="22" rx="4" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="104" y="164" width="26" height="22" rx="4" fill="#38bdf8" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.3"/>
+<rect x="136" y="164" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#38bdf8" stroke-opacity="0.3"/>
+<text x="100" y="205" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">可见图块</text>
+<line x1="180" y1="150" x2="228" y2="150" stroke="#38bdf8" stroke-width="2" marker-end="url(#ac)"/>
+<rect x="232" y="118" width="160" height="70" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="312.0" y="143" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">上下文编码器 E_θ</text>
+<text x="312.0" y="165" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Context Encoder</text>
+<line x1="396" y1="153" x2="438" y2="153" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<text x="528" y="122" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#38bdf8" text-anchor="middle">s_x = E_θ(x)</text>
+<rect x="444" y="130" width="11" height="32" fill="#38bdf8" fill-opacity="0.24" stroke="#38bdf8" stroke-opacity="0.5"/>
+<rect x="458" y="130" width="11" height="32" fill="#38bdf8" fill-opacity="0.42" stroke="#38bdf8" stroke-opacity="0.5"/>
+<rect x="472" y="130" width="11" height="32" fill="#38bdf8" fill-opacity="0.60" stroke="#38bdf8" stroke-opacity="0.5"/>
+<rect x="486" y="130" width="11" height="32" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-opacity="0.5"/>
+<rect x="500" y="130" width="11" height="32" fill="#38bdf8" fill-opacity="0.33" stroke="#38bdf8" stroke-opacity="0.5"/>
+<rect x="514" y="130" width="11" height="32" fill="#38bdf8" fill-opacity="0.51" stroke="#38bdf8" stroke-opacity="0.5"/>
+<line x1="540" y1="153" x2="590" y2="153" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="594" y="118" width="170" height="70" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="679.0" y="143" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="middle">预测器 P_φ</text>
+<text x="679.0" y="165" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Predictor</text>
+<text x="679.0" y="186" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">输入 s_x (+ z)</text>
+<line x1="768" y1="153" x2="808" y2="153" stroke="#a78bfa" stroke-width="2" marker-end="url(#ap)"/>
+<text x="900" y="122" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle">预测 ŝ_y</text>
+<rect x="816" y="130" width="11" height="32" fill="#a78bfa" fill-opacity="0.42" stroke="#a78bfa" stroke-opacity="0.5"/>
+<rect x="830" y="130" width="11" height="32" fill="#a78bfa" fill-opacity="0.60" stroke="#a78bfa" stroke-opacity="0.5"/>
+<rect x="844" y="130" width="11" height="32" fill="#a78bfa" fill-opacity="0.15" stroke="#a78bfa" stroke-opacity="0.5"/>
+<rect x="858" y="130" width="11" height="32" fill="#a78bfa" fill-opacity="0.33" stroke="#a78bfa" stroke-opacity="0.5"/>
+<rect x="872" y="130" width="11" height="32" fill="#a78bfa" fill-opacity="0.51" stroke="#a78bfa" stroke-opacity="0.5"/>
+<rect x="886" y="130" width="11" height="32" fill="#a78bfa" fill-opacity="0.69" stroke="#a78bfa" stroke-opacity="0.5"/>
+<text x="40" y="286" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#34d399">目标输入 y（被遮挡/未来）</text>
+<rect x="40" y="298" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="72" y="298" width="26" height="22" rx="4" fill="#34d399" fill-opacity="0.5" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="104" y="298" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="136" y="298" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="40" y="326" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="72" y="326" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="104" y="326" width="26" height="22" rx="4" fill="#34d399" fill-opacity="0.5" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="136" y="326" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="40" y="354" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="72" y="354" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="104" y="354" width="26" height="22" rx="4" fill="#1e293b" fill-opacity="0.6" stroke="#34d399" stroke-opacity="0.3"/>
+<rect x="136" y="354" width="26" height="22" rx="4" fill="#34d399" fill-opacity="0.5" stroke="#34d399" stroke-opacity="0.3"/>
+<text x="100" y="395" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">目标图块</text>
+<line x1="180" y1="340" x2="228" y2="340" stroke="#34d399" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="232" y="308" width="160" height="70" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="312.0" y="333" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">目标编码器 E_θ̄</text>
+<text x="312.0" y="355" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Target Encoder（EMA）</text>
+<text x="312.0" y="376" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">stop-gradient</text>
+<line x1="396" y1="343" x2="438" y2="343" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<text x="528" y="312" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#34d399" text-anchor="middle">目标 s_y</text>
+<rect x="444" y="320" width="11" height="32" fill="#34d399" fill-opacity="0.33" stroke="#34d399" stroke-opacity="0.5"/>
+<rect x="458" y="320" width="11" height="32" fill="#34d399" fill-opacity="0.51" stroke="#34d399" stroke-opacity="0.5"/>
+<rect x="472" y="320" width="11" height="32" fill="#34d399" fill-opacity="0.69" stroke="#34d399" stroke-opacity="0.5"/>
+<rect x="486" y="320" width="11" height="32" fill="#34d399" fill-opacity="0.24" stroke="#34d399" stroke-opacity="0.5"/>
+<rect x="500" y="320" width="11" height="32" fill="#34d399" fill-opacity="0.42" stroke="#34d399" stroke-opacity="0.5"/>
+<rect x="514" y="320" width="11" height="32" fill="#34d399" fill-opacity="0.60" stroke="#34d399" stroke-opacity="0.5"/>
+<path d="M 232,188 C 180,230 180,260 232,308" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#aa)"/>
+<text x="150" y="255" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="11" fill="#f59e0b">EMA 权重更新</text>
+<rect x="790" y="300" width="180" height="80" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="880.0" y="325" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">损失（表征空间）</text>
+<text x="880.0" y="347" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">min || ŝ_y − s_y ||²</text>
+<line x1="880" y1="204" x2="880" y2="296" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#aa)"/>
+<line x1="540" y1="350" x2="786" y2="340" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#aa)"/>
+<text x="34" y="435" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">JEPA 只预测目标在隐空间中的表示，不要求解码器还原像素；目标编码器通过 EMA 更新并用 stop-gradient 防止表征塌缩</text>
+<text x="34" y="462" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">处理不确定性时，可给预测器引入隐变量 z：预测 ŝ_y = P_φ(s_x, z)，让模型表达未来/被遮挡区域的多种可能</text>
+</svg>
