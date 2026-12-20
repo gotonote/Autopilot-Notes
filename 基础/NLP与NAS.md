@@ -24,11 +24,11 @@ seq2seq模型通常会选用编码器解码器（Encoder-Decoder）架构，编�
 
 在机器翻译的情况下，上下文是一个向量（通常是一个数字数组）。编码器和解码器往往都是递归神经网络RNN。如下图，上下文是浮点数的向量，将具有较高值的单元格分配更亮的颜色来可视化颜色的矢量。可以在设置模型时设置上下文向量的大小。通常为编码器RNN中隐藏单元的数量，此处可视化显示大小为 4 的向量，但在实际应用中，上下文向量的大小可能为 256、512 或 1024。
 
-<p align="center"><img src="./imgs/1.3.3.webp" width="500" height="150"></p>
+<p align="center"><img src="./imgs/context-vector.svg" width="740" height="281"></p>
 
 根据设计，RNN 在每个时间步长接受两个输入：一个输入（在编码器的情况下，输入句子中的一个单词）和一个隐藏状态。词向量通常是在一个大型语料库上学习得到的，这样的技术称为词嵌入（Word Embedding）。这些将单词转换为向量空间，以捕获单词的许多含义/语义信息（例如 国王 - 男人 + 女人 = 女王）。
 
-<p align="center"><img src="./imgs/1.3.4.webp" width="500" height="150"></p>
+<p align="center"><img src="./imgs/word-embedding.svg" width="740" height="335"></p>
 
 我们需要在处理输入词之前将其转换为向量。该转换是使用词嵌入算法完成的。我们可以使用预先训练的嵌入，也可以在数据集上训练我们自己的嵌入。嵌入大小为 200 或 300 的向量是典型的，为了简单起见，我们展示了大小为 4 的向量。
 
@@ -40,7 +40,7 @@ BERT是Bidirectional Encoder Representations from Transformers的简称，该模
 
 BERT采用WordPiece[1]的表示形式
 
-<p align="center"><img src="./imgs/1.3.5.webp" width="600" height="200"></p>
+<p align="center"><img src="./imgs/wordpiece.svg" width="740" height="370"></p>
 <p align="center">图5. WordPiece</p>
 
 WP = TE + SE + PE
@@ -65,7 +65,7 @@ Masked Language Model(LML)，训练模型token-level的能力，使其能够关�
 - 以10%的概率用词表中的随机单词替换这些单词
 - 以10%的概率保持不变
 
-<p align="center"><img src="./imgs/1.3.6.webp" width="600" height="400"></p>
+<p align="center"><img src="./imgs/bert-mlm.svg" width="740" height="354"></p>
 <p align="center">图6. 词预测MLM</p>
 
 #### （四）连续语句判断NSP
@@ -73,7 +73,7 @@ Masked Language Model(LML)，训练模型token-level的能力，使其能够关�
 Next Sentence Prediction(NSP)，训练模型sentence-level的能力，使其能够关注两个语句之间的联系。随机在语料中抽选连续的两个语句，并以50%的概率用随机语句来替代第二个语句，让模型学习判断两个语句是不是
 连续的（通常在该任务中能达到97%-98%的准确率）。
 
-<p align="center"><img src="./imgs/1.3.7.webp" width="600" height="400"></p>
+<p align="center"><img src="./imgs/bert-nsp.svg" width="740" height="370"></p>
 <p align="center">图7. 连续语句判断NSP</p>
 
 #### （五）迁移学习
@@ -81,7 +81,7 @@ Next Sentence Prediction(NSP)，训练模型sentence-level的能力，使其能�
 BERT复用预训练模型权重之后，在目标数据集和任务上对所有权重进行微调。常见NLP任务的输入输出形式如
 下图所示：
 
-<p align="center"><img src="./imgs/1.3.8.webp" width="500" height="400"></p>
+<p align="center"><img src="./imgs/bert-transfer.svg" width="740" height="370"></p>
 <p align="center">图8. 迁移学习</p>
 
 **参考文献**
@@ -90,7 +90,7 @@ BERT复用预训练模型权重之后，在目标数据集和任务上对所有�
 
 ## 1.9 神经网络结构搜索（NAS）
 
-<p align="center"><img src="./imgs/1.9.1.webp" width="700" height="300"></p>
+<p align="center"><img src="./imgs/nas-overview.svg" width="760" height="336"></p>
 <p align="center">图1. 翻译视作盲盒</p>
 
 ### 一、引言

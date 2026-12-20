@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="440" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">世界坐标系、相机坐标系与像素坐标系</text>
+<rect x="40" y="90" width="180" height="170" rx="12" fill="#111c33" stroke="#1e293b"/>
+<text x="130" y="118" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">世界坐标系 W</text>
+<line x1="90" y1="230" x2="190" y2="230" stroke="#f87171" stroke-width="2" marker-end="url(#a)"/>
+<text x="194" y="234" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#f87171">Xw</text>
+<line x1="90" y1="230" x2="90" y2="146" stroke="#34d399" stroke-width="2" marker-end="url(#ag)"/>
+<text x="78" y="142" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#34d399">Zw</text>
+<circle cx="90" cy="230" r="4" fill="#e2e8f0"/>
+<circle cx="180" cy="160" r="6" fill="#facc15"/>
+<text x="190" y="156" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#facc15">P_world</text>
+<line x1="230" y1="175" x2="340" y2="175" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="285" y="160" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">R, t</text>
+<rect x="360" y="90" width="260" height="250" rx="12" fill="#111c33" stroke="#1e293b"/>
+<text x="490" y="118" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">相机坐标系 C</text>
+<line x1="470" y1="260" x2="580" y2="260" stroke="#f87171" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="588" y="264" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#f87171">Xc</text>
+<line x1="470" y1="260" x2="470" y2="315" stroke="#34d399" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="450" y="325" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#34d399">Yc</text>
+<circle cx="470" cy="260" r="5" fill="#facc15"/>
+<text x="400" y="400" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#facc15">光心 C（相机原点）</text>
+<text x="478" y="250" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#facc15">Zc（向前）⊙</text>
+<rect x="660" y="110" width="210" height="160" rx="12" fill="#111c33" stroke="#1e293b"/>
+<text x="765" y="140" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">坐标变换</text>
+<text x="765" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#e2e8f0" text-anchor="middle">P_c = R · P_w + t</text>
+<text x="765" y="204" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">R：相机相对世界姿态</text>
+<text x="765" y="226" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">t：相机原点位置</text>
+<text x="34" y="390" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">外参 [R | t] 描述世界坐标系到相机坐标系的刚体变换；内参 K 再完成相机坐标系到像素坐标的投影</text>
+</svg>

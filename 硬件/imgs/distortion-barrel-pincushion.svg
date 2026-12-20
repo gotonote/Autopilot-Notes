@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="460" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">桶形畸变与枕形畸变</text>
+<rect x="10" y="90" width="280" height="240" rx="12" fill="#111c33" stroke="#1e293b"/>
+<polyline points="40.0,100.0 67.5,100.0 95.0,100.0 122.5,100.0 150.0,100.0 177.5,100.0 205.0,100.0 232.5,100.0 260.0,100.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="40.0,127.5 67.5,127.5 95.0,127.5 122.5,127.5 150.0,127.5 177.5,127.5 205.0,127.5 232.5,127.5 260.0,127.5" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="40.0,155.0 67.5,155.0 95.0,155.0 122.5,155.0 150.0,155.0 177.5,155.0 205.0,155.0 232.5,155.0 260.0,155.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="40.0,182.5 67.5,182.5 95.0,182.5 122.5,182.5 150.0,182.5 177.5,182.5 205.0,182.5 232.5,182.5 260.0,182.5" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="40.0,210.0 67.5,210.0 95.0,210.0 122.5,210.0 150.0,210.0 177.5,210.0 205.0,210.0 232.5,210.0 260.0,210.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="40.0,237.5 67.5,237.5 95.0,237.5 122.5,237.5 150.0,237.5 177.5,237.5 205.0,237.5 232.5,237.5 260.0,237.5" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="40.0,265.0 67.5,265.0 95.0,265.0 122.5,265.0 150.0,265.0 177.5,265.0 205.0,265.0 232.5,265.0 260.0,265.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="40.0,292.5 67.5,292.5 95.0,292.5 122.5,292.5 150.0,292.5 177.5,292.5 205.0,292.5 232.5,292.5 260.0,292.5" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="40.0,320.0 67.5,320.0 95.0,320.0 122.5,320.0 150.0,320.0 177.5,320.0 205.0,320.0 232.5,320.0 260.0,320.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="40.0,100.0 40.0,127.5 40.0,155.0 40.0,182.5 40.0,210.0 40.0,237.5 40.0,265.0 40.0,292.5 40.0,320.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="67.5,100.0 67.5,127.5 67.5,155.0 67.5,182.5 67.5,210.0 67.5,237.5 67.5,265.0 67.5,292.5 67.5,320.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="95.0,100.0 95.0,127.5 95.0,155.0 95.0,182.5 95.0,210.0 95.0,237.5 95.0,265.0 95.0,292.5 95.0,320.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="122.5,100.0 122.5,127.5 122.5,155.0 122.5,182.5 122.5,210.0 122.5,237.5 122.5,265.0 122.5,292.5 122.5,320.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="150.0,100.0 150.0,127.5 150.0,155.0 150.0,182.5 150.0,210.0 150.0,237.5 150.0,265.0 150.0,292.5 150.0,320.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="177.5,100.0 177.5,127.5 177.5,155.0 177.5,182.5 177.5,210.0 177.5,237.5 177.5,265.0 177.5,292.5 177.5,320.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="205.0,100.0 205.0,127.5 205.0,155.0 205.0,182.5 205.0,210.0 205.0,237.5 205.0,265.0 205.0,292.5 205.0,320.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="232.5,100.0 232.5,127.5 232.5,155.0 232.5,182.5 232.5,210.0 232.5,237.5 232.5,265.0 232.5,292.5 232.5,320.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="260.0,100.0 260.0,127.5 260.0,155.0 260.0,182.5 260.0,210.0 260.0,237.5 260.0,265.0 260.0,292.5 260.0,320.0" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.4"/>
+<text x="150" y="360" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#94a3b8" text-anchor="middle">理想成像</text>
+<text x="150" y="384" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">无畸变</text>
+<rect x="310" y="90" width="280" height="240" rx="12" fill="#111c33" stroke="#1e293b"/>
+<polyline points="388.4,148.4 395.9,137.8 410.1,130.2 428.9,125.7 450.0,124.2 471.1,125.7 489.9,130.2 504.1,137.8 511.6,148.4" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="377.8,155.9 387.9,147.9 404.8,142.2 426.3,138.8 450.0,137.7 473.7,138.8 495.2,142.2 512.1,147.9 522.2,155.9" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="370.2,170.1 382.2,164.8 401.1,161.1 424.4,158.8 450.0,158.0 475.6,158.8 498.9,161.1 517.8,164.8 529.8,170.1" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="365.7,188.9 378.8,186.3 398.8,184.4 423.3,183.3 450.0,182.9 476.7,183.3 501.2,184.4 521.2,186.3 534.3,188.9" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="364.2,210.0 377.7,210.0 398.0,210.0 422.9,210.0 450.0,210.0 477.1,210.0 502.0,210.0 522.3,210.0 535.8,210.0" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="365.7,231.1 378.8,233.7 398.8,235.6 423.3,236.7 450.0,237.1 476.7,236.7 501.2,235.6 521.2,233.7 534.3,231.1" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="370.2,249.9 382.2,255.2 401.1,258.9 424.4,261.2 450.0,262.0 475.6,261.2 498.9,258.9 517.8,255.2 529.8,249.9" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="377.8,264.1 387.9,272.1 404.8,277.8 426.3,281.2 450.0,282.3 473.7,281.2 495.2,277.8 512.1,272.1 522.2,264.1" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="388.4,271.6 395.9,282.2 410.1,289.8 428.9,294.3 450.0,295.8 471.1,294.3 489.9,289.8 504.1,282.2 511.6,271.6" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="388.4,148.4 377.8,155.9 370.2,170.1 365.7,188.9 364.2,210.0 365.7,231.1 370.2,249.9 377.8,264.1 388.4,271.6" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="395.9,137.8 387.9,147.9 382.2,164.8 378.8,186.3 377.7,210.0 378.8,233.7 382.2,255.2 387.9,272.1 395.9,282.2" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="410.1,130.2 404.8,142.2 401.1,161.1 398.8,184.4 398.0,210.0 398.8,235.6 401.1,258.9 404.8,277.8 410.1,289.8" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="428.9,125.7 426.3,138.8 424.4,158.8 423.3,183.3 422.9,210.0 423.3,236.7 424.4,261.2 426.3,281.2 428.9,294.3" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="450.0,124.2 450.0,137.7 450.0,158.0 450.0,182.9 450.0,210.0 450.0,237.1 450.0,262.0 450.0,282.3 450.0,295.8" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="471.1,125.7 473.7,138.8 475.6,158.8 476.7,183.3 477.1,210.0 476.7,236.7 475.6,261.2 473.7,281.2 471.1,294.3" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="489.9,130.2 495.2,142.2 498.9,161.1 501.2,184.4 502.0,210.0 501.2,235.6 498.9,258.9 495.2,277.8 489.9,289.8" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="504.1,137.8 512.1,147.9 517.8,164.8 521.2,186.3 522.3,210.0 521.2,233.7 517.8,255.2 512.1,272.1 504.1,282.2" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="511.6,148.4 522.2,155.9 529.8,170.1 534.3,188.9 535.8,210.0 534.3,231.1 529.8,249.9 522.2,264.1 511.6,271.6" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+<text x="450" y="360" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#38bdf8" text-anchor="middle">桶形畸变</text>
+<text x="450" y="384" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">边缘向内收缩</text>
+<rect x="610" y="90" width="280" height="240" rx="12" fill="#111c33" stroke="#1e293b"/>
+<polyline points="591.6,51.6 639.1,62.2 679.9,69.8 716.1,74.3 750.0,75.8 783.9,74.3 820.1,69.8 860.9,62.2 908.4,51.6" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="602.2,99.1 647.1,107.1 685.2,112.8 718.7,116.2 750.0,117.3 781.3,116.2 814.8,112.8 852.9,107.1 897.8,99.1" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="609.8,139.9 652.8,145.2 689.0,148.9 720.6,151.2 750.0,152.0 779.4,151.2 811.0,148.9 847.2,145.2 890.2,139.9" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="614.3,176.1 656.2,178.7 691.2,180.6 721.7,181.7 750.0,182.1 778.3,181.7 808.8,180.6 843.8,178.7 885.7,176.1" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="615.8,210.0 657.3,210.0 692.0,210.0 722.1,210.0 750.0,210.0 777.9,210.0 808.0,210.0 842.7,210.0 884.2,210.0" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="614.3,243.9 656.2,241.3 691.2,239.4 721.7,238.3 750.0,237.9 778.3,238.3 808.8,239.4 843.8,241.3 885.7,243.9" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="609.8,280.1 652.8,274.8 689.0,271.1 720.6,268.8 750.0,268.0 779.4,268.8 811.0,271.1 847.2,274.8 890.2,280.1" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="602.2,320.9 647.1,312.9 685.2,307.2 718.7,303.8 750.0,302.7 781.3,303.8 814.8,307.2 852.9,312.9 897.8,320.9" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="591.6,368.4 639.1,357.8 679.9,350.2 716.1,345.7 750.0,344.2 783.9,345.7 820.1,350.2 860.9,357.8 908.4,368.4" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="591.6,51.6 602.2,99.1 609.8,139.9 614.3,176.1 615.8,210.0 614.3,243.9 609.8,280.1 602.2,320.9 591.6,368.4" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="639.1,62.2 647.1,107.1 652.8,145.2 656.2,178.7 657.3,210.0 656.2,241.3 652.8,274.8 647.1,312.9 639.1,357.8" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="679.9,69.8 685.2,112.8 689.0,148.9 691.2,180.6 692.0,210.0 691.2,239.4 689.0,271.1 685.2,307.2 679.9,350.2" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="716.1,74.3 718.7,116.2 720.6,151.2 721.7,181.7 722.1,210.0 721.7,238.3 720.6,268.8 718.7,303.8 716.1,345.7" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="750.0,75.8 750.0,117.3 750.0,152.0 750.0,182.1 750.0,210.0 750.0,237.9 750.0,268.0 750.0,302.7 750.0,344.2" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="783.9,74.3 781.3,116.2 779.4,151.2 778.3,181.7 777.9,210.0 778.3,238.3 779.4,268.8 781.3,303.8 783.9,345.7" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="820.1,69.8 814.8,112.8 811.0,148.9 808.8,180.6 808.0,210.0 808.8,239.4 811.0,271.1 814.8,307.2 820.1,350.2" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="860.9,62.2 852.9,107.1 847.2,145.2 843.8,178.7 842.7,210.0 843.8,241.3 847.2,274.8 852.9,312.9 860.9,357.8" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<polyline points="908.4,51.6 897.8,99.1 890.2,139.9 885.7,176.1 884.2,210.0 885.7,243.9 890.2,280.1 897.8,320.9 908.4,368.4" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.4"/>
+<text x="750" y="360" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#f59e0b" text-anchor="middle">枕形畸变</text>
+<text x="750" y="384" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">边缘向外拉伸</text>
+<text x="34" y="430" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">径向畸变：桶形畸变使图像边缘向外膨胀/收缩，枕形畸变使图像边缘向内凹；用 k1、k2、k3 建模校正</text>
+</svg>

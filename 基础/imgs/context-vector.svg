@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="920" height="350" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">编码器上下文向量</text>
+<rect x="30" y="120" width="190" height="90" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="125.0" y="145" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">输入句子</text>
+<text x="125.0" y="167" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Je / suis / étudiant</text>
+<line x1="224" y1="165" x2="290" y2="165" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="294" y="120" width="150" height="90" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="369.0" y="145" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="middle">编码器 RNN</text>
+<text x="369.0" y="167" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Encoder</text>
+<text x="369.0" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">逐词处理</text>
+<line x1="448" y1="165" x2="520" y2="165" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<text x="590" y="100" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#f59e0b" text-anchor="middle">上下文向量 Context</text>
+<rect x="530" y="130" width="34" height="70" fill="#f59e0b" fill-opacity="0.27" stroke="#f59e0b" stroke-opacity="0.6"/>
+<text x="547" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#cbd5e1" text-anchor="middle">+0.13</text>
+<rect x="564" y="130" width="34" height="70" fill="#f59e0b" fill-opacity="0.71" stroke="#f59e0b" stroke-opacity="0.6"/>
+<text x="581" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#cbd5e1" text-anchor="middle">-0.62</text>
+<rect x="598" y="130" width="34" height="70" fill="#f59e0b" fill-opacity="0.88" stroke="#f59e0b" stroke-opacity="0.6"/>
+<text x="615" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#cbd5e1" text-anchor="middle">+0.81</text>
+<rect x="632" y="130" width="34" height="70" fill="#f59e0b" fill-opacity="0.53" stroke="#f59e0b" stroke-opacity="0.6"/>
+<text x="649" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#cbd5e1" text-anchor="middle">-0.42</text>
+<line x1="678" y1="165" x2="740" y2="165" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="744" y="120" width="140" height="90" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="814.0" y="145" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">解码器 RNN</text>
+<text x="814.0" y="167" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Decoder</text>
+<text x="814.0" y="188" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">生成输出序列</text>
+<text x="34" y="310" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">编码器把输入序列压缩为一个固定长度的浮点向量；颜色越亮表示该维数值绝对值越大</text>
+</svg>

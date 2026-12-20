@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="400" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">小孔成像模型</text>
+<line x1="450" y1="90" x2="450" y2="310" stroke="#475569" stroke-width="6"/>
+<rect x="438" y="185" width="24" height="12" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
+<text x="450" y="330" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#38bdf8" text-anchor="middle">小孔（光心 C）</text>
+<line x1="150" y1="200" x2="150" y2="115" stroke="#34d399" stroke-width="4" marker-end="url(#ag)"/>
+<text x="120" y="105" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#34d399">物体</text>
+<line x1="150" y1="115" x2="450" y2="191" stroke="#facc15" stroke-width="1.5"/>
+<line x1="150" y1="115" x2="760" y2="295" stroke="#facc15" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="150" y1="200" x2="450" y2="191" stroke="#38bdf8" stroke-width="1.5"/>
+<line x1="150" y1="200" x2="760" y2="115" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.5"/>
+<line x1="600" y1="90" x2="600" y2="310" stroke="#f87171" stroke-width="3"/>
+<text x="600" y="82" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#f87171" text-anchor="middle">实际成像平面</text>
+<line x1="600" y1="150" x2="600" y2="245" stroke="#f87171" stroke-width="4" marker-end="url(#a)"/>
+<text x="612" y="255" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#f87171">倒像</text>
+<line x1="300" y1="100" x2="300" y2="300" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="300" y1="120" x2="300" y2="180" stroke="#a78bfa" stroke-width="4" marker-end="url(#ap)"/>
+<text x="300" y="90" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#a78bfa" text-anchor="middle">虚拟成像平面（等价正像）</text>
+<text x="34" y="375" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">小孔成像成倒像；为简化模型，把成像平面等效放到相机前方，得到与实物同向的正像</text>
+</svg>

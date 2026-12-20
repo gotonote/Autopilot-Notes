@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 430" width="950" height="430">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="950" height="430" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">词嵌入（Word Embedding）</text>
+<text x="34" y="92" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#94a3b8">词嵌入（Word Embedding）：把词映射到低维稠密向量空间</text>
+<rect x="40" y="120" width="120" height="44" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="100" y="148" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">Je</text>
+<line x1="164" y1="142" x2="220" y2="142" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="224" y="120" width="32" height="44" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="258" y="120" width="32" height="44" fill="#a78bfa" fill-opacity="0.52" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="292" y="120" width="32" height="44" fill="#a78bfa" fill-opacity="0.36" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="326" y="120" width="32" height="44" fill="#a78bfa" fill-opacity="0.20" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="360" y="120" width="32" height="44" fill="#a78bfa" fill-opacity="0.60" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="394" y="120" width="32" height="44" fill="#a78bfa" fill-opacity="0.44" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="428" y="120" width="32" height="44" fill="#a78bfa" fill-opacity="0.28" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="462" y="120" width="32" height="44" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="40" y="190" width="120" height="44" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="100" y="218" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">suis</text>
+<line x1="164" y1="212" x2="220" y2="212" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="224" y="190" width="32" height="44" fill="#a78bfa" fill-opacity="0.36" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="258" y="190" width="32" height="44" fill="#a78bfa" fill-opacity="0.20" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="292" y="190" width="32" height="44" fill="#a78bfa" fill-opacity="0.60" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="326" y="190" width="32" height="44" fill="#a78bfa" fill-opacity="0.44" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="360" y="190" width="32" height="44" fill="#a78bfa" fill-opacity="0.28" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="394" y="190" width="32" height="44" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="428" y="190" width="32" height="44" fill="#a78bfa" fill-opacity="0.52" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="462" y="190" width="32" height="44" fill="#a78bfa" fill-opacity="0.36" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="40" y="260" width="120" height="44" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.5"/>
+<text x="100" y="288" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">étudiant</text>
+<line x1="164" y1="282" x2="220" y2="282" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="224" y="260" width="32" height="44" fill="#a78bfa" fill-opacity="0.60" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="258" y="260" width="32" height="44" fill="#a78bfa" fill-opacity="0.44" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="292" y="260" width="32" height="44" fill="#a78bfa" fill-opacity="0.28" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="326" y="260" width="32" height="44" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="360" y="260" width="32" height="44" fill="#a78bfa" fill-opacity="0.52" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="394" y="260" width="32" height="44" fill="#a78bfa" fill-opacity="0.36" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="428" y="260" width="32" height="44" fill="#a78bfa" fill-opacity="0.20" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="462" y="260" width="32" height="44" fill="#a78bfa" fill-opacity="0.60" stroke="#a78bfa" stroke-opacity="0.35"/>
+<rect x="560" y="130" width="170" height="140" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="645.0" y="155" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">RNN 单元</text>
+<text x="645.0" y="177" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">每个时间步输入：</text>
+<text x="645.0" y="198" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">当前词向量</text>
+<text x="645.0" y="219" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">+ 上一时刻隐藏状态</text>
+<rect x="760" y="130" width="140" height="140" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="830.0" y="155" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">隐藏状态</text>
+<text x="830.0" y="177" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">逐步更新</text>
+<text x="830.0" y="198" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">语义表示</text>
+<line x1="550" y1="200" x2="556" y2="200" stroke="#94a3b8" stroke-width="2"/>
+<text x="34" y="400" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#94a3b8">通过语料学习词向量，使语义相近的词在向量空间中距离更近（如 国王 − 男人 + 女人 ≈ 女王）</text>
+</svg>

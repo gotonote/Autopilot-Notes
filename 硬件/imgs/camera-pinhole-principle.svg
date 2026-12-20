@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="900" height="330" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">摄像头成像原理</text>
+<line x1="160" y1="250" x2="160" y2="130" stroke="#f87171" stroke-width="6"/>
+<line x1="130" y1="250" x2="190" y2="250" stroke="#f87171" stroke-width="3"/>
+<text x="160" y="285" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#f87171" text-anchor="middle">被摄物体</text>
+<rect x="360" y="110" width="280" height="180" rx="14" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.5"/>
+<circle cx="380" cy="200" r="22" fill="#0b1220" stroke="#38bdf8" stroke-width="3"/>
+<text x="380" y="205" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#38bdf8" text-anchor="middle">镜头</text>
+<rect x="560" y="120" width="16" height="160" rx="3" fill="#34d399" fill-opacity="0.3" stroke="#34d399" stroke-width="2"/>
+<text x="568" y="104" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#34d399" text-anchor="middle">感光元件</text>
+<line x1="160" y1="130" x2="380" y2="200" stroke="#facc15" stroke-width="1.5"/>
+<line x1="380" y1="200" x2="568" y2="245" stroke="#facc15" stroke-width="1.5"/>
+<line x1="160" y1="250" x2="380" y2="200" stroke="#38bdf8" stroke-width="1.5"/>
+<line x1="380" y1="200" x2="568" y2="145" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="700" y="170" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#34d399">光信号 → 像素信号</text>
+<text x="700" y="200" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1">图像传感器记录</text>
+<text x="700" y="224" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1">并输出图像数据</text>
+</svg>
