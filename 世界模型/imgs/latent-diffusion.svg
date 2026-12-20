@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" width="980" height="470">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="980" height="470" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<text x="34" y="42" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="21" font-weight="700" fill="#e2e8f0">Latent Diffusion（潜空间扩散）架构</text>
+<rect x="30" y="140" width="180" height="120" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="120.0" y="165" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="middle">输入图像 x</text>
+<text x="120.0" y="187" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">像素空间</text>
+<text x="120.0" y="208" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">高分辨率</text>
+<line x1="214" y1="200" x2="264" y2="200" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="268" y="140" width="150" height="120" rx="10" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.55"/>
+<text x="343.0" y="165" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="middle">VAE 编码器</text>
+<text x="343.0" y="187" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">压缩到潜空间</text>
+<text x="343.0" y="208" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">z = E(x)</text>
+<line x1="422" y1="200" x2="472" y2="200" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="476" y="125" width="250" height="150" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/>
+<text x="601.0" y="150" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399" text-anchor="middle">潜空间扩散网络</text>
+<text x="601.0" y="172" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">U-Net / DiT + 时间步 t</text>
+<text x="601.0" y="193" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">去噪：ε_θ(z_t, t, c)</text>
+<text x="601.0" y="214" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">条件 c → 交叉注意力 / Adapter</text>
+<line x1="730" y1="200" x2="780" y2="200" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="784" y="140" width="150" height="120" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.55"/>
+<text x="859.0" y="165" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b" text-anchor="middle">VAE 解码器</text>
+<text x="859.0" y="187" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">还原像素</text>
+<text x="859.0" y="208" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">x̂ = D(z₀)</text>
+<rect x="476" y="310" width="250" height="70" rx="10" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.55"/>
+<text x="601.0" y="335" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#f472b6" text-anchor="middle">条件输入 c</text>
+<text x="601.0" y="357" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">文本 / 类别 / 深度 / 轨迹 / 动作</text>
+<line x1="601" y1="306" x2="601" y2="279" stroke="#f472b6" stroke-width="2" marker-end="url(#a)"/>
+<rect x="230" y="310" width="200" height="70" rx="10" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-opacity="0.55"/>
+<text x="330.0" y="335" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">时间步嵌入 t</text>
+<text x="330.0" y="357" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">正弦位置编码 / MLP</text>
+<line x1="430" y1="330" x2="472" y2="250" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<text x="34" y="440" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, system-ui, sans-serif" font-size="13" fill="#cbd5e1">潜空间扩散（Latent Diffusion）：在压缩后的低维潜空间进行去噪，推理更快；最终由解码器恢复高分辨率细节</text>
+</svg>

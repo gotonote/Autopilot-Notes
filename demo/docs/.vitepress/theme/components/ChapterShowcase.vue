@@ -32,7 +32,7 @@ const chapters = [
     title: '世界模型',
     desc: 'JEPA 自监督世界模型、VLA、端到端自动驾驶与驾驶世界模型',
     accent: '#f472b6',
-    demos: ['JEPA 架构', '世界模型', 'VLA（规划中）']
+    demos: ['JEPA 架构', '扩散去噪', '世界模型']
   }
 ]
 </script>

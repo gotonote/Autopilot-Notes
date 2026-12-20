@@ -39,11 +39,11 @@
 <text x="960" y="132" font-size="13" fill="#f472b6" font-family="PingFang SC, sans-serif">阶段四</text>
 <text x="960" y="162" font-size="20" font-weight="700" fill="#e2e8f0" font-family="PingFang SC, sans-serif">世界模型</text>
 <text x="960" y="194" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">4.1 JEPA 与自监督世界模型</text>
-<text x="960" y="220" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">联合嵌入预测架构</text>
-<text x="960" y="246" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">EMA 目标编码器与预测器</text>
+<text x="960" y="220" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">联合嵌入预测架构（JEPA）</text>
+<text x="960" y="246" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">4.2 扩散模型（DDPM / CFG / DiT）</text>
 <text x="960" y="272" font-size="12" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif">后续：VLA / 端到端 / 驾驶世界模型</text>
 <rect x="960" y="336" width="120" height="28" rx="14" fill="#f472b6" fill-opacity="0.14"/>
-<text x="1020" y="354" font-size="11" fill="#f472b6" text-anchor="middle" font-family="PingFang SC, sans-serif">规划中</text>
+<text x="1020" y="354" font-size="11" fill="#f472b6" text-anchor="middle" font-family="PingFang SC, sans-serif">1 个交互演示</text>
 <text x="960" y="402" font-size="12" fill="#94a3b8" font-family="PingFang SC, sans-serif">理解自监督世界模型与前沿范式</text>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
 <text x="36" y="480" font-size="13" fill="#94a3b8" font-family="PingFang SC, sans-serif">每个阶段建议：先看「本节要点」建立框架 → 动手玩交互演示 → 阅读详细内容 → 用自己的话复述结论</text>

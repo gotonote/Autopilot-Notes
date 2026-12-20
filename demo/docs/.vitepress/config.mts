@@ -13,6 +13,7 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '学习路线', link: '/学习路线' },
+      { text: '知识地图', link: '/知识地图' },
       { text: '基础', link: '/基础/' },
       { text: '硬件', link: '/硬件/' },
       { text: '定位', link: '/定位/' },
@@ -66,7 +67,8 @@ export default defineConfig({
           text: '世界模型',
           items: [
             { text: '章节总览', link: '/世界模型/' },
-            { text: '4.1 JEPA 与自监督世界模型', link: '/世界模型/JEPA与世界模型' }
+            { text: '4.1 JEPA 与自监督世界模型', link: '/世界模型/JEPA与世界模型' },
+            { text: '4.2 扩散模型', link: '/世界模型/扩散模型' }
           ]
         }
       ]
